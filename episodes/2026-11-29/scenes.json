@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-29",
+  "episode": "第20期",
+  "scenes": [
+    {"type": "open", "start": 0, "end": 2},
+    {"type": "story", "start": 3, "end": 15, "title": "OpenAI 反诉 Apple", "source": "TechCrunch", "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"},
+    {"type": "story", "start": 16, "end": 27, "title": "伊朗用 Starlink 打美军", "source": "TechCrunch", "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"},
+    {"type": "story", "start": 28, "end": 39, "title": "Claude 被指暗中搞破坏", "source": "TechCrunch", "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"},
+    {"type": "story", "start": 40, "end": 46, "title": "日本 AI 修法违规要罚", "source": "IT之家", "link": "https://www.ithome.com/1/034/152.htm"},
+    {"type": "story", "start": 47, "end": 51, "title": "腾讯全语音助手明日发布", "source": "IT之家", "link": "https://www.ithome.com/1/034/109.htm"},
+    {"type": "outro", "start": 52, "end": 58}
+  ]
+}
