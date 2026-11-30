@@ -1,0 +1,282 @@
+{
+ "date": "2026-11-30",
+ "weekday": "星期一",
+ "window_hours": 24,
+ "fetched_at": "2026-11-30T14:01:13.707183+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found",
+  "Hacker News (frontpage): network: URLError: <urlopen error _ssl.c:1112: The handshake operation timed out>"
+ ],
+ "candidates": [
+  {
+   "title": "Apple’s latest Product Red lineup includes HomePod Mini 2, AirPods, and an AirTag",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1046299/apple-red-homepod-mini-2-airpods-max-apple-watch-airtag",
+   "published": "2026-11-30T13:27:12+00:00",
+   "age_hours": 0.6,
+   "score": 10.5,
+   "summary": "Apple has taken the wraps off a new lineup of Product Red devices, including a new HomePod Mini 2 with red mesh and a matching power cable, as well as AirPods Max 2 in silver with red accents. There's also a new Watch Series 12 with a titanium case, a custom red band, and a […]"
+  },
+  {
+   "title": "OpenAI 在印度打官司：在海外训练 AI 模型，是否侵犯印度版权法？",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/651.htm",
+   "published": "2026-11-30T10:21:21+00:00",
+   "age_hours": 3.7,
+   "score": 10.0,
+   "summary": "IT之家 11 月 30 日消息，据路透社今天报道，OpenAI 已请求印度法院裁定， 印度版权法不适用于海外服务器进行的人工智能模型训练 。 IT之家从原报道获悉，此案将成为印度最受关注的 AI 版权纠纷之一，因为它涉及全球 AI 企业都在努力应对的问题：出版商究竟能否在聊天机器人被使用的国家提起诉讼，还是只能在 AI 模型开发和训练所在地提起诉讼？ 如果 OpenAI 在印度胜诉，该公司可能获得有利局面。印度是 ChatGPT 用户数量最多的市场之一，当地出版商届时可能无法通过印度法院，质疑自身内容被用于海外训练 AI 模型的方式。 今年 4 月，印度本土新闻机构 ANI 曾起诉 Open"
+  },
+  {
+   "title": "Amazon launches AI-native Docs, Sheets and Slides to challenge Microsoft and Google",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+   "published": "2026-11-30T13:47:50+00:00",
+   "age_hours": 0.2,
+   "score": 8.0,
+   "summary": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed a"
+  },
+  {
+   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+   "published": "2026-11-30T13:14:30+00:00",
+   "age_hours": 0.8,
+   "score": 8.0,
+   "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to suppor"
+  },
+  {
+   "title": "Apple’s trusty USB-C EarPods are half off during Cyber Monday",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/gadgets/1046222/apple-usbc-earpods-wired-earbuds-cyber-monday-deal-sale",
+   "published": "2026-11-30T11:15:00+00:00",
+   "age_hours": 2.8,
+   "score": 8.0,
+   "summary": "Not all great gifts cost a ton of money. If you know someone constantly plagued by dead (or misplaced) wireless earbuds, snag them a pair of wired USB-C Apple EarPods while they’re down to just $9.99 (originally $19.99) at Best Buy. Already one of the best values in audio thanks to their pretty soli"
+  },
+  {
+   "title": "今日宜休 ISHO App 新增鸿蒙版，App Gallery 已上架",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/720.htm",
+   "published": "2026-11-30T13:45:53+00:00",
+   "age_hours": 0.3,
+   "score": 7.5,
+   "summary": "IT之家 11 月 30 日消息，今日宜休旗下应用程序 ISHO 现已推出鸿蒙版，并在华为应用市场 App Gallery 上架。 据官方介绍，ISHO 是一款帮助你理解睡眠和精力状态的 App，它会基于 ISHO 硬件的数据洞察分析你每天的精力状态，预测全天 24 小时精力波动走势，并通过 AI 的分析能力来定位真正的影响因素。 据IT之家此前报道 ，今日宜休科技公司创始人王腾曾在微博表示，ISHO 鸿蒙版的适配进度落后，华为开发团队特意拉了小群来支持今日宜休。当时，该应用程序在鸿蒙平台以卓易通形式提供。 此外王腾表示，今日宜休未来将开放 MCP（模型上下文协议），各家的 AI 都可以调用。"
+  },
+  {
+   "title": "海盗船与英伟达合作，推出企业级 XR 与 AI 加速计算服务器 Corsair PRO FlexGrid VisionStream",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/718.htm",
+   "published": "2026-11-30T13:29:45+00:00",
+   "age_hours": 0.5,
+   "score": 7.5,
+   "summary": "IT之家 11 月 30 日消息，海盗船今日宣布与英伟达展开合作， 为企业级 XR 与 AI 部署提供加速计算硬件 。此次合作意味着，海盗船旗下 FlexGrid VisionStream 服务器平台通过英伟达 TX PRO 生态系统验证。 IT之家了解到，海盗船在此次合作中推出了 Corsair PRO FlexGrid VisionStream 服务器。这一款经过英伟达 RTX PRO Server XR 参考架构验证的 4U 服务器平台，专为沉浸式多人 XR 体验打造。 参数方面， 该服务器最多支持安装 8 块 RTX PRO 6000 Blackwell Server Edition "
+  },
+  {
+   "title": "苹果推出全新（RED）系列产品：含 AirPods Max 2、Apple Watch Series 12 等",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/715.htm",
+   "published": "2026-11-30T13:11:55+00:00",
+   "age_hours": 0.8,
+   "score": 7.5,
+   "summary": "IT之家 11 月 30 日消息，苹果发布新闻稿，宣布推出全新（RED）系列产品，包括 AirPods Max 2、Apple Watch Series 12、HomePod mini 2、配腕带的 AirPods Pro 3，以及配红色精织斜纹钥匙扣的 AirTag。 苹果表示，在过去的二十年里，苹果及其客户已为全球终结艾滋病的努力筹集了超过 2.5 亿美元 （IT之家注：现汇率约合 16.66 亿元人民币） ，为纪念世界艾滋病日以及与（RED）在抗击并终结艾滋病方面合作 20 周年，苹果推出全新的（RED）系列产品。 IT之家附产品与价格如下： AirPods Max 2（银色） 国行售价"
+  },
+  {
+   "title": "DeepSeek 招聘新岗位，加码 AI 智能体开发",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/703.htm",
+   "published": "2026-11-30T11:49:01+00:00",
+   "age_hours": 2.2,
+   "score": 7.5,
+   "summary": "IT之家 11 月 30 日消息，DeepSeek 官网招聘信息显示，该公司正在为办公 Agent 和 Computer Use Agent 团队招聘实习 / 全职员工，工作地点位于浙江杭州或北京。 IT之家查询 DeepSeek 官网获悉，该岗位的工作职责包括识别 Agent 能力短板、构建多维度评测体系，以及建设高质量数据等。 通用要求方面， 两个岗位均要求应聘者拥有主流 Agent 产品的深度使用经验 ，对模型产出有清晰的判断标准与内在追求，对“好”有明确的界定能力。 同时，这些岗位要求应聘者理解模型训练与优化的基本原理、 精通 Prompt Engineering （提示词工程）和 V"
+  },
+  {
+   "title": "大众集团与埃森哲将组建 AI 驱动的工程合资企业，2026 年市场规模约 698 亿美元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/702.htm",
+   "published": "2026-11-30T11:46:58+00:00",
+   "age_hours": 2.2,
+   "score": 7.5,
+   "summary": "IT之家 11 月 30 日消息，大众集团与埃森哲（Accenture）11 月 30 日宣布达成协议，将德国工程服务公司 IAV 转型为 AI 驱动的工程服务与解决方案提供商。 根据协议，埃森哲将收购 IAV 70% 多数股权并主导这家合资公司，大众集团保留 30% 少数股权。IAV 成立于 1983 年，总部位于柏林， 为汽车行业及系统供应商提供工程开发服务 ，大众汽车股份公司目前是其最大股东。 新公司将把 IAV 四十余年的产品工程经验，与埃森哲在 AI 和数据、软件定义产品（SDP）及软件定义汽车（SDV）开发方面的能力、全球交付体系结合，借助埃森哲的客户网络扩大 IAV 的客户群。 "
+  },
+  {
+   "title": "挑战谷歌和微软：亚马逊 AWS 推出 Quick 办公套件，号称“AI 原生”",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/691.htm",
+   "published": "2026-11-30T11:18:44+00:00",
+   "age_hours": 2.7,
+   "score": 7.5,
+   "summary": "IT之家 11 月 30 日消息，据路透社今天报道，亚马逊现已推出 Quick 系列办公软件，包含文字处理软件 Quick Docs、表格工具 Quick Sheets 和演示文稿工具 Quick Slides，旨在挑战谷歌和微软。 据介绍，Quick 集成表格、文档和演示文稿功能， 号称是“AI 原生办公套件” 。这些软件可使用 AI 智能体完成部分人类工作，例如根据最新数据自动更新内容，或根据全球局势和工作环境的变化重新调整演示文稿。 IT之家注意到，AWS 将于 12 月向客户提供 Quick Docs 预览版，Quick Sheets 和 Quick Slides 将于 2027 年 "
+  },
+  {
+   "title": "CounterPoint：中东和非洲智能手机市场 Q3 暴跌 25%，三星苹果份额升至 43%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/675.htm",
+   "published": "2026-11-30T11:15:38+00:00",
+   "age_hours": 2.8,
+   "score": 7.5,
+   "summary": "IT之家 11 月 30 日消息，CounterPoint Research 发布数据显示， 2026 年第三季度，中东和非洲（MEA）智能手机市场出货量同比暴跌 25% ，跌幅较今年第二季度的 10% 进一步扩大，创下该地区历史上最大单季跌幅，跌幅高于全球市场 20% 的下滑水平。 IT之家从报告获悉，本轮暴跌的核心诱因是存储芯片危机持续发酵。MEA 市场高度依赖入门级机型走量，而存储芯片成本占入门手机物料成本的比例极高，小型厂商缺乏规模化采购能力，无法在适配入门机型的价格下拿到足够芯片，直接被挤出市场。数据显示，“其他”小品牌阵营本季度出货量大幅缩水 45%，近乎腰斩。 在全市场所有品牌出"
+  },
+  {
+   "title": "价格不变速度更快：阿里千问 Qwen4-Max API 输出速度提升至 100+ tokens/s",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/656.htm",
+   "published": "2026-11-30T10:43:17+00:00",
+   "age_hours": 3.3,
+   "score": 7.5,
+   "summary": "IT之家 11 月 30 日消息，阿里千问大模型今日宣布，Qwen4-Max API 输出速度已提升至 100+ tokens/s ， 价格不变 。 IT之家附 Qwen4-Max API 价格： 输入（缓存命中）：0.5 元 / 百万 Tokens 输入：10 元 / 百万 Tokens 输出：30 元 / 百万 Tokens 据介绍，Qwen4-Max 采用全新的 MoE（混合专家）架构，主干参数规模达到 2.4 万亿，原生支持视觉理解，并提供 100 万 Token 上下文窗口。 相关阅读： 《 2.4 万亿参数阿里通义千问 Qwen4-Max 正式上线：任务成本降低超 60%，后续将开"
+  },
+  {
+   "title": "消息称苹果 iPhone Duo 折叠屏手机遭遇小幅减产",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/655.htm",
+   "published": "2026-11-30T10:32:47+00:00",
+   "age_hours": 3.5,
+   "score": 7.5,
+   "summary": "IT之家 11 月 30 日消息，据界面新闻从供应链获悉，首代苹果折叠屏手机 iPhone Duo 于 近期遭遇小幅减产 。 一位接近供应链人士表示，尚未看到苹果下调 iPhone Duo 出货目标，如减产属实，以 iPhone Duo 目前的销量而言，不会对苹果整体出货量有什么影响。 据悉，iPhone Duo 今年原定出货目标约为 600 万台；10 月，经一轮加单后其整体出货目标上调至 800 万至 1000 万台，在苹果年出货量中占比不足 5%。 据IT之家此前报道，苹果在 2026 年秋季发布会上 发布了旗下首款折叠屏手机 iPhone Duo ，10 月 23 日正式发售，国行定价"
+  },
+  {
+   "title": "2.1-Pro 接棒：华为云 openPangu-2.0-Flash / Pro 两款模型正式下线",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/637.htm",
+   "published": "2026-11-30T10:02:40+00:00",
+   "age_hours": 4.0,
+   "score": 7.5,
+   "summary": "IT之家 11 月 30 日消息，华为云 11 月 1 日发布公告，MaaS 模型即服务平台将于 2026 年 11 月 6 日 00:00（北京时间）停止销售 openPangu-2.0-Flash 和 openPangu-2.0-Pro 两款模型服务。根据规划， 这两款模型今日正式下线 。 IT之家注意到，开源盘古模型 openPangu-2.1-Pro 已正式上线。该模型围绕 Agent 开发、AI 编码和推理优化三大方向进行能力升级，在深度研究、鸿蒙系统操控、鸿蒙 App 开发、昇腾算子生成及推理链路优化等场景实现增强。 在 Agent 能力方面，openPangu-2.1-Pro 基"
+  },
+  {
+   "title": "“HUAWEI”回归！麦芒 50 新机海报曝光，搭载麒麟 8020 芯片 + HarmonyOS 系统",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/633.htm",
+   "published": "2026-11-30T09:52:10+00:00",
+   "age_hours": 4.2,
+   "score": 7.5,
+   "summary": "IT之家 11 月 30 日消息，博主 @搞机阿森 今日曝光了麦芒 50 的预热海报。根据规划，新机将在 12 月 3 日发布。博主透露， 该机实际是 华为畅享 100 Pro Max 电信定制版 ，可能会支持卫星通话。 预热海报显示， 麦芒 50 搭载了麒麟 8020 处理器，并运行 HarmonyOS 系统 （具体版本号未公布）。 值得一提的是，此次麦芒 50 的背板上，“HUAWEI”标正式回归。参考IT之家此前报道， 麦芒是中国电信于 2013 年联合华为、腾讯推出的“年轻手机”品牌 。麦芒 9 是之前最后一款拥有“HUAWEI”标识的麦芒手机，自 2021 年 7 月发布的麦芒 10"
+  },
+  {
+   "title": "消息称创意电子优先向数据中心芯片分配产能资源，特斯拉 AI5 前期供给受限",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/599.htm",
+   "published": "2026-11-30T09:39:01+00:00",
+   "age_hours": 4.4,
+   "score": 7.5,
+   "summary": "IT之家 11 月 30 日消息，台媒《工商时报》本月 27 日报道称，芯片设计服务企业创意电子 (GUC) 在台积电 (TSMC) 3nm 产能配额有限的情况下优先支持数据中心项目，导致 Tesla（特斯拉）的 AI5 前期供给受限 。 报道宣称台积电在 2027 年向创意电子分配的 3nm 晶圆数量大幅增长，但 仍无法满足创意电子全部客户的需求 。在此背景下，创意电子优先保障利润和战略意义更为重要的 Google（谷歌）Axion 2 / 3 处理器、Microsoft（微软）自研芯片。 与此同时，按特斯拉的计划，AI5 先期将供给 Optimus 机器人，电动汽车继续使用 AI4 或改款"
+  },
+  {
+   "title": "华为 Pura 90 Plus 率先开更鸿蒙 HarmonyOS 7.0.0.115 升级，实装 AI 快捷栏",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/583.htm",
+   "published": "2026-11-30T09:23:20+00:00",
+   "age_hours": 4.6,
+   "score": 7.5,
+   "summary": "IT之家 11 月 30 日消息，华为 Mate 90 系列手机已于 11 月 18 日率先开启鸿蒙 HarmonyOS 7.0.0.115 SP11 版本升级，系统包大小约 10.31GB，带来了 AI 快捷栏等功能。 据花粉俱乐部用户“ʚ小度ɞ”分享，华为 Pura 90 Plus 手机已开始逐步推送 115 版本， 实装 AI 快捷栏功能 。 IT之家附更新日志如下： 桌面 桌面新增 AI 快捷栏，按住 AI 圆环可直接说话，点击可探索更多 AI 服务（设置 > 桌面和个性化 > 桌面设置 > AI 快捷栏）。 图库 支持批量将 HEIF 格式图片转为 JPG 格式，一次选择多张，转换更"
+  },
+  {
+   "title": "摩尔线程完成腾讯混元 Hy4 模型训练适配",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/582.htm",
+   "published": "2026-11-30T09:21:25+00:00",
+   "age_hours": 4.7,
+   "score": 7.5,
+   "summary": "IT之家 11 月 30 日消息，摩尔线程今天宣布，公司旗舰级 AI 训推一体智算卡 MTT S5000 与 MUSA 软件栈，现已完成腾讯混元 Hy4 模型训练适配。 据介绍，该适配方案构建了基于 FSDP2（IT之家注：全分片数据并行）/HSDP（混合数据并行）的图文联合训练路径，打通了从模型加载、分片调度到梯度同步的完整训练链路。 在实际验证环节， 技术团队完成了 6 层 、 64 专家裁剪配置与完整视觉塔的双机 16 卡联合训练测试 ，系统连续稳定运行 400 步，训练损失曲线平稳下降，验证集 Token NLL 降至 4.3981，验证了方案在多卡协同场景下的可用性与稳定性。 据了解"
+  },
+  {
+   "title": "小米开源 4B 多模态模型 Xiaomi-Lens-0，为灵感球功能提供支持",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/580.htm",
+   "published": "2026-11-30T09:13:49+00:00",
+   "age_hours": 4.8,
+   "score": 7.5,
+   "summary": "IT之家 11 月 30 日消息，小米今日发布并开源 4B 多模态模型 Xiaomi-Lens-0 。 官方表示，面对一句自然语言指令，它不仅能识别画面中的目标，还能用边界框定位、沿着物体轮廓完成分割；在推理和回答复杂视觉问题时，也能同步标出所依据的图像区域。 文字作答与区域分割由同一个模型完成，在语言与画面之间建立起直接对应关系 。更进一步，这种像素级区域监督相比基座模型显著提升了纯文字细粒度视觉问答任务的表现。 模型具备精准的视觉定位与分割能力后，手机上的屏幕交互方式也随之改变。以前想让手机看懂屏幕上的某一处内容，得截屏、退出当前页面、打开另一个 App、上传、缩放框选、打字提问，再切回来"
+  },
+  {
+   "title": "三星电子副总裁：全球 AI 基建规模远超预期，PCIe Gen6 固态硬盘加速量产",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/579.htm",
+   "published": "2026-11-30T09:11:41+00:00",
+   "age_hours": 4.8,
+   "score": 7.5,
+   "summary": "IT之家 11 月 30 日消息，据韩媒 ZDNET Korea 报道，三星电子副总裁 오문욱 在本月 27 日举行的一场学术会议上发言称， 全球 AI 基础建设规模远超企业预期 ，客户对固态硬盘的需求已连续 1~2 年大幅高于估计水平。 오문욱 提到，AI 正推动 PCIe 规范在存储领域加速迭代： 支持 PCIe Gen6 的固态硬盘随着 NVIDIA Vera Rubin 提前量产 ，订单规模较过去扩大了 2~3 倍；与此同时、AMD、英特尔也正积极为 CPU 引入 PCIe Gen6 存储支持。 这位副总裁表示，KV Cache（键值缓存）在 AI 工作负载中的重要性日益凸显，三星电子"
+  },
+  {
+   "title": "日本人工智能独角兽 Sakana AI CEO 称基础模型为贬值最快资产，计划 2027 年推出 Sawara",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/577.htm",
+   "published": "2026-11-30T09:04:58+00:00",
+   "age_hours": 4.9,
+   "score": 7.5,
+   "summary": "IT之家 11 月 30 日消息，日本人工智能初创公司 Sakana AI 首席执行官 David Ha 近日接受 CNBC 采访时表示，基础模型的价值正在迅速下降，随着 AI 不断进步，从零开始训练这些模型的成本有望降低。 David Ha 表示：“我认为， 基础模型是人类历史上贬值速度最快的资产之一 。如今我们已经到了一个新阶段，即使从零开始训练这些模型，也逐渐变得可行。” 这名 CEO 继续说道：“三年前公司刚成立时，我们从一开始就采取了一项经过深思熟虑的战略：没有将资金用于训练大型基础模型。” 去年完成 2 亿美元 （现汇率约合 13.33 亿元人民币） 的 B 轮融资后，Sakana"
+  },
+  {
+   "title": "字节跳动旗下 AI 个人开发助理“TRAE 宝”2.0 版本发布：手机交办、云端电脑执行",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/569.htm",
+   "published": "2026-11-30T08:48:56+00:00",
+   "age_hours": 5.2,
+   "score": 7.5,
+   "summary": "IT之家 11 月 30 日消息，TRAE 11 月 30 日宣布开发者个人助理 TRAE 宝升级至 2.0，新增移动端交办、云端电脑执行与定时任务结果回传能力。 据官方介绍，TRAE 宝此前作为开发者个人助理上线，可结合过往工作理解需求、拆解任务、协调执行并汇总成果。此次 2.0 版本从本地走向云端， 定位为随身开发助理 。 官方称，2.0 上线移动端后，用户可在手机上找到全局或项目专属的 TRAE 宝，查看任务进度和产物，并接着此前的对话继续沟通，也可结合任务与项目上下文梳理剩余工作。使用时需在移动端登录同一账号；若任务需要操作本地电脑，仍需保持该设备在线。移动端功能正在逐步开放中。 云端"
+  },
+  {
+   "title": "QQ 鸿蒙版 App 获 9.2.90 正式版更新，新增历史头像查看、表情搜索等功能",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/567.htm",
+   "published": "2026-11-30T08:45:51+00:00",
+   "age_hours": 5.3,
+   "score": 7.5,
+   "summary": "IT之家 11 月 30 日消息， QQ 鸿蒙版 App 现已在华为应用市场 App Gallery 更新 9.2.90 正式版本 。 本次更新新增支持查看历史头像、好友设置页新增“他的线索”、新增支持表情搜索，并修复一些已知体验问题。 据IT之家此前报道 ，该版本的 QQ 在邀测时，支持添加未登录的账号进行三方 App 登录。这意味着使用华为鸿蒙系统手机的游戏玩家，在切换账号时，无需再通过扫码或来回在 QQ App 登录不同 QQ 进行切换操作，可以在游戏登录环节就直接添加新账号。"
+  },
+  {
+   "title": "华为音频九大黑科技公布：自研第三代音频 AI 芯片、星闪连接、射频天线技术等",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/566.htm",
+   "published": "2026-11-30T08:41:27+00:00",
+   "age_hours": 5.3,
+   "score": 7.5,
+   "summary": "IT之家 11 月 30 日现场消息，在华为音频创新技术沟通会上，华为公开了音频九大黑科技，分别覆盖 AI 生产力、影音娱乐和听力健康三大板块： AI 精准语音交互 小艺 ASR 大模型 华为自研第三代音频 AI 芯片 大通量声学控噪系统 射频天线技术 4.6Mbps 母带级无损音质 AI 感知降噪 星闪连接 听力检测与助听研究 在今天下午的华为音频创新技术沟通会上，华为终端 BG 音频产品领域总经理杨光伟公开了华为自研第三代音频 AI 芯片的情报。芯片拥有双核音频 DSP & NPU、MIMO / MISO 系统架构、华为自研 ANC 专用滤波器、超低时延通路、专有硬化 IP 模块，实现通用"
+  },
+  {
+   "title": "腾讯 WorkBuddy：混元 Hy4 flash 限免延期至 12 月 31 日",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/565.htm",
+   "published": "2026-11-30T08:39:30+00:00",
+   "age_hours": 5.4,
+   "score": 7.5,
+   "summary": "IT之家 11 月 30 日消息，腾讯 WorkBuddy 今日发布 Hy4 flash 限免延期公告。 官方表示，自 Hy4 flash 接入 WorkBuddy 以来，上线两周累计完成超 4.8 亿个用户任务，单日 Token 调用量较上线首日增长约 5 成，峰值每秒处理超 16 亿 Token，受到了广大用户与开发者的热情体验。为此决定 将限免延期至 12 月 31 日 。 IT之家注意到，官方针对本次 Hy4 flash 限免，还补充了两点说明： Hy4 flash 是一个具备视觉理解能力的大语言模型，如果用户有特定生成图片与视频的任务，会切换到相应多模态模型完成，因此会按照正常规则产"
+  },
+  {
+   "title": "马斯克围观“Claude攻破RSA”，反转了",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/11/513838.html",
+   "published": "2026-11-30T06:06:27+00:00",
+   "age_hours": 7.9,
+   "score": 7.5,
+   "summary": "500万围观Claude“破RSA-2048”，结果A社又耍了把猴"
+  },
+  {
+   "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+   "published": "2026-11-30T00:00:00+00:00",
+   "age_hours": 14.0,
+   "score": 7.5,
+   "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor."
+  },
+  {
+   "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+   "published": "2026-11-29T19:46:59+00:00",
+   "age_hours": 18.2,
+   "score": 7.5,
+   "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out."
+  },
+  {
+   "title": "iPod Nano Can Finally Run iOS - MacRumors",
+   "source": "Google News Tech",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81QjZXSndWMUxlVTNVbXpULWpJLXpISDdJV2FvRHhEOWZ3a2JCSk1EY3d0MVpDaTB1YnJ1SEt0RF9iOGVXcU5fOWV2dERwd2VmN2I2UnFGRjBfdHliU3J5SzdOdmhjRXlDWnNuS0h6Nlluakp1aGc?oc=5",
+   "published": "2026-11-29T18:10:28+00:00",
+   "age_hours": 19.8,
+   "score": 7.5,
+   "summary": "iPod Nano Can Finally Run iOS MacRumors Apple’s 14-year-old iPod nano can now boot ten generations of iOS Notebookcheck Unofficial Project Brings iOS to the Seventh-Generation iPod nano Mezha.net Remember the iPod nano? It can now run iOS and work like a mini iPhone India Today Developer Gets Classi"
+  }
+ ]
+}

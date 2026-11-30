@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-30",
+  "episode": "第21期",
+  "scenes": [
+    {"type": "open", "start": 0, "end": 0},
+    {"type": "story", "start": 1, "end": 14, "title": "亚马逊AI办公套件来袭", "source": "TechCrunch", "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"},
+    {"type": "story", "start": 15, "end": 23, "title": "苹果红系列与折叠屏减产", "source": "IT之家", "link": "https://www.ithome.com/1/034/715.htm"},
+    {"type": "story", "start": 24, "end": 37, "title": "Claude破RSA传闻反转", "source": "量子位", "link": "https://www.qbitai.com/2026/11/513838.html"},
+    {"type": "story", "start": 38, "end": 47, "title": "OpenAI印度版权官司", "source": "路透社", "link": "https://www.ithome.com/1/034/651.htm"},
+    {"type": "outro", "start": 48, "end": 54}
+  ]
+}

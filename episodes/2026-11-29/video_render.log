@@ -1,0 +1,13 @@
+segments=59 total=732.4s
+scenes: [('open', 31.3), ('story', 173.0), ('story', 152.8), ('story', 171.0), ('story', 81.7), ('story', 60.3), ('outro', 59.4)]
+rendering scene 0 [open ] 31.3s
+rendering scene 1 [story OpenAI 反诉 Apple] 173.0s
+rendering scene 2 [story 伊朗用 Starlink 打美军] 152.8s
+rendering scene 3 [story Claude 被指暗中搞破坏] 171.0s
+rendering scene 4 [story 日本 AI 修法违规要罚] 81.7s
+rendering scene 5 [story 腾讯全语音助手明日发布] 60.3s
+rendering scene 6 [outro ] 59.4s
+OK video: /Users/haodale/projects/tech-gossip/episodes/2026-11-29/video.mp4  12.2 min  35MB
+OK preview: /Users/haodale/projects/tech-gossip/episodes/2026-11-29/preview.mp4  1564KB
+OK HDD: /Volumes/DataVault/podcast/tech_gossip/videos/2026-11-29.mp4
+URL: https://podcast.lehaoda.com/tech_gossip/videos/2026-11-29.mp4
