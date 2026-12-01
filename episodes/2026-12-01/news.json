@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-01",
+ "weekday": "星期二",
+ "window_hours": 24,
+ "fetched_at": "2026-12-01T14:01:08.503806+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found"
+ ],
+ "candidates": [
+  {
+   "title": "广汽昊铂埃安 BU11 月销量 41116 辆，连续 9 个月逆势正增长",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/207.htm",
+   "published": "2026-12-01T10:06:48+00:00",
+   "age_hours": 3.9,
+   "score": 10.0,
+   "summary": "IT之家 12 月 1 日消息，广汽昊铂埃安 BU 今日公布 2026 年 11 月销量：41116 辆，同比增长 52.78%。 据昊铂埃安 BU 官博所述，该品牌已实现连续 9 个月逆势正增长，预计 2026 年全年零售 40 万 + 辆汽车。 作为参考，埃安 Ray7 车型上市于上月 12 日，定价 12.38 万元起，上市限时价 11.47 万元起。 IT之家了解到，该车长宽高为 4960×1900×1455mm，轴距 2920mm，风阻系数低至 0.22Cd；座舱配备高通骁龙 8295P 座舱芯片，搭载 15.6 英寸 2.5K 高清中控屏 + 车手互联全覆盖。该车搭载华为 Driv"
+  },
+  {
+   "title": "英伟达下一代 GeForce RTX 60“Rubin”显卡初现曙光，涉及 GR202~206 芯片",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/199.htm",
+   "published": "2026-12-01T09:54:27+00:00",
+   "age_hours": 4.1,
+   "score": 10.0,
+   "summary": "IT之家 12 月 1 日消息，爆料者 kopite7kimi 今日透露，英伟达内部已经开始商议讨论下一代“Rubin”系列 GeForce 显卡的发布计划，外界可以对 RTX 60 世代的发布保持乐观。 按照他的说法，下一代 GeForce 显卡可能采用四款“Rubin”核心芯片，分别是旗舰级 GR202、高端 GR203、中端 GR204，以及面向中低端市场的 GR206。 如果参考英伟达以往的产品划分方式，GR202 可能用于 GeForce RTX 6090，GR203 可能用于 RTX 6080 和 RTX 6070 Ti；RTX 6070 则可能使用 GR204，RTX 6060 "
+  },
+  {
+   "title": "Congress Wants to Know What Jensen Huang Knew, and When",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/",
+   "published": "2026-12-01T10:30:00+00:00",
+   "age_hours": 3.5,
+   "score": 9.0,
+   "summary": "At a closed-door deposition on Capitol Hill, House investigators will have their first chance to grill Nvidia’s CEO since a scandal briefly forced him from the company."
+  },
+  {
+   "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+   "published": "2026-11-30T20:59:55+00:00",
+   "age_hours": 17.0,
+   "score": 9.0,
+   "summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy."
+  },
+  {
+   "title": "AWS is making Anthropic Claude available on-premises for the first time",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "published": "2026-12-01T14:00:00+00:00",
+   "age_hours": 0.0,
+   "score": 8.0,
+   "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time."
+  },
+  {
+   "title": "This car really sucks",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce",
+   "published": "2026-12-01T12:00:00+00:00",
+   "age_hours": 2.0,
+   "score": 8.0,
+   "summary": "Last month, Tesla unveiled its redesigned Roadster sports car with a live demonstration that, if you spend any time online, was pretty hard to miss. The prototype drove up a vertical ramp and launched off the edge, executing a midair flip with cold-gas thrusters. Tesla also touted a \"multi-mode fan "
+  },
+  {
+   "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/514239.html",
+   "published": "2026-12-01T10:30:08+00:00",
+   "age_hours": 3.5,
+   "score": 8.0,
+   "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查"
+  },
+  {
+   "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/514133.html",
+   "published": "2026-12-01T09:25:58+00:00",
+   "age_hours": 4.6,
+   "score": 8.0,
+   "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改"
+  },
+  {
+   "title": "因版权问题，受经典 MMORPG《仙境传说》启发的同人游戏《RO Survivors》将于 12 月 3 日关服",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/332.htm",
+   "published": "2026-12-01T13:32:11+00:00",
+   "age_hours": 0.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 1 日消息，据 4Gamers 报道，受经典 MMORPG《仙境传说》（Ragnarok Online）启发制作的非官方免费网页游戏《RO Survivors》（RO 幸存者）宣布将于北京时间 12 月 3 日凌晨 3:00 永久关闭。 公开信息显示，《RO Survivors》由开发者 Reven4nt 制作，项目几乎全部内容均在 Claude Opus 的辅助下完成。游戏融合了《仙境传说》中的职业转职、装备精炼、宠物培养以及普隆德拉广场等经典元素，并结合逆弹幕玩法。玩家无需下载客户端，只需通过电脑或手机浏览器访问官方网站，即可免费游玩。 开发者在公告中表示，《RO Su"
+  },
+  {
+   "title": "法国量子计算公司 Quandela 融资 1.3 亿欧元，加速欧洲量子芯片量产",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/324.htm",
+   "published": "2026-12-01T13:05:30+00:00",
+   "age_hours": 0.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 1 日消息，据路透社今天报道，法国量子计算公司 Quandela 现已成功融资 1.3 亿欧元 （IT之家注：现汇率约合 9.44 亿元人民币） ，计划扩大其在法国和德国的半导体组件生产规模，并推进容错量子计算机的研发。 据报道，本轮融资的新投资方包括 LC Capital、Firgun Ventures 和 Equans，现有投资方 Bpifrance、EIC Fund、Crédit Mutuel Innovation 和 Omnes Capital 也参与了投资。 Quandela 主营业务为光子量子计算机研发。该公司目前已部署 5 台量子计算机，法国原子能和替代能源委"
+  },
+  {
+   "title": "连续 5 个月纯电动车型第一：小米汽车官宣 YU7 一年期保值率达 82.1%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/321.htm",
+   "published": "2026-12-01T13:00:14+00:00",
+   "age_hours": 1.0,
+   "score": 7.5,
+   "summary": "IT之家 12 月 1 日消息，小米汽车官方今日分享了中国汽车流通协会 × 精真估联合发布《2026 年 11 月中国汽车保值率研究报告》数据， 并宣布 YU7 一年期保值率达 82.1%，并连续 5 个月位居纯电动车型保值率第一 。 数据显示，纯电动车型一年车龄保值率排名为：小米 YU7、理想 i6、蔚来 ES8、MG4、理想 i8、理想 MEGA、乐道 L90、问界 M8、钛 3、极氪 009、小米 SU7、乐道 L60、Model Y、缤果 S、Model 3。 据IT之家今日早些时候报道，小米汽车宣布，新一代 SU7 选配率超高、备受喜爱的「靛石绿」，12 月正式上线小米 YU7 。 "
+  },
+  {
+   "title": "OceanBase 首轮融资将完成，CEO 杨冰发全员信剑指全球化 AI Data Infra 公司",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/320.htm",
+   "published": "2026-12-01T12:58:04+00:00",
+   "age_hours": 1.1,
+   "score": 7.5,
+   "summary": "IT之家 12 月 1 日消息，据新浪科技今天报道，OceanBase 首轮融资规模预计超过 40 亿元，有望创下中国数据库行业单轮融资纪录。 据报道，OceanBase 首席执行官杨冰同日向内部发送全员信，他写道，OceanBase 正站在一个新阶段的起点，从做出世界级的数据库，到成为一家全球化的 AI Data Infra 公司。这个阶段发展速度会更快，要求更高，挑战更大，但市场空间巨大无比。他要求团队保持创新初心，专注做好数据，让中国原创的数据技术，服务全世界。 至于融资进展，杨冰表示：“ 融资交易目前仍在进行中 ，具体的融资信息将在 1 月份正式向大家说明。” 回顾 OceanBase"
+  },
+  {
+   "title": "腾讯光子推出 AI 互动影游 App“造化工坊”：打通 PC 创作 + 移动游玩，已上线 661 款作品",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/315.htm",
+   "published": "2026-12-01T12:40:21+00:00",
+   "age_hours": 1.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 1 日消息，腾讯旗下光子工作室群于 11 月 24 日正式推出了其 AI 互动游戏平台“造化工坊”，定位为一站式 AI 互动叙事创作与体验空间。 截至 12 月 1 日，该平台已上线 661 款互动影游类作品，覆盖恋爱、悬疑、科幻、古风等题材。 造化工坊移动端采用短视频化的信息流滑动逻辑，用户上下滑动即可浏览不同作品，点击后进入游玩界面。互动影游以影视化片段推进剧情，在关键节点向用户提供选项，不同选择导向不同支线与结局。 IT之家注：互动影游指用户选择驱动剧情分支的影视化游戏形态，区别于单向观看的短剧。平台同时设有肉鸽、卡牌、竞速、射击等小游戏和单机游戏内容。 除消费内容外"
+  },
+  {
+   "title": "国产算力换挡提速：DeepSeek 开源生产级昇腾推理代码，实现全球第一梯队低延迟和经济性",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/314.htm",
+   "published": "2026-12-01T12:35:48+00:00",
+   "age_hours": 1.4,
+   "score": 7.5,
+   "summary": "IT之家 12 月 1 日消息，DeepSeek 今日宣布，正式开源 DeepInfer 在华为昇腾平台上的 生产级推理代码 。本次开源版本系统性地优化了核心算子、通信与内存管理、推理流程与任务调度等。 DeepSeek 官方表示，基于本次已完成的优化， DeepInfer 在华为昇腾平台上实现了全球第一梯队的低延迟和经济性 ，并在生产环境中承接了 DeepSeek V4.1 Flash 的大规模用户流量。以下是该模型在华为昇腾 950DT-PC16 UBL128 机型上的实际线上运行数据： 据介绍，在平均 98K Tokens 的输入长度下， 模型的 P50 首字时延为 277ms ，单流输"
+  },
+  {
+   "title": "韩国考生涉嫌用微型摄像头参加大学入学考试作弊，警方已申请逮捕令",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/309.htm",
+   "published": "2026-12-01T12:05:19+00:00",
+   "age_hours": 1.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 1 日消息，据央视新闻今日报道，韩国一名 20 多岁考生涉嫌在汉阳大学入学论述考试中使用微型摄像头等电子设备作弊。首尔城东区警方今日对该考生申请逮捕令。 据韩联社报道，这名考生于 11 月 29 日参加汉阳大学 2027 学年度随时招生论述考试时，因考试期间前往洗手间的行为异常，引起监考人员注意。随后，校方检查发现了涉嫌用于作弊的电子设备，并向警方报案。 警方调查发现，该考生涉嫌将微型摄像头藏在身上，同时将手机放置在洗手间内，以此实施作弊。警方随后将其当场逮捕，并查扣手机、微型摄像头、存储设备及读卡器等物品。该考生已承认被查扣的设备归其所有。 警方表示，考虑到案件性质严重，"
+  },
+  {
+   "title": "英伟达发布 Nemotron 4 Super 开源模型：吞吐量最高提升 5 倍，2027 年初上线",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/306.htm",
+   "published": "2026-12-01T11:50:28+00:00",
+   "age_hours": 2.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 1 日消息，英伟达今日在华盛顿 GTC 大会上宣布扩展其开源模型阵容，Nemotron 4 系列的首款模型 Nemotron 4 Super 将于 2027 年初发布，后续还将推出 Ultra 和 Lightning 两种规格。 该模型在编程、数学和多语言基准测试中的 Token 吞吐量最高可提升至 5 倍，同时保持前沿级准确性，面向长时间运行的编程与企业知识工作智能体。 IT之家注：Token 吞吐量指模型单位时间内处理或生成的词元数量，直接影响推理效率与单 GPU 可服务的用户规模。 英伟达称，该模型面向长时间运行的企业级 AI Agent，在编程、数学和多语言基准测试"
+  },
+  {
+   "title": "梁文锋加快布局物理 AI，DeepSeek 被曝小规模招聘具身智能人才",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/296.htm",
+   "published": "2026-12-01T11:18:07+00:00",
+   "age_hours": 2.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 1 日消息，据投资界今日报道，有猎头人士透露 DeepSeek 团队正在招聘具身智能方向人才，岗位“除了模型，也有本体层面的”。 招聘消息在 11 月中旬流出，但 DeepSeek 官网投递通道暂未出现相关岗位，目前并未大范围推进。 IT之家注：具身智能指拥有物理实体、能与真实环境交互的智能系统，并不单指人形机器人。 一位尝试争取该岗位的应聘者表示，交流下来感觉对方想要做过大规模训练的人选。另有猎头人士称，当前具身方向招聘基本以实习、应届和校招背景较好的同学为主，不少具身方向在读博士或应届博士对此兴趣颇高。 在此之前，2026 年 5 月，梁文锋曾在一场投资者交流会中描述 "
+  },
+  {
+   "title": "上海交警启用摄像头查处“使用辅助驾驶时双手脱离方向盘”行为，部分车主称被罚 200 元、扣 3 分",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/247.htm",
+   "published": "2026-12-01T10:35:44+00:00",
+   "age_hours": 3.4,
+   "score": 7.5,
+   "summary": "IT之家 12 月 1 日消息，近期有不少网友称上海交警开始利用摄像头查处“使用辅助驾驶时双手脱离方向盘”行为，例如一位网友称自己被罚款 200 元、扣 3 分，交警向其“当面提供了龙门架摄像头拍摄的照片证据”。 IT之家注意到，此前最高法发布指导性案例，明确车载辅助驾驶系统不能代替驾驶人成为驾驶主体，驾驶人激活车载辅助驾驶功能后，仍是实际执行驾驶任务的人，负有确保行车安全的责任。开车时使用“智驾”，仍需驾驶人全程保持专注，时刻留意路况车况，不能分心、疲劳驾驶。 相关阅读： 《 辅助驾驶≠自动驾驶：高速上方向盘脱手用“智驾”男子被处罚 》"
+  },
+  {
+   "title": "英伟达 Cerebras 牵手，共推异构 AI 推理算力组合",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/216.htm",
+   "published": "2026-12-01T10:07:10+00:00",
+   "age_hours": 3.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 1 日消息，Cerebras Systems、NVIDIA（英伟达）当地时间今日宣布展开多年期战略合作，将两家企业的加速计算硬件以及 NVIDIA Dynamo 开源推理框架相结合， 分解推理任务至最适芯片 。 Cerebras 的晶圆级芯片配备大容量 SRAM，非常适合 AI 推理中的解码（词元生成）任务；而 NVIDIA 的超级芯片则在 AI 推理预填充（提示处理）中拥有更高效率。 将两者部署在单一互联集群中 ， 可实现更快的整体推理表现 。 双方将首先构建 NVIDIA GB300 NVL72 + Cerebras CS-3 的系统，并在明年扩展到 NVIDIA Ve"
+  },
+  {
+   "title": "英伟达发现 Groq 3 LPX 意外适合量子计算：量子纠错解码性能接近提升 14 倍、准确率提升 5 倍",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/214.htm",
+   "published": "2026-12-01T10:07:09+00:00",
+   "age_hours": 3.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 1 日消息，英伟达在 GTC 华盛顿峰会上宣布，其 Groq 3 LPX 系统在量子纠错解码领域取得大幅突破。 据介绍，该方案在运行量子纠错解码算法时，准确率最高提升 5 倍，性能接近提升 14 倍。英伟达称，这些算法是构建实用化量子超级计算机所需的关键技术之一。 目前，业界预计，具备容错能力的量子计算机需要使用数万至数百万个存在噪声的物理量子比特。量子纠错技术需要通过解码算法识别并处理错误，而如何同时实现高准确率和低延迟，一直是相关技术发展的瓶颈。 英伟达表示，Groq 3 LPX 最初面向推理任务设计，此次研究发现其也适用于量子纠错解码。使用该系统进行解码，可使运行具有"
+  },
+  {
+   "title": "英伟达联合供应链伙伴扩大美国制造：计划在美生产 5000 亿美元算力基础设施，提供超 30 万个岗位",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/218.htm",
+   "published": "2026-12-01T10:07:11+00:00",
+   "age_hours": 3.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 1 日消息，当地时间 12 月 1 日，英伟达在 GTC 大会上宣布，将与多家供应链合作伙伴扩大美国计算系统及零部件生产，计划在当地生产价值最高 5,000 亿美元 （IT之家注：现汇率约合 3.33 万亿元人民币） 的先进计算基础设施，预计 2026 年美国数据中心投资可支持超过 30 万个美国制造业岗位。 英伟达宣布，正与多家合作伙伴扩大美国制造业产能，以满足加速计算需求，同时通过工业软件、AI 智能体和物理仿真技术，推动美国制造业生产流程升级。相关合作覆盖产品设计、工厂规划、生产运营和质量检测等环节，涉及半导体、光通信、汽车、工程机械等行业。 此次合作伙伴包括安靠（A"
+  },
+  {
+   "title": "英伟达推出 GeoNeMo 地理空间开源工具包，利用 AI 智能体加速卫星数据分析速度",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/209.htm",
+   "published": "2026-12-01T10:06:58+00:00",
+   "age_hours": 3.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 1 日消息，英伟达宣布推出全新开源工具包 GeoNeMo，该工具包旨在帮助开发者构建地理空间基础模型和 AI 智能体，加快卫星数据分析速度，为野火监测、农作物管理及自然灾害应急响应等场景提供支持。 英伟达表示，现阶段全球卫星数据能够帮助社区监测野火、追踪农作物生长情况并应对自然灾害，但将卫星观测结果转化为实际可用的信息往往需要数小时甚至数天，可能延误应急响应，增加人员伤亡风险。英伟达 GeoNeMo 工具旨在缩短这一处理周期，让相关机构更快获得可用于决策的地理空间信息。 具体来看，GeoNeMo 主要整合了 AI 智能体技能与工具，以及用于加速地理空间和雷达数据处理的 NV"
+  },
+  {
+   "title": "助力 AI 管控：英伟达推出 Model Risk Bench 模型风险评估套件",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/210.htm",
+   "published": "2026-12-01T10:07:03+00:00",
+   "age_hours": 3.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 1 日消息，英伟达宣布推出 Model Risk Bench 工具集。该项目基于英伟达与微软此前在风险管理和模型评估领域的联合研究成果，并吸纳了行业生态合作伙伴的贡献，旨在帮助开发者和企业识别 AI 模型潜在风险、评估风险缓解措施的实际效果。 英伟达表示，Model Risk Bench 汇集了统一的风险定义、评估方法以及针对性的后训练技术，为开发者提供了一套实用的模型风险管理方案，覆盖从发现模型弱点到衡量风险缓解措施效果的完整流程。 在风险检测与缓解方面，其中思科贡献了模型及配套工具，涉及代码安全、工具调用检测、个人信息保护、模型来源追溯以及内容安全等领域。Goodfir"
+  },
+  {
+   "title": "卢伟冰暗示小米 18 标准版手机发布将近：“好饭不怕晚”，快了",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/222.htm",
+   "published": "2026-12-01T10:09:02+00:00",
+   "age_hours": 3.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 1 日消息，小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰今日发文，回应了小米 18 标准版机型何时发布这一问题。他表示：“ ‘好饭不怕晚’，快了。 ” 博主 @数码闲聊站 则透露， 小米 18 标准版新机的量产机升配了 ，称“比预期更值得等”。 综合IT之家此前报道，目前小米 18 系列共推出了三款机型，分别是小米 18 Fold、小米 18 Pro Max 和小米 18 Pro。今年 11 月底，小米创始人、董事长兼 CEO 雷军到访新浪微博总部时，遇到了小米 1 老用户现场催更小米 18。 他表示自己非常感动，仿佛回到了 15 年前小米手机刚刚发布 。 ▲"
+  },
+  {
+   "title": "ISHO App 上线华为应用市场：今日宜休王来发文致谢鸿蒙团队，透露有派人现场支持",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/192.htm",
+   "published": "2026-12-01T09:43:13+00:00",
+   "age_hours": 4.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 1 日消息， 今日宜休旗下应用程序 ISHO 已推出鸿蒙版 ，并在华为应用市场 App Gallery 上架。 IT之家注意到，今日宜休品牌与市场负责人王来发文向鸿蒙团队致谢，并透露团队拉了专门的沟通群， 并派人现场支持 。 据官方介绍，ISHO 是一款帮助你理解睡眠和精力状态的 App，它会基于 ISHO 硬件的数据洞察分析你每天的精力状态，预测全天 24 小时精力波动走势，并通过 AI 的分析能力来定位真正的影响因素。 据IT之家此前报道，今日宜休科技公司创始人王腾曾在微博表示， ISHO 鸿蒙版的适配进度落后，华为开发团队特意拉了小群来支持今日宜休 。当时，该应用程序"
+  },
+  {
+   "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/514115.html",
+   "published": "2026-12-01T04:01:15+00:00",
+   "age_hours": 10.0,
+   "score": 7.5,
+   "summary": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题"
+  },
+  {
+   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "published": "2026-11-30T21:17:40+00:00",
+   "age_hours": 16.7,
+   "score": 7.5,
+   "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement."
+  },
+  {
+   "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+   "published": "2026-11-30T20:09:28+00:00",
+   "age_hours": 17.9,
+   "score": 7.5,
+   "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook."
+  },
+  {
+   "title": "Google backtracks on controversial AI training policy",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "published": "2026-11-30T16:44:41+00:00",
+   "age_hours": 21.3,
+   "score": 7.5,
+   "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
+  },
+  {
+   "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+   "published": "2026-11-30T16:15:45+00:00",
+   "age_hours": 21.8,
+   "score": 7.5,
+   "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
+  }
+ ]
+}
