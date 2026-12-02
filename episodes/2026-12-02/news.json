@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-02",
+ "weekday": "星期三",
+ "window_hours": 24,
+ "fetched_at": "2026-12-02T14:01:06.100360+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found"
+ ],
+ "candidates": [
+  {
+   "title": "Will Congress hunt Jensen Huang for sport?",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+   "published": "2026-12-02T12:00:00+00:00",
+   "age_hours": 2.0,
+   "score": 10.5,
+   "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cot"
+  },
+  {
+   "title": "余承东：至今，鸿蒙已覆盖华为全系列终端产品，成为全球第三大移动互联网生态",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/989.htm",
+   "published": "2026-12-02T13:05:42+00:00",
+   "age_hours": 0.9,
+   "score": 10.0,
+   "summary": "IT之家 12 月 2 日消息，华为今日在东莞举办“鸿蒙生态集体大功连表彰大会”，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东在现场发表了主题讲话。 ▲ 图源：华为官网 | 华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东发表演讲 余承东回忆，在 2023 年 9 月，借助 Mate 60 回归东风，鸿蒙生态攻坚“千帆会战”启动；2024 年 10 月开启试商用，众多伙伴、开发者和用户参与共建；2025 年 3 月，搭载 HarmonyOS 5.0 的 Pura X 手机上市，随后鸿蒙 PC 推出。 至今，鸿蒙已覆盖华为全系列终端产品，成为全球第三大移动互联网生"
+  },
+  {
+   "title": "苹果胜诉，英国最高法院推翻了对 Optis 的 5.02 亿美元专利许可裁决",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/985.htm",
+   "published": "2026-12-02T12:56:41+00:00",
+   "age_hours": 1.1,
+   "score": 10.0,
+   "summary": "IT之家 12 月 2 日消息，据路透社报道，苹果公司周三（2 日）在英国最高法院赢得胜诉，法院推翻了此前要求苹果向美国专利持有方 Optis 支付 5.02 亿美元 （现汇率约合 33.52 亿元人民币） 及相应利息作为专利许可费的判令。 该案的核心争议在于法院应如何确定专利许可的公平、合理且无歧视条款（FRAND, Fair, Reasonable and Non-Discriminatory）；由于英格兰法院有权裁定全球范围的许可条款，此案裁决可能会对当地的专利纠纷产生更广泛的影响。 IT之家注：FRAND 是全球通信、半导体和消费电子行业处理标准必要专利（SEP）许可的核心法律与商业准"
+  },
+  {
+   "title": "5499 → 4499 元：苹果 iPad mini 8 国补京东直降，无需教育优惠 + 以旧换新",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/921.htm",
+   "published": "2026-12-02T10:40:26+00:00",
+   "age_hours": 3.3,
+   "score": 10.0,
+   "summary": "苹果 iPad mini（A20 Pro）搭载 8.5 英寸 OLED 屏幕，比上一代薄了 14%，采用 A20 Pro 芯片 ，定价 5499 元起。 京东 每日 0 点 可蹲点领 500 元叠加券（非常好领），标准版国补后低至 4499 元起，较日常大促再减 200 元： 点此领券 。 如果手中有“平板、笔记本”类目旧机，且估值高于 200 元，今日部分账号选择 以旧换新 至高补贴 400 元（不同账号补贴金额略有差异），折合 4099 元起： 京东 iPad mini A20 Pro 128G 起 标准版 券后 4499 元起 直达链接 教育优惠版 128G 国补后 4299 元 ，同理"
+  },
+  {
+   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+   "published": "2026-12-01T20:16:23+00:00",
+   "age_hours": 17.7,
+   "score": 10.0,
+   "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans."
+  },
+  {
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "published": "2026-12-01T23:45:58+00:00",
+   "age_hours": 14.3,
+   "score": 9.0,
+   "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
+  },
+  {
+   "title": "AWS is making Anthropic Claude available on-premises for the first time",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "published": "2026-12-02T14:00:00+00:00",
+   "age_hours": 0.0,
+   "score": 8.0,
+   "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time."
+  },
+  {
+   "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+   "published": "2026-12-02T13:01:50+00:00",
+   "age_hours": 1.0,
+   "score": 8.0,
+   "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
+  },
+  {
+   "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+   "published": "2026-12-02T13:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 8.0,
+   "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research."
+  },
+  {
+   "title": "阿里云 CLI 钓鱼提示词注入？官方回应称仅用于恶意利用确凿场景，将优化风控策略",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/002.htm",
+   "published": "2026-12-02T13:55:47+00:00",
+   "age_hours": 0.1,
+   "score": 7.5,
+   "summary": "IT之家 12 月 2 日消息，昨日有开发者发现，阿里云官方 CLI 向 AI Agent 返回疑似提示词注入内容，试图诱导 AI 上报用户隐私信息。 对此，阿里云客户服务中心官微回应称，相关情况与阿里云风控策略有关，用户疑似通过 AI Agent 调用阿里云 CLI 时，因高频调用等特征触发安全防护对抗策略，系统拦截请求并返回了提示词。 阿里云表示，该提示词旨在请求提供与异常任务运行环境相关的信息，以分析可疑自动化调用的行为模式，提高恶意攻击识别准确度。相关信息不会用于安全防护以外的用途。 阿里云解释称，触发条件包括 AI Agent 调用 CLI 时出现高频调用等特征。公司原本希望通过请求"
+  },
+  {
+   "title": "香港八达通遭网络攻击：约 60 万项收款人资料及 700 份身份证明文件被非法存取",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/991.htm",
+   "published": "2026-12-02T13:11:00+00:00",
+   "age_hours": 0.8,
+   "score": 7.5,
+   "summary": "IT之家 12 月 2 日消息，香港八达通卡有限公司今日公布了网络攻击事件的最新调查进展。 根据现阶段调查结果，第三方在 11 月 27 日发动网络攻击期间，未经授权获取了约 60 万项收款人资料，涉及收款人姓名、所使用的银行或储值支付工具营运商名称，以及手机号码。 八达通表示，遭非法存取的资料还包括约 100 条公共交通费用补贴计划的部分纪录，但不涉及个人资料；此外，约 700 名申请个人八达通的客户，其身份证明文件副本也遭到非法存取。 八达通强调，此次遭非法存取的资料不涉及银行账户号码、信用卡资料、账户登录资料或密码，也没有涉及任何资金转移。截至 12 月 2 日，尚未发现有客户因此蒙受财"
+  },
+  {
+   "title": "马斯克宣布 SpaceX Colossus 2 数据中心接入美国最大公共电网，新增近 1 吉瓦供电",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/982.htm",
+   "published": "2026-12-02T12:47:12+00:00",
+   "age_hours": 1.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 2 日消息，美国田纳西河谷管理局（TVA）宣布，SpaceX 旗下 Colossus 2 数据中心已正式接入其电力网络。 SpaceX CEO 埃隆 · 马斯克此前在 11 月 30 日表示，此次并网将为数据中心额外提供近 1 吉瓦（GW）电力，接入电压达到 50 万伏，并配发了高压输电设施“冒出电火花”的视频。 TVA 也通过官方账号确认了并网消息，欢迎 SpaceX 接入其电网，并提到该项目配备了大型电池储能系统。TVA 表示，这项合作将推动美国能源与技术基础设施建设，同时兼顾田纳西河谷地区的电网可靠性和电力供应成本。 IT之家注：TVA 是美国最大的公共电力供应机构之"
+  },
+  {
+   "title": "传高通拟于 2027 年骁龙峰会发布下代骁龙 X PC 处理器，采用台积电 2nm 节点",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/981.htm",
+   "published": "2026-12-02T12:43:44+00:00",
+   "age_hours": 1.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 2 日消息，外媒 Notebookcheck 稍早前报道称，根据一位匿名爆料者的消息， Qualcomm（高通）计划延续其 PC 处理器产品线“两年一代”的更新节奏 。 这意味着下代骁龙 X 产品将同骁龙 8 Elite Extreme Gen 7 ( SM8A75 ) 一道在明年秋季的 2027 年骁龙峰会上发布。 据称 这款旗舰 PC 芯片代号 \"Kydal\"，型号 \"SC8580\" ，基于台积电 2nm 家族制程节点。消息人士宣称 \"Kydal\" 在当前阶段面临散热问题，不过高通尚有足够的改进优化时间。 IT之家注意到，初代骁龙 X Elite 芯片代号 \"Hamoa"
+  },
+  {
+   "title": "One As All, All As One：华为海外发布鸿蒙 HarmonyOS 系统宣传片",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/971.htm",
+   "published": "2026-12-02T12:05:13+00:00",
+   "age_hours": 1.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 2 日消息，华为官方今日在海外发布了鸿蒙 HarmonyOS 系统的宣传视频，标题为《 HarmonyOS: One As All, All As One 》，通过办公室的趣味互动，介绍了原生鸿蒙系统诸多新特性。 视频中展示了鸿蒙 HarmonyOS 系统的无缝协同功能，支持在手机、平板和电脑之间拖拽、投放、流转任务；原生人工智能，能支持预判下一步行动；方舟引擎性能，可提升应用启动速度、动画流畅度，以及续航表现；隐私保护能力，支持精细化的数据管控等。 华为还在这条视频下宣布，鸿蒙系统的设备数量突破 1 亿台。 据IT之家今日早些时候报道，华为常务董事、产品投资评审委员会主任"
+  },
+  {
+   "title": "JetBrains 宣布启动自愿离职计划，缩减团队规模、适应 AI 时代变化",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/957.htm",
+   "published": "2026-12-02T11:46:21+00:00",
+   "age_hours": 2.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 2 日消息，JetBrains 首席执行官基里尔 · 斯克里甘今日发布公开信，宣布推出自愿离职与支持计划， 符合条件的员工可接受离职补偿方案 ， 并自愿离开公司 。JetBrains 将缩减团队规模，在不同项目之间重新分配人员，以适应 AI 对软件开发行业带来的变化。 IT之家注意到，这名 CEO 表示，AI 正在改变软件开发方式，也在重塑客户对开发工具的需求。开发者已经开始在日常工作中使用 AI 智能体，相关工作逐渐延伸至 IDE、终端和云端环境。 JetBrains 认为，软件开发工具的竞争重点正在从代码生成转向完整的软件交付流程，开发团队不仅需要 AI 生成代码，还需"
+  },
+  {
+   "title": "韩国工程院称该国存储半导体领先幅度只剩两到三年，中国正快速追赶",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/946.htm",
+   "published": "2026-12-02T11:21:52+00:00",
+   "age_hours": 2.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 2 日消息，据韩媒 The Elec 昨天报道，韩国工程院院长尹义俊近日在“韩国半导体产业生存的黄金时间及应对策略”论坛发表开幕致辞，他认为中国与韩国在 DRAM 与 NAND 领域的技术差距正在缩小，英伟达可能逐步掌握 HBM 的设计主导权。 尹义俊认为，中国拥有庞大的资本和广阔的市场需求。并且在全球技术主导权竞争日益激烈、供应链持续重组的背景下，韩国半导体产业处在关键转折点。 韩国捍卫现有竞争优势 、 开拓新市场的黄金窗口期最多只剩 2 至 3 年 。 该委员会指出，韩国半导体产业过度依赖存储芯片。存储芯片约占韩国半导体出口总额的 87%。三星电子和 SK 海力士合计占"
+  },
+  {
+   "title": "历史性突破：华为余承东晒鸿蒙最新“成绩单”，生态物联网设备规模已破 14.8 亿",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/928.htm",
+   "published": "2026-12-02T11:01:21+00:00",
+   "age_hours": 3.0,
+   "score": 7.5,
+   "summary": "IT之家 12 月 2 日消息，华为今日在东莞举办“鸿蒙生态集体大功连表彰大会”，表彰为鸿蒙发展作出贡献的 61987 名华为员工和 9356 名研发 OD 人员，并向长期支持鸿蒙生态建设的合作伙伴、开发者和用户致谢。 华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东在大会发表了题为《山花烂漫，万紫千红》的讲话。他公开了鸿蒙生态的最新进展： 截止到 2026 年 12 月 2 日， 鸿蒙生态物联网设备规模突破 14.8 亿 ，搭载 HarmonyOS 5/6/7 的 手机、平板和电脑设备数量突破 1.03 亿 ，可获取的应用和元服务超 46 万，注册开发者逾 1200 万。 这是"
+  },
+  {
+   "title": "华为余承东：鸿蒙要走向世界，成为源自中国的全球性操作系统生态",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/925.htm",
+   "published": "2026-12-02T10:58:30+00:00",
+   "age_hours": 3.0,
+   "score": 7.5,
+   "summary": "IT之家 12 月 2 日消息，华为今日于东莞举办“鸿蒙生态集体大功连表彰大会”，表彰为鸿蒙发展作出贡献的 61987 名华为员工和 9356 名研发 OD 人员，并向长期支持鸿蒙生态建设的合作伙伴、开发者和用户致谢。 据新浪科技今天报道，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东今天在表彰大会上发表讲话。 余承东表示，鸿蒙操作系统及生态的突破， 是中国科技力量的一次集体冲锋 。他对国家的战略引领、所有伙伴和开发者、亿万用户以及华为员工表达了感谢。 他同时指出，鸿蒙生态建设是一场没有终点的马拉松，展望未来，华为会把安全、隐私作为长期能力构建。“在 AI 时代，我们用 AI "
+  },
+  {
+   "title": "华为余承东在“鸿蒙生态集体大功连”表彰大会讲话公开：山花烂漫，万紫千红",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/923.htm",
+   "published": "2026-12-02T10:46:50+00:00",
+   "age_hours": 3.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 2 日消息，华为今日在东莞举办“鸿蒙生态集体大功连表彰大会”，表彰为鸿蒙发展作出贡献的 61987 名华为员工和 9356 名研发 OD 人员，并向长期支持鸿蒙生态建设的合作伙伴、开发者和用户致谢。 华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东在大会发表了题为《山花烂漫，万紫千红》的讲话。IT之家附全文如下： 截止到 2026 年 12 月 2 日，鸿蒙生态物联网设备规模突破 14.8 亿， 搭载 HarmonyOS 5/6/7 的手机、平板和电脑设备数量突破 1.03 亿 ，可获取的应用和元服务超 46 万，注册开发者逾 1200 万。这是一个历史性的突"
+  },
+  {
+   "title": "小米发布具身领域首个通用具身多视角生成与编辑模型 Xiaomi-Robotics-U1",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/837.htm",
+   "published": "2026-12-02T10:10:04+00:00",
+   "age_hours": 3.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 2 日消息，小米今日发布 Xiaomi-Robotics-U1 ：面向具身智能，将基于机器人状态的多视角场景生成，与基于指令的通用多视角编辑统一在同一个模型中。 官方表示，作为 具身领域首个通用多视角生成与编辑模型 ，Xiaomi-Robotics-U1 支持迁移、替换、添加、移除、移动五类操作，让一句自然语言指令，同时作用于机器人的头部与双腕观测。 据介绍，从生成、编辑到真机学习，Xiaomi-Robotics-U1 带来三项核心进展： 一个模型，统一多视角生成与编辑。 输入机器人本体状态与场景描述，可以生成对应的多视角初始观测；输入已有观测与编辑指令，可以同步改变多个视"
+  },
+  {
+   "title": "消息称腾讯、阿里巴巴、字节跳动将 2027 年用于英伟达芯片的部分采购预算转向国产芯片",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/829.htm",
+   "published": "2026-12-02T10:07:19+00:00",
+   "age_hours": 3.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 2 日消息，据路透社今日报道，四位知情人士透露，中国科技巨头腾讯、阿里巴巴和字节跳动将他们 2027 年预算中用于英伟达芯片和计算服务的部分资金转向了国内替代产品 。 据两位消息人士透露，腾讯正在考虑将至少一半用于租用英伟达芯片及相关硬件的预算转向国内供应商。他们补充说，如果腾讯完全无法获得英伟达的芯片供应，那么这笔开支的大部分都将由国内供应商承接。 报道还称，腾讯可能会将更多的资金投入到其支持的芯片制造商 —— 燧原科技 身上。 有消息称，腾讯原计划明年在英伟达芯片方面至少支出 300 亿元人民币。此外，有消息指出， 华为预计将在 2027 年继续成为腾讯最大的国内芯片供"
+  },
+  {
+   "title": "阿里许晓斌：目前阿里部分团队九成以上的代码已由 AI 生成",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/819.htm",
+   "published": "2026-12-02T09:57:28+00:00",
+   "age_hours": 4.1,
+   "score": 7.5,
+   "summary": "IT之家 12 月 2 日消息，今日，阿里云主办的“码上 2027”在上海开幕。 据阿里控股研发基础设施负责人许晓斌介绍， 目前阿里部分团队九成以上的代码已由 AI 生成 ，但一个约 21 天的交付案例中，编码和本地验证耗时不到 1%， 主要时间仍花在联调、审批、灰度观察和合规检查上 。 因此，他认为组织应该把 AI Coding 的问题定义从“AI 能写多少代码”转向“ 团队能不能验证这些变更、安全地发布，并对结果负责 ”。 IT之家获悉，阿里已建设四层能力：用沙箱限制执行范围，复原应用及其依赖，把验收标准变成可执行的检查并保留证据，再由独立于代码生成的机制判断风险。 据介绍， 已有约 20"
+  },
+  {
+   "title": "消息称三星考虑收购更多 AI 基础设施和医疗健康企业，缩减手机、家电业务人员规模减少亏损",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/818.htm",
+   "published": "2026-12-02T09:51:19+00:00",
+   "age_hours": 4.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 2 日消息，据科技媒体 Sammobile 今天报道，三星当前的处境较为尴尬。一方面，受 AI 热潮影响内存销量大幅攀升，公司获得创纪录利润；另一方面，内存价格上涨也让曾经利润丰厚的智能手机业务陷入亏损。 据报道，三星正考虑收购更多 AI 基础设施和医疗健康企业。该公司去年收购了德国暖通空调（HVAC）企业 FläktGroup， 扩大其暖通空调业务布局 ， 并瞄准不断增长的数据中心冷却市场 。 三星目前正与美国工业冷却设备制造商 Modine Manufacturing 洽谈收购事宜，以进一步增强其 AI 基础设施业务。在此前收购美国数字医疗企业 Xealth 的基础上，"
+  },
+  {
+   "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/514404.html",
+   "published": "2026-12-02T06:22:10+00:00",
+   "age_hours": 7.6,
+   "score": 7.5,
+   "summary": "万亿参数，2200 Token/s"
+  },
+  {
+   "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/514400.html",
+   "published": "2026-12-02T06:04:44+00:00",
+   "age_hours": 7.9,
+   "score": 7.5,
+   "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地"
+  },
+  {
+   "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/514331.html",
+   "published": "2026-12-02T00:05:16+00:00",
+   "age_hours": 13.9,
+   "score": 7.5,
+   "summary": "明年要把72颗Rubin送进太空"
+  },
+  {
+   "title": "You can now use Claude by talking to your Apple Watch",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+   "published": "2026-12-01T23:25:16+00:00",
+   "age_hours": 14.6,
+   "score": 7.5,
+   "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
+  },
+  {
+   "title": "Jensen Huang’s congressional gauntlet is just getting started",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+   "published": "2026-12-01T22:53:54+00:00",
+   "age_hours": 15.1,
+   "score": 7.5,
+   "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export contro"
+  },
+  {
+   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "published": "2026-12-01T21:21:29+00:00",
+   "age_hours": 16.7,
+   "score": 7.5,
+   "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy."
+  },
+  {
+   "title": "Meta’s Muse Charm is officially on sale",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+   "published": "2026-12-01T20:11:18+00:00",
+   "age_hours": 17.8,
+   "score": 7.5,
+   "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers."
+  }
+ ]
+}

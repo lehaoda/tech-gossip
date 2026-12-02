@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-02",
+ "episode": "第23期",
+ "scenes": [
+  {
+   "type": "open",
+   "start": 0,
+   "end": 4
+  },
+  {
+   "type": "story",
+   "start": 5,
+   "end": 26,
+   "title": "黄仁勋国会质询第二幕",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics"
+  },
+  {
+   "type": "story",
+   "start": 27,
+   "end": 41,
+   "title": "鸿蒙破十四亿八千万设备",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/928.htm"
+  },
+  {
+   "type": "story",
+   "start": 42,
+   "end": 56,
+   "title": "苹果赢下英国最高法院官司",
+   "source": "路透社",
+   "link": "https://www.ithome.com/1/035/985.htm"
+  },
+  {
+   "type": "story",
+   "start": 57,
+   "end": 72,
+   "title": "SpaceX数据中心接入美国电网",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/982.htm"
+  },
+  {
+   "type": "story",
+   "start": 73,
+   "end": 95,
+   "title": "Character.AI拍卖用户聊天",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026-12-01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+  },
+  {
+   "type": "outro",
+   "start": 96,
+   "end": 102
+  }
+ ]
+}
