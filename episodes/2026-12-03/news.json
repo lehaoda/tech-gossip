@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-03",
+ "weekday": "星期四",
+ "window_hours": 24,
+ "fetched_at": "2026-12-03T14:03:25.733444+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found"
+ ],
+ "candidates": [
+  {
+   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+   "published": "2026-12-03T10:28:30+00:00",
+   "age_hours": 3.6,
+   "score": 10.5,
+   "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudfl"
+  },
+  {
+   "title": "小米 AI 眼镜 Pro 外观曝光：新增眼动识别，有望 12 月 10 日发布",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/621.htm",
+   "published": "2026-12-03T13:45:40+00:00",
+   "age_hours": 0.3,
+   "score": 10.0,
+   "summary": "IT之家 12 月 3 日消息，据微信公众号“XR Vision”今日爆料，小米 AI 眼镜二代将于 12 月 10 日发布，定名为小米 AI 眼镜 Pro，外观与一代产品差别不大。 据介绍，该产品支持 4 阵列麦克风 + 骨传导麦克风，采用 USB Type-C 接口充电。 结合该公众号此前爆料，这款智能眼镜的升级核心是影像能力提升，搭载眼动追踪及 5000 万像素的摄像头。主控芯片或为 BES2800 及高通 AR1+，相比一代产品有望改进镜腿厚度、电池续航以及佩戴舒适度。 据IT之家此前报道 ，小米 AI 眼镜旗舰新品今日在官网开启 1 元预定，并推出好礼三选一活动，包括 Xiaomi "
+  },
+  {
+   "title": "小米预告 AI 眼镜旗舰新品，预计近期发布",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/594.htm",
+   "published": "2026-12-03T12:17:32+00:00",
+   "age_hours": 1.8,
+   "score": 10.0,
+   "summary": "IT之家 12 月 3 日消息，小米 AI 眼镜旗舰新品今日在官网开启 1 元预定，并推出好礼三选一活动，包括 Xiaomi Tag UWB、20 英寸米家多彩旅行箱、爱奇艺黄金 VIP 会员月卡。 此前有报道显示小米 AI 眼镜 2 代或将于 12 月中旬与小米 18 标准版手机同步发布，并于当天上市开售。据悉，小米 AI 眼镜 2 代包括 Q95 Pro、Q 95Pro 多色版本 (电致变色镜片版本，提供四档镜片调节)、Q95 显示版本。 IT之家注： 小米首款 AI 眼镜于去年 6 月发布 ，定价 1999 元起。 该产品重量 40g，可选三种镜框，支持线下和线上配镜。该眼镜支持第一人称"
+  },
+  {
+   "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+   "published": "2026-12-03T12:00:00+00:00",
+   "age_hours": 2.1,
+   "score": 10.0,
+   "summary": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet."
+  },
+  {
+   "title": "Meta Quest Promo Codes and Coupons for December 2026",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/meta-quest-promo-code/",
+   "published": "2026-12-03T06:00:00+00:00",
+   "age_hours": 8.1,
+   "score": 9.5,
+   "summary": "Experience cutting-edge VR and save up to 20% with coupons for the latest games, Meta Quest 3, Ray-Ban AI glasses, and more deals."
+  },
+  {
+   "title": "墨西哥拟出台新规，要求 SpaceX 清理并运走火箭残骸",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/556.htm",
+   "published": "2026-12-03T10:37:54+00:00",
+   "age_hours": 3.4,
+   "score": 9.0,
+   "summary": "IT之家 12 月 3 日消息，据新华社今天报道，墨西哥官员近日表示，该国多个联邦部门正联合制订新规， 要求美国太空探索技术公司（SpaceX）清理并运走遗留在墨境内的火箭残骸 。 ▲ 图源：SpaceX 官网 IT之家从原报道获悉，墨西哥政府已对该公司此前涉嫌违规进入墨海域打捞部件一事展开调查。墨环境和自然资源部长阿莉西亚 · 巴尔塞纳 1 日在参议院接受问询后表示，该部正会同外交部等部门推进协调机制，环境部门将负责评估相关环境损害。"
+  },
+  {
+   "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+   "published": "2026-12-03T10:00:00+00:00",
+   "age_hours": 4.1,
+   "score": 9.0,
+   "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements."
+  },
+  {
+   "title": "早报｜华为给6.2万人升档涨薪/黄仁勋突然现身GTC大会，回应短暂离职/GTA6获评《时代》年度最佳游戏",
+   "source": "爱范儿",
+   "link": "https://www.ifanr.com/1697968?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-03T00:08:57+00:00",
+   "age_hours": 13.9,
+   "score": 8.0,
+   "summary": "· 三星否认设备体验部门拟裁员约一万人 · 张雪机车公布员工年货与年终奖，年终奖预计人均 1.5 万元 · 小红书将整治操纵「点点」推荐，涉事品牌可能被限制展示 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "title": "DeepSeek 发布开源 AI 风险管控文件：设三道“防线”，或为未来更强模型设开源门槛",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/622.htm",
+   "published": "2026-12-03T13:47:50+00:00",
+   "age_hours": 0.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 3 日消息，DeepSeek 官网透明度中心显示，DeepSeek 在本月发布了一份名为《 DeepSeek AI 系统性风险管理政策摘要 》文件。 文件提到，随着人工智能技术与创新的快速发展，模型能力大幅跃升。越来越多的研究表明，前沿通用人工智能模型可能已显现出引发系统性后果的风险潜力。此类风险通常被称为系统性风险、前沿风险（以下统称“系统性风险”）。 此次发布的政策旨在建立一套系统化、可操作、可演进的风险评估与管理框架， 用以识别、衡量和缓解本团队在模型全生命周期中可能面临的上述系统性风险 。 IT之家注意到，政策聚焦于 DeepSeek 所研发模型因其高影响力双重用途"
+  },
+  {
+   "title": "Anthropic 将在印度设立前沿 AI 应用实验室，进一步扩大政府、研究机构合作",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/602.htm",
+   "published": "2026-12-03T12:50:54+00:00",
+   "age_hours": 1.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 3 日消息，美国人工智能企业 Anthropic 今日表示，计划于 2027 年初在印度设立一家前沿 AI 应用实验室， 进一步扩大与印度政府部门 、 研究机构及非营利组织的合作 。 Anthropic 表示，该实验室初期将组建一家规模较小的工程师团队，直接与印度政府部门、国家级机构和非营利组织合作，将 Anthropic 现有的 AI 模型应用于公共部门。 Anthropic 首席全球事务官 Mariano-Florentino Cuéllar 表示：“印度有望利用前沿 AI，在推动全球各地区包容性发展方面发挥引领作用。” IT之家注意到，Anthropic 近期已经和多"
+  },
+  {
+   "title": "主动隐私视图技术兴起，预计 2026 年 APV OLED 显示器面板出货量达 1,650 万片",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/588.htm",
+   "published": "2026-12-03T11:54:09+00:00",
+   "age_hours": 2.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 3 日消息，12 月 3 日，Omdia 发布预测称，到 2033 年，配备主动隐私视图（Active Privacy View，APV）技术的 OLED 显示面板全球出货量将达到 9170 万片，约占 OLED 显示总出货量的 6.6%。 据 Omdia 公布的信息，受传统智能手机和笔记本电脑初步采用该技术的推动，预计 2026 年配备 APV 技术的 OLED 显示面板出货量将达到 1650 万片。 IT之家注意到，目前已有多款旗舰设备搭载该技术：三星电子 2026 年第一季度发布的 Galaxy S26 Ultra 采用三星显示的 APV 技术；华为第三季度发布的 M"
+  },
+  {
+   "title": "微软 CEO 纳德拉承认 Copilot 此前模型性能不足，难以胜任复杂 Excel 任务",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/580.htm",
+   "published": "2026-12-03T11:17:01+00:00",
+   "age_hours": 2.8,
+   "score": 7.5,
+   "summary": "IT之家 12 月 3 日消息，据科技媒体 Windows Latest 今天报道，微软 CEO 萨提亚 · 纳德拉近日在 Sources 播客节目表示，如今 Copilot 终于能够在 Excel 中构建复杂的多工作表商业模型，并允许用户进一步询问、分析和修改模型。这是因为微软有了足够强大的 AI 模型，能够胜任这些工作。 纳德拉表示，Copilot 过去一年企业付费订阅用户数已经超过 3000 万， 增长速度甚至超过了 Teams 。 不过他承认，Copilot 此前在 Excel 中的能力不足以处理复杂的业务模型，但商业客户还是得每个月为此支付了 30 美元 （IT之家注：现汇率约合 2"
+  },
+  {
+   "title": "比特币大跌！今日已有 13 个分别内含 50 枚 BTC 的沉寂约 17 年的地址被激活",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/535.htm",
+   "published": "2026-12-03T10:20:04+00:00",
+   "age_hours": 3.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 3 日消息，据界面新闻报道，Whale Alert 监测，1 个沉寂约 17 年的地址刚刚被激活，内含 50 枚 BTC。过去 15 分钟， 共有 7 个沉寂约 17 年的地址被激活，均内含 50 枚 BTC 。 加上此前的链上异动， 今日已共有 13 个分别内含 50 枚 BTC 的沉寂约 17 年的地址被激活 ，且一个内含 799 枚 BTC 的沉寂 10.7 年的地址被激活。 据IT之家今日早些时候报道，Anthropic 官网于当地时间 12 月 2 日发布公告， 亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和 Oracle 共"
+  },
+  {
+   "title": "SemiAnalysis：Claude 和谷歌 AI Ultra 最高订阅额度价值均超 1 万美元，为 ChatGPT 五倍以上",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/497.htm",
+   "published": "2026-12-03T09:46:52+00:00",
+   "age_hours": 4.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 3 日消息，半导体与 AI 行业研究机构 SemiAnalysis 今日发布最新报告称，按 API 标价折算，Claude Ultra 和谷歌 AI Ultra（20x）订阅计划，每月使用额度的等效价值均超过 1 万美元 （IT之家注：现汇率约合 66,750 元人民币） 。 假设用户每周用完全部额度，按 API 官方标价和典型的智能体编程 Token 构成计算。Claude Ultra 的使用额度（按 Claude Opus 5.5 算）价值 11726 美元，为月费的 58.6 倍。但如果将其换成 Claude Fable 5.2 后价值仅为 2460 美元，是月费的 "
+  },
+  {
+   "title": "华为详解鸿蒙终端设备数破亿台的意义：跨越规模临界点，已融入日常生活、深入千行百业",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/491.htm",
+   "published": "2026-12-03T09:34:10+00:00",
+   "age_hours": 4.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 3 日消息，今年 11 月 24 日，华为鸿蒙 HarmonyOS 终端设备数官宣破亿。数据来源于华为内部统计，基于搭载 HarmonyOS 5 / 6 / 7 的手机、平板和电脑设备数量突破 1 亿，统计时间截止至 2026 年 11 月 16 日。 同时，华为昨日也面向海外，宣布 HarmonyOS 终端设备数突破 1 亿。 针对“鸿蒙终端设备数量突破 1 亿台，对鸿蒙生态发展意味着什么？这个里程碑为何有意义？”这一问题，华为官方在官网中也给出了解答： 这标志着鸿蒙生态跨越规模临界点 ，已融入日常生活，深入千行百业，进入发展新阶段。这是由众多合作伙伴、开发者协同攻坚和集"
+  },
+  {
+   "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+   "published": "2026-12-03T02:27:25+00:00",
+   "age_hours": 11.6,
+   "score": 7.5,
+   "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - including about Huang'"
+  },
+  {
+   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "published": "2026-12-03T02:10:36+00:00",
+   "age_hours": 11.9,
+   "score": 7.5,
+   "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
+  },
+  {
+   "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+   "published": "2026-12-02T22:44:41+00:00",
+   "age_hours": 15.3,
+   "score": 7.5,
+   "summary": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market."
+  },
+  {
+   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+   "published": "2026-12-02T20:46:53+00:00",
+   "age_hours": 17.3,
+   "score": 7.5,
+   "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
+  },
+  {
+   "title": "Flo expands into telehealth with Flo Clinic, acquisition of Elektra Health",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/03/flo-expands-into-telehealth-with-flo-clinic-acquisition-of-elektra-health/",
+   "published": "2026-12-03T14:00:00+00:00",
+   "age_hours": 0.1,
+   "score": 7.0,
+   "summary": "Flo Clinic will initially offer care for perimenopause, with plans to expand into other areas of reproductive, hormonal, and overall health in the coming months."
+  },
+  {
+   "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
+   "source": "爱范儿",
+   "link": "https://www.ifanr.com/1698121?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-03T08:05:08+00:00",
+   "age_hours": 6.0,
+   "score": 7.0,
+   "summary": "从 HTTP 全面转向 HTTPS 花了整整十余年时间，留给人类的时间不多了。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+   "published": "2026-12-03T00:00:00+00:00",
+   "age_hours": 14.1,
+   "score": 7.0,
+   "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030."
+  },
+  {
+   "title": "The demand for frontier intelligence",
+   "source": "OpenAI Blog",
+   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "published": "2026-12-02T20:00:00+00:00",
+   "age_hours": 18.1,
+   "score": 7.0,
+   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+  },
+  {
+   "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+   "published": "2026-12-02T16:53:30+00:00",
+   "age_hours": 21.2,
+   "score": 7.0,
+   "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU."
+  },
+  {
+   "title": "米哈游：部分人员非法获取《星布谷地》未公开内容并传播，已启动法律程序",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/620.htm",
+   "published": "2026-12-03T13:43:42+00:00",
+   "age_hours": 0.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 3 日消息，12 月 3 日，国内游戏厂商米哈游旗下《星布谷地》官方运营团队在米游社社区发布《违规泄密问题等处理声明》，称已就未公开内容泄露与私服传播启动公司法律程序。 据官方声明，部分人员通过技术手段非法获取《星布谷地》未公开内容后， 在社交媒体制作并传播私服违规视频 。官方称，此类行为涉及非法泄密、侵犯著作权等违法情形，其中存在捏造、非真实的信息，对玩家造成误导。目前，已启动公司法律程序，对其行为进行了全面固证与调查，采取各项维权措施对相关泄密及私服侵权人员进行严肃追责。 声明还披露一起案件：侵权人董某（网名 LinXX）作为泄密团伙“TC”的组建者，长期通过技术手段非"
+  },
+  {
+   "title": "FromSoftware 新作《GHOSTLIGHTS》被曝 TGA 2026 公布，预计 2027 年底发售",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/614.htm",
+   "published": "2026-12-03T13:20:14+00:00",
+   "age_hours": 0.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 3 日消息，up 主 @龙崎棒棒糖 爆料称，FromSoftware 将在 TGA 2026 颁奖典礼上公布一款全新游戏，暂定名称为《GHOSTLIGHTS》。 据介绍，这是一款全新 IP，采用单人游戏形式，支持多平台，预计于 2027 年底或 2028 年初发售。 《GHOSTLIGHTS》将由《装甲核心 6：境界天火》制作人山村优（Masaru Yamamura）负责。游戏融合传统魂系探索与步行战斗玩法，同时加入名为“Ghostlights”的机械装甲，玩家可以在游戏世界中寻找并获得这些装甲。 这些机械装甲不仅能够用于战斗，还可以帮助玩家在游戏世界中移动和探索。游戏还将"
+  },
+  {
+   "title": "华为鸿蒙终端设备数破亿后：HarmonyOS 7.0.0（API 26.0.0）设备量占比跃升至 89.20%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/613.htm",
+   "published": "2026-12-03T13:19:52+00:00",
+   "age_hours": 0.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 3 日消息，华为开发者官网今日更新了存量设备 API 版本使用数量参考。截至 2026 年 12 月 1 日，HarmonyOS 设备各 API 版本使用量占比如下（数据约 15 天进行一次更新，开发者可根据占比来为应用合理定义需要兼容的 API 版本）： HarmonyOS 版本 API 版本 设备量占比 7.0.0 26.0.0 89.20% 6.1.0 6.1.1(24) 6.30% 6.1.0 6.1.0(23) 3.05% 6.0.0 6.0.2(22) 0.96% 6.0.0 6.0.1(21) 0.29% 6.0.0 6.0.0(20) 0.02% 5.1.0"
+  },
+  {
+   "title": "微软承认 Win11 更新引发 Autodesk 云端文件同步异常，Revit 文件可能无法正常打开",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/606.htm",
+   "published": "2026-12-03T12:55:15+00:00",
+   "age_hours": 1.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 3 日消息，微软确认，部分 Win11 设备在安装 2026 年 11 月安全更新后，Autodesk Desktop Connector 出现云端文件同步异常的现象，可能导致下载的文件内容损坏或无法正常读取。 此次问题涉及安全更新 KB5132061 和热补丁 KB5132043。受影响设备运行 Win11 24H2 或更高版本，使用 Autodesk Desktop Connector 同步云端文件时，可能遇到文件内容无法读取的情况。 IT之家注：Autodesk Desktop Connector 是一款桌面工具，可将 Autodesk Construction Cl"
+  },
+  {
+   "title": "小米 18 标准版人像样张实拍：双 2 亿徕卡影像，长焦人像拍出氛围感",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/605.htm",
+   "published": "2026-12-03T12:52:54+00:00",
+   "age_hours": 1.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 3 日消息，今天上午 小米举办小米 18 影像沟通会 ，正式公布了小米 18 标准版的影像配置。作为小米 2026 年的收官之作，官方称其带来了小米标准版史上最大影像跃升。 外观方面，小米 18 新增纯净白色版本，相机 Deco 回归经典家族式设计，整体看起来更加简约协调。新机采用自主光学设计，在提升影像硬件规格的同时，镜头模组也没有采用过于夸张的长焦镜头造型。 影像配置上，小米 18 搭载徕卡双 2 亿大底影像系统，其中包括首颗国产 22nm 两亿像素传感器 —— 光影猎人 960，支持 15EV 高动态范围，以及全焦段「25MP + 动态照片」直出。同时，新机还延续了口"
+  },
+  {
+   "title": "江铃域虎穿越版皮卡上市：10.58 万元起，配 AT 全地形胎与分时四驱",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/600.htm",
+   "published": "2026-12-03T12:41:00+00:00",
+   "age_hours": 1.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 3 日消息，江铃域虎穿越版正式上市，共推出 4 款车型，官方指导价区间为 10.58 万元至 13.18 万元。 车型 官方指导价 MT 舒享款国六柴油两驱标轴 10.58 万元 MT 舒享款国六柴油四驱标轴 11.88 万元 AT 舒享款国六柴油两驱标轴 11.88 万元 AT 舒享款国六柴油四驱标轴 13.18 万元 官方同步推出四重首发购车权益：购车即享 5000 元现金补贴，增换购可享受 5000 元专项补贴，提供 2 年 8 万元免息金融政策，首任车主可享受发动机及变速箱终身质保。 外观方面，新车配备 LED 大灯及延时关闭功能，外后视镜支持电动调节，引擎盖配气动"
+  }
+ ]
+}

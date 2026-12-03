@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-03",
+  "episode": "第24期",
+  "scenes": [
+    {"type": "open", "start": 0, "end": 2},
+    {"type": "story", "start": 3, "end": 30, "title": "黄仁勋国会作证 走私疑云升级", "source": "WIRED", "link": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/"},
+    {"type": "story", "start": 31, "end": 46, "title": "八大巨头联名催加密升级", "source": "The Verge", "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"},
+    {"type": "story", "start": 47, "end": 54, "title": "OpenAI 撤供 Cursor", "source": "TechCrunch", "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"},
+    {"type": "story", "start": 55, "end": 60, "title": "Copilot 以前在割韭菜", "source": "IT之家", "link": "https://www.ithome.com/1/036/580.htm"},
+    {"type": "story", "start": 61, "end": 65, "title": "DeepSeek 给开源设红线", "source": "IT之家", "link": "https://www.ithome.com/1/036/622.htm"},
+    {"type": "outro", "start": 66, "end": 74}
+  ]
+}
