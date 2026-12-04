@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-04",
+ "weekday": "星期五",
+ "window_hours": 24,
+ "fetched_at": "2026-12-04T14:01:09.778661+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found"
+ ],
+ "candidates": [
+  {
+   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+   "published": "2026-12-04T00:14:12+00:00",
+   "age_hours": 13.8,
+   "score": 10.0,
+   "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
+  },
+  {
+   "title": "9 big moments from Jensen Huang’s hearing",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+   "published": "2026-12-03T21:47:18+00:00",
+   "age_hours": 16.2,
+   "score": 10.0,
+   "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvid"
+  },
+  {
+   "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+   "published": "2026-12-03T17:36:34+00:00",
+   "age_hours": 20.4,
+   "score": 10.0,
+   "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee."
+  },
+  {
+   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "published": "2026-12-03T16:40:08+00:00",
+   "age_hours": 21.4,
+   "score": 10.0,
+   "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers."
+  },
+  {
+   "title": "“特斯拉辅助驾驶”中国道路实测视频上线官网：首页第一屏展示，FSD 入华在即",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/241.htm",
+   "published": "2026-12-04T10:56:05+00:00",
+   "age_hours": 3.1,
+   "score": 9.0,
+   "summary": "IT之家 12 月 4 日消息，特斯拉 FSD 入华有了新进展。 特斯拉今日开始面向中国大陆地区分批次推送“特斯拉辅助驾驶”（Tesla Assisted Driving）功能 ，涉及软件版本为 2026.26.300.12 及 2026.14.300.5。选装页面显示，符合条件的车辆完成交付并购买“特斯拉辅助驾驶”套件后， 预计需要 2 至 6 周完成开通准备 。 打开特斯拉中国官网首页， 第一屏直接展示了“特斯拉辅助驾驶”的中国道路演示视频 ，甚至还有“预约试驾”按钮，不过点击之后是车辆的预约试驾页面。 IT之家注意到，在“特斯拉辅助驾驶”介绍页面，也出现了多段在中国道路实测的演示视频。 "
+  },
+  {
+   "title": "金山软件：雷军与求伯君终止投票同意协议，终止后雷军持股约 23.41%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/171.htm",
+   "published": "2026-12-04T10:01:16+00:00",
+   "age_hours": 4.0,
+   "score": 9.0,
+   "summary": "IT之家 12 月 4 日消息，金山软件公告，雷军与求伯君原有的投票同意协议已于 2026 年 12 月 4 日经友好协商终止。 此前求伯君持有金山软件 9000 万股，占总股本约 6.55%， 按协议需和雷军保持一致投票 ；协议终止后，求伯君不再承担一致投票义务， 雷军也不再被视作拥有该部分股份权益 。 终止后，雷军通过旗下多家主体合计持股 3.2178 亿股，占总股本约 23.41%，其中小米集团附属公司持股 1.4696 亿股，占比约 10.69%。 雷军、求伯君后续仍继续担任公司非执行董事，持续支持集团长期发展，董事会判断本次终止事项不会对集团经营造成重大不利影响。 IT之家注意到，港"
+  },
+  {
+   "title": "6.4 万元特斯拉 TAD 辅助驾驶面向中国大陆车主分批推送：支持辅助变道与岔道选择，EAP 官网购买入口已下架",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/158.htm",
+   "published": "2026-12-04T09:55:25+00:00",
+   "age_hours": 4.1,
+   "score": 9.0,
+   "summary": "IT之家 12 月 4 日消息，根据特斯拉中国官网信息及官方软件更新公告，特斯拉已开始面向中国大陆地区分批次推送“特斯拉辅助驾驶”（Tesla Assisted Driving）功能，涉及软件版本为 2026.26.300.12 及 2026.14.300.5。 同时，特斯拉中国官网的辅助驾驶产品选项出现调整。EAP（增强版自动辅助驾驶）的购买入口已从官网下架，当前仅保留售价 6.4 万元的“特斯拉辅助驾驶套件”。 特斯拉官方确认，“特斯拉辅助驾驶”已在中国大陆地区正式“开通”。符合条件的车辆完成交付并购买该套件后，预计需要 2 至 6 周完成开通准备。 根据特斯拉官方公告，此次升级的“特斯拉"
+  },
+  {
+   "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+   "published": "2026-12-03T22:46:02+00:00",
+   "age_hours": 15.3,
+   "score": 9.0,
+   "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration."
+  },
+  {
+   "title": "Apple accuses Jon Prosser of withholding evidence as leaker seeks one-year trial delay - 9to5Mac",
+   "source": "Google News Tech",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTzlnT2VqOHBpWUttZ2tKY1ZOcnpqTmZHZHhuNU1zNWg4bVJGN1NscDZKUnJfbTRDT2N3Z05MQjBKeU4xT19HU2VMdkN4WXpLTnJmMXV6eVR6OWNDVllwX2hUdW1IQXQ2cjVvWk05V2d1dGtZV2NLSjROazVtMWVZenVVRnljQVM3ZjV4d1c1LWo4b3A5ODNueERaZ0xoeVJBeTk1SG44UUV1ZzJiQzNIMnBrMEZrQTJpWFE?oc=5",
+   "published": "2026-12-03T20:43:00+00:00",
+   "age_hours": 17.3,
+   "score": 8.5,
+   "summary": "Apple accuses Jon Prosser of withholding evidence as leaker seeks one-year trial delay 9to5Mac Apple's lawsuit against leaker Jon Prosser could extend into 2028 without trial AppleInsider Apple says leaker Jon Prosser withholds evidence as he seeks 1-year delay MLQ.ai Jon Prosser Pushes for Year-Lon"
+  },
+  {
+   "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+   "published": "2026-12-03T18:39:06+00:00",
+   "age_hours": 19.4,
+   "score": 8.0,
+   "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says."
+  },
+  {
+   "title": "影石 Snap 自拍屏全新套装 12 月 8 日上线，兼具补光与手机支架功能",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/273.htm",
+   "published": "2026-12-04T12:47:55+00:00",
+   "age_hours": 1.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 4 日消息，影石今日宣布，Snap 全新套装将于 12 月 8 日 20:00 上线。作为一款自拍屏产品，该新品支持多种竖屏、横屏形态，提供补光版本，并且可以作为手机支架使用。 IT之家注意到，影石 Insta360 于 3 月 5 日推出一款手机影像创新配件 —— Snap 手机自拍屏，基础版 499 元，补光版 599 元。该产品支持磁吸直连、实时预览、全平台兼容，目标彻底解决手机后置镜头自拍如“盲拍”痛点。 作为参考，在售影石 Snap 采用 3.5 英寸显示屏 ，机身轻薄便携，基础版厚度 7.3mm，磁吸于手机背面，使用无额外负担，广泛适配苹果及安卓机型。产品通过 "
+  },
+  {
+   "title": "台积电代工价格涨超 5 倍：英伟达 RTX 5050 芯片成本估算约 39 美元，远超 GTX 1080 Ti",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/265.htm",
+   "published": "2026-12-04T12:05:06+00:00",
+   "age_hours": 1.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 4 日消息，根据 Reddit 英伟达板块上的一篇热门文章，英伟达入门级显卡 RTX 5050 所采用的 GPU 芯片成本约为 39 美元，远超 2017 年旗舰卡 GTX 1080 Ti 的 24 美元。由于当下显卡价格居高不下，该话题迅速引发网友热议。 从规格来看，GTX 1080 Ti 采用 GP102 核心，基于台积电 16nm 工艺制造，芯片面积为 471mm²，晶体管数量约 120 亿个。 RTX 5050 采用 GB207 核心，使用台积电 4N 工艺，芯片面积为 149mm²，晶体管数量约 169 亿个。也就是说，RTX 5050 的芯片面积不到 GTX 1"
+  },
+  {
+   "title": "马斯克谈特斯拉 Cybercab 推广难题：乘客会在无人车内做出“难以启齿的事”，且仍存监管限制",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/263.htm",
+   "published": "2026-12-04T11:46:45+00:00",
+   "age_hours": 2.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 4 日消息，当地时间 12 月 3 日，特斯拉 CEO 埃隆 · 马斯克在得州奥斯汀举行的年度股东大会上表示，公司尚未完全准备好向大众出售 Cybercab 自动驾驶出租车。 他透露，乘客有时会在车内做出“难以启齿的事情”，乘客可能在车内留下各种污渍。他表示，特斯拉已经意识这类问题，需要想办法让 Cybercab 更容易清洁。 “这个行业并不好干。人们有时会在车里做出难以启齿的事情。这么说吧，只要是人体体液，总会以某种方式弄到座椅上。” 今年 9 月，特斯拉 Cybercab（IT之家注：无方向盘与踏板自动驾驶出租车）已在得州奥斯汀投入运营。不过，相关车辆的所有权条款限制较"
+  },
+  {
+   "title": "AI Kids Toys Are Close to Extinction This Christmas",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+   "published": "2026-12-04T11:00:00+00:00",
+   "age_hours": 3.0,
+   "score": 7.5,
+   "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left."
+  },
+  {
+   "title": "12999 元：联想来酷斗战者战 7000P 锐龙版 2026 笔记本开售，搭锐龙 8940HX、RTX 5070",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/236.htm",
+   "published": "2026-12-04T10:38:31+00:00",
+   "age_hours": 3.4,
+   "score": 7.5,
+   "summary": "IT之家 12 月 4 日消息，联想来酷斗战者今日宣布，斗战者战 7000P 锐龙版 2026 笔记本开售， 售价 12999 元 ，国补到手价 11499 元。 这款笔记本电脑搭载 AMD 锐龙 9 8940HX 移动处理器，采用 5nm 工艺制程，拥有 16 大核 32 线程全大核架构，性能释放约 120W；配备英伟达 RTX 5070 笔记本电脑 GPU，搭载 8GB 128bit GDDR7 显存；采用三风扇旗舰级进风配置、多维贯穿式风道与内导流聚风鳍片，整机至高 215W 性能释放。 IT之家获悉，这款笔记本电脑标配 16GB 4800MT/s DDR5 内存与 1TB PCIe 4"
+  },
+  {
+   "title": "阿里巴巴开放“百慕大”科研大模型系统，为全球科学家提供服务",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/190.htm",
+   "published": "2026-12-04T10:07:24+00:00",
+   "age_hours": 3.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 4 日消息，阿里巴巴今日宣布，开放“百慕大”科研大模型系统， 为全球科学家提供服务 ，推动跨学科知识融合，加速科学发现与创新进程。 官方表示，基于千问大模型，百慕大科研大模型系统 将科研人员置于研究的主导地位 ，其目的不是用 AI 代替科学家，而是为科学家创造一个可以激发潜能，承担海量繁杂工作的科研平台。 据介绍，在运筹优化 MIPLIB 开放难题集的评测中，105 道题目打破历史取得更优解，更优解的数量是海外头部模型叠加商业求解器方案的 5 倍以上；百慕大系统通过自行编写算法、自主寻找使用开源工具找到满足复杂约束的更优解，同时借助数学推导界定剩余优化空间，研究过程中发现的"
+  },
+  {
+   "title": "消息称 Waymo 讨论一轮 5 亿美元员工持股出售，企业估值达 1400 亿美元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/128.htm",
+   "published": "2026-12-04T09:41:38+00:00",
+   "age_hours": 4.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 4 日消息，据彭博社当地时间昨日报道，Alphabet 旗下自动驾驶企业 Waymo 正就一轮员工持股出售进行初步洽谈， 希望以 1,400 亿美元 （IT之家注：现汇率约合 9,342.9 亿元人民币） 的企业估值从员工手中筹集 5 亿美元股份并出售给外部投资者 。 知情人士透露，黑石和红杉正在洽谈共同牵头此次收购要约，但招标尚未正式启动，具体交易金额等细节也可能发生变化。 Waymo 今年二月初以 1,260 亿美元的投后估值完成了 160 亿美元的融资。 新估值较该水平有所提升 。该企业在今年 10 月首次以债务形式筹集了 50 亿美元。 Waymo 旗下 Robot"
+  },
+  {
+   "title": "华为全新手表系列首销新纪录：消息称 WATCH Air 首销半日破 3 万台",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/126.htm",
+   "published": "2026-12-04T09:37:30+00:00",
+   "age_hours": 4.4,
+   "score": 7.5,
+   "summary": "IT之家 12 月 4 日消息，华为旗下超薄智能手表华为 WATCH Air 今天 10:08 正式发售，售价 2499 元起（国补后 2124.2 元起）。 博主 @数码闲聊站 透露，华为超薄表卖爆了！ WATCH Air 首销半日破 3 万台 ，创华为全新手表系列的首销新纪录： 数据截至 14:00， 3 万台是华为手表新系列中首销成绩最猛的一款 ，同时也是华为手表全新系列开局最强的一次，成功拿下首销销量 TOP1，平均每 1.56 秒卖出一台， 销量远超预期 。 IT之家注：华为WATCH Air 采用方形表盘和圆润弧面机身设计，整机厚度压缩至 6.9 毫米，重量约 27 克；首次在华为"
+  },
+  {
+   "title": "魅族 Flyme AI 助手新增工作模式，接入千问办公、腾讯 WorkBuddy 及百度搭子",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/120.htm",
+   "published": "2026-12-04T09:16:44+00:00",
+   "age_hours": 4.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 4 日消息，魅族今日宣布 Flyme AI 助手全新升级，新增工作模式，接入千问办公、WorkBuddy 及百度搭子三大 AI 智能体，共同打造开放协同的系统级移动 AI 办公入口。 IT之家附 AI 助手版本 v13.2.0 更新日志： 新增工作模式 ，支持将对话智能体切换为千问办公、WorkBuddy 及百度搭子，畅享移动办公新体验。 新增录音转写功能 ，识别多角色声音，快速完成多人语音转文本和谈话内容摘要。 新增支持以网页形式分享对话内容 ，更直观的查看与 AI 助手的对话过程与产物效果。 完善多项手机状态控制能力 ，如关机 / 重启、调节屏幕亮度、设备音量等。 完善"
+  },
+  {
+   "title": "吉利银河 M8 将于 12 月 9 日上市，预售价 19.98 万元起",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/117.htm",
+   "published": "2026-12-04T09:14:29+00:00",
+   "age_hours": 4.8,
+   "score": 7.5,
+   "summary": "IT之家 12 月 4 日消息，据易车消息，吉利银河 M8 将于 12 月 9 日正式上市。 据IT之家此前报道，11 月 24 日， 吉利银河 M8 开启预售 ， 预售指导价 19.98 万元起 ： 360 两驱激光版 ：19.98 万元 360 两驱旗舰版 ：20.98 万元 330 三电机四驱旗舰+ 版 ：23.58 万元 新车尺寸为 5205×1999×1800mm、轴距 3030mm；提供沧海银蓝、云绒米、月瓷白、玄夜黑、鎏金棕五款车色，以及云贝米、栗木棕两种内饰色可选。 吉利银河 M8 搭载宁德时代电芯神盾电池 + 雷神 EM-P AI 电混系统，CLTC 纯电续航至高 360km"
+  },
+  {
+   "title": "消息称 iQOO Z12 Turbo 手机“年后见”，搭载风扇散热",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/084.htm",
+   "published": "2026-12-04T08:42:03+00:00",
+   "age_hours": 5.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 4 日消息，博主 @数码闲聊站 今日爆料，iQOO Z12 Turbo 手机“年后见”，这也是 Z 系列首个上风扇散热的性能机，核心体验相当 Turbo。 目前尚不清楚该机的具体规格。IT之家注意到， iQOO 于 1 月 15 日发布了 iQOO Z11 Turbo 手机 ，售价 2699 元起，首销期立减后售 2399 元起，国补到手价 2039.15 元起。 ▲ iQOO Z11 Turbo 作为参考，iQOO Z11 Turbo 采用铝合金中框，整体造型依旧是 iQOO 经典的方圆舷窗，搭载 6.59 英寸黄金中屏，支持 144Hz 刷新率。此外，该机还搭载骁龙 8"
+  },
+  {
+   "title": "腾讯开放 Hy4 数学原始思维链：开源 HyProver 系统，评测幻觉率仅 9.5%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/073.htm",
+   "published": "2026-12-04T08:29:37+00:00",
+   "age_hours": 5.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 4 日消息，腾讯混元团队今日发文，宣布开放 Hy4 大模型在数学研究任务中的原始思维链轨迹，并开源了用于数学证明的多智能体系统 HyProver，旨在让开源模型成为数学家的实用助手。 当前，前沿闭源模型虽能攻克部分数学难题，但因权重不公开，外界无从得知其思考过程与智能体集群运作机制。为此，腾讯从论文中筛选并结合专家意见，整理出 140 道尚未解决的数学开放问题，涵盖几何、分析、代数、数论等方向，用于评估模型解决开放问题的能力。 在此次评测中，腾讯 Hy4 在几何断层学领域一个拥有 65 年历史的重要问题上取得了突破。该问题由 Hammer 于 1961 年提出，探讨需要多少"
+  },
+  {
+   "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/515018.html",
+   "published": "2026-12-04T06:37:47+00:00",
+   "age_hours": 7.4,
+   "score": 7.5,
+   "summary": ""
+  },
+  {
+   "title": "T. Rowe Price raises $880M for late-stage startups",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+   "published": "2026-12-04T00:38:56+00:00",
+   "age_hours": 13.4,
+   "score": 7.5,
+   "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public."
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "published": "2026-12-04T00:35:52+00:00",
+   "age_hours": 13.4,
+   "score": 7.5,
+   "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
+  },
+  {
+   "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+   "published": "2026-12-04T00:06:25+00:00",
+   "age_hours": 13.9,
+   "score": 7.5,
+   "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the"
+  },
+  {
+   "title": "Silicon Valley, is this your king?",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+   "published": "2026-12-03T23:15:00+00:00",
+   "age_hours": 14.8,
+   "score": 7.5,
+   "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Ba"
+  },
+  {
+   "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+   "published": "2026-12-03T21:58:21+00:00",
+   "age_hours": 16.0,
+   "score": 7.5,
+   "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said."
+  },
+  {
+   "title": "Congress to Jensen: Seriously?",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+   "published": "2026-12-03T21:36:56+00:00",
+   "age_hours": 16.4,
+   "score": 7.5,
+   "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing technology. But for the"
+  },
+  {
+   "title": "The most important indicator in AI hasn’t turned red yet",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+   "published": "2026-12-03T19:59:55+00:00",
+   "age_hours": 18.0,
+   "score": 7.5,
+   "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
+  }
+ ]
+}

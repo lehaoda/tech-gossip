@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-04",
+  "episode": "第25期",
+  "scenes": [
+    {"type": "open", "start": 0, "end": 2},
+    {"type": "story", "start": 3, "end": 38, "title": "黄仁勋参院听证翻车", "source": "TechCrunch", "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"},
+    {"type": "story", "start": 39, "end": 55, "title": "特斯拉FSD入华股东大会", "source": "IT之家", "link": "https://www.ithome.com/1/037/158.htm"},
+    {"type": "story", "start": 56, "end": 69, "title": "AI玩具被禁Waymo卖股", "source": "WIRED", "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/"},
+    {"type": "outro", "start": 70, "end": 77}
+  ]
+}
