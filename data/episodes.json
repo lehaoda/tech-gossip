@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-05",
+  "title": "科技八卦局 2026-12-05 · 第26期",
+  "description_html": "<p>本期吃瓜原料与原始来源:</p><ul><li>英伟达 SEC 延迟披露文件「自爆」+ 黄仁勋听证后续 + 特朗普变脸 <a href=\"https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/\">英伟达 SEC 延迟披露文件「自爆」+ 黄仁勋听证后续 + 特朗普变脸</a></li><li>盖茨炮轰马斯克:USAID「零死亡」是「可怕的谎言」 <a href=\"https://www.ithome.com/1/037/485.htm\">盖茨炮轰马斯克:USAID「零死亡」是「可怕的谎言」</a></li><li>OpenAI 宣称证伪四维光滑庞加莱猜想(六篇论文 465 页,待独立验证) <a href=\"https://www.qbitai.com/2026/12/515507.html\">OpenAI 宣称证伪四维光滑庞加莱猜想(六篇论文 465 页,待独立验证)</a></li><li>Anthropic 自曝:Claude 训练算力低于 10^26 FLOPs,loss 曲线公开 <a href=\"https://www.ithome.com/1/037/448.htm\">Anthropic 自曝:Claude 训练算力低于 10^26 FLOPs,loss 曲线公开</a></li><li>乔治·霍兹承认 AI 编程超过自己(190 天前曾断言「智能体不会编程」) <a href=\"https://www.ithome.com/1/037/528.htm\">乔治·霍兹承认 AI 编程超过自己(190 天前曾断言「智能体不会编程」)</a></li><li>点评段引用:英国国王查尔斯三世白金汉宫招待会,谷歌 DeepMind/英伟达/OpenAI/Anthropic/微软/亚马逊联合发布 AI 原则 <a href=\"https://www.ithome.com/1/037/449.htm\">点评段引用:英国国王查尔斯三世白金汉宫招待会,谷歌 DeepMind/英伟达/OpenAI/Anthropic/微软/亚</a></li></ul>",
+  "duration": 745,
+  "bytes": 6357242,
+  "pubdate": "Sat, 05 Dec 2026 08:17:31 -0600"
+ },
+ {
   "date": "2026-12-04",
   "title": "科技八卦局 2026-12-04 · 第25期",
   "description_html": "<p>本期吃瓜原料与原始来源:</p><ul><li>黄仁勋参议院银行委员会公开听证:承认婚外情、否认知悉 Alice Huang 间谍身份、Warren 称其「明确对国会撒谎」并讨论移交司法部 <a href=\"https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/\">黄仁勋参议院银行委员会公开听证:承认婚外情、否认知悉 Alice Huang 间谍身份、Warren 称其「明确对国会撒</a></li><li>特斯拉「TAD 辅助驾驶」6.4 万元中国大陆分批推送、官网首屏中国实测视频、EAP 入口下架、L2 级、限 HW4.0 <a href=\"https://www.ithome.com/1/037/158.htm\">特斯拉「TAD 辅助驾驶」6.4 万元中国大陆分批推送、官网首屏中国实测视频、EAP 入口下架、L2 级、限 HW4.0</a></li><li>特斯拉奥斯汀股东大会:Cybercab「难以启齿的事」、SpaceX 3.7 万亿合并不讨论、股东连任 Denholm <a href=\"https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence\">特斯拉奥斯汀股东大会:Cybercab「难以启齿的事」、SpaceX 3.7 万亿合并不讨论、股东连任 Denholm</a></li><li>OpenAI 恢复 Grok Build 全系 GPT-6(Astra/Sol)+ 对抗性蒸馏技术文档、Ultra 订阅调 GPT 需 API 额外付费 <a href=\"https://www.qbitai.com/2026/12/515018.html\">OpenAI 恢复 Grok Build 全系 GPT-6(Astra/Sol)+ 对抗性蒸馏技术文档、Ultra 订阅</a></li><li>AI 儿童玩具「灭绝」:亚马逊下架六品牌、纽约五年暂停令、加州四年禁令、PIRG 测试、剑桥研究、厂商转向老年人群 <a href=\"https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/\">AI 儿童玩具「灭绝」:亚马逊下架六品牌、纽约五年暂停令、加州四年禁令、PIRG 测试、剑桥研究、厂商转向老年人群</a></li><li>Waymo 员工持股出售:估值 1400 亿美元、拟筹 5 亿、黑石/红杉谈牵头、11 月加州禁高速 <a href=\"https://www.ithome.com/1/037/128.htm\">Waymo 员工持股出售:估值 1400 亿美元、拟筹 5 亿、黑石/红杉谈牵头、11 月加州禁高速</a></li></ul>",

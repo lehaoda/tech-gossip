@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-05",
+  "episode": "第26期",
+  "scenes": [
+    {"type": "open", "start": 0, "end": 1},
+    {"type": "story", "start": 2, "end": 18, "title": "黄仁勋自爆文件", "source": "TechCrunch", "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"},
+    {"type": "story", "start": 19, "end": 28, "title": "盖茨炮轰马斯克", "source": "IT之家", "link": "https://www.ithome.com/1/037/485.htm"},
+    {"type": "story", "start": 29, "end": 36, "title": "AI证伪庞加莱猜想", "source": "量子位", "link": "https://www.qbitai.com/2026/12/515507.html"},
+    {"type": "story", "start": 37, "end": 39, "title": "Claude算力底牌", "source": "IT之家", "link": "https://www.ithome.com/1/037/448.htm"},
+    {"type": "story", "start": 40, "end": 41, "title": "黑客承认AI更强", "source": "IT之家", "link": "https://www.ithome.com/1/037/528.htm"},
+    {"type": "outro", "start": 42, "end": 47}
+  ]
+}

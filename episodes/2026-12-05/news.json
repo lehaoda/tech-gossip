@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-05",
+ "weekday": "星期六",
+ "window_hours": 24,
+ "fetched_at": "2026-12-05T14:00:51.863432+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found"
+ ],
+ "candidates": [
+  {
+   "title": "比尔盖茨炮轰马斯克：警告 AI 巨头掌握“前所未有权力”并呼吁政府加强监管，马斯克回应称盖茨怎么看都不是个好人",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/485.htm",
+   "published": "2026-12-05T08:23:11+00:00",
+   "age_hours": 5.6,
+   "score": 10.0,
+   "summary": "IT之家 12 月 5 日消息，当地时间 12 月 3 日，《经济学人》发布了一篇对微软联合创始人比尔 · 盖茨的专访文章。 在此次专访中，比尔 · 盖茨公开抨击埃隆 · 马斯克，称马斯克关于美国国际开发署（USAID）解散后没有任何人因此死亡的说法是“可怕的谎言”，并指责相关援助项目中断造成了大量本可避免的死亡。 马斯克随后在 X 上回应称，比尔 · 盖茨“从任何方面、以任何形式来看，都不是一个好人”。 如前所述，盖茨在接受采访时，谈到了美国政府削减国际援助及 USAID 相关项目中断的影响。他表示，USAID 此前在艾滋病、疟疾、结核病和营养不良等领域开展了救助工作，相关人员被突然解雇后，"
+  },
+  {
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "published": "2026-12-04T18:45:03+00:00",
+   "age_hours": 19.3,
+   "score": 10.0,
+   "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier,"
+  },
+  {
+   "title": "Claude still falls for old jailbreak exploits",
+   "source": "Hacker News (frontpage)",
+   "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "published": "2026-12-04T18:03:19+00:00",
+   "age_hours": 20.0,
+   "score": 9.0,
+   "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 377 # Comments: 223"
+  },
+  {
+   "title": "Solitaire is having a moment",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+   "published": "2026-12-05T13:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 8.0,
+   "summary": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few weeks th"
+  },
+  {
+   "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/515552.html",
+   "published": "2026-12-05T09:22:59+00:00",
+   "age_hours": 4.6,
+   "score": 8.0,
+   "summary": "循环放进编码器，真的更有用吗？"
+  },
+  {
+   "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/515539.html",
+   "published": "2026-12-05T09:19:34+00:00",
+   "age_hours": 4.7,
+   "score": 8.0,
+   "summary": "Anthropic公开历代Claude训练底牌"
+  },
+  {
+   "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/515507.html",
+   "published": "2026-12-05T09:05:18+00:00",
+   "age_hours": 4.9,
+   "score": 8.0,
+   "summary": "两条技术路线，寻找四维空间的反例"
+  },
+  {
+   "title": "消息称阶跃星辰与多名前员工对簿公堂，涉期权回购纠纷",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/537.htm",
+   "published": "2026-12-05T12:35:22+00:00",
+   "age_hours": 1.4,
+   "score": 7.5,
+   "summary": "IT之家 12 月 5 日消息，据财新报道，大模型公司阶跃星辰和其离职员工的股权回购谈判破裂，双方对簿公堂。 近期，四名阶跃星辰离职员工透露， 已有至少 10 名前员工在北京和上海发起对阶跃星辰授予期权的相关诉讼 。 报道称，其中多位员工的诉求是，由于公司已经拆除红筹架构，其期权需从境外授予实体“平移”至国内公司，并 参照国内公司目前的股权价值予以回购，或随公司上市 ；另有人员要求以高于公司给定的 10 美元 （IT之家注：现汇率约合 66.8 元人民币） / 股价格回购。 据悉，阶跃星辰 2026 年 5 月融资后估值 100 亿美元 （现汇率约合 668.06 亿元人民币） ， 已是员工签"
+  },
+  {
+   "title": "首位破解苹果 iPhone 的传奇黑客乔治 · 霍兹自认编程能力不如 AI：190 天前还曾断言“智能体不会编程”，称 DeepSeek 梁文锋将成为这个时代的英雄",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/528.htm",
+   "published": "2026-12-05T11:46:55+00:00",
+   "age_hours": 2.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 5 日消息，以破解初代 iPhone 闻名的传奇黑客乔治 · 霍兹（George Hotz，网名 geohot）公开承认，人工智能在多个编程领域已经超过自己。 当地时间 11 月 30 日，他在个人博客发表了题为《AI is smarter than me now》（AI 现在比我更聪明了）的文章，列举了多个 AI 模型在写代码、GPU 内核开发和服务器构建方面超越自己的案例。他预计一两年内将出现一个“明显比自己聪明”的本地模型。 今年 5 月 24 日，霍兹还曾发表长文，认为让智能体进入软件开发是行业史上代价最惨重的失误之一，并断言“智能体不会编程”。不过，这一次他承认，"
+  },
+  {
+   "title": "阿里千问 AI 眼镜 N1 系列 OTA 1.8.0 版本推送，新增通话 / 媒体录音等",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/503.htm",
+   "published": "2026-12-05T09:51:17+00:00",
+   "age_hours": 4.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 5 日消息，千问 AI 眼镜官方微博 12 月 5 日宣布，千问 AI 眼镜 N1 系列开始推送 OTA 1.8.0 版本，官方称本次升级带来四大核心体验进阶，千问 AI 穿戴 App 同步更新至 1.15.0。 IT之家注意到，影像能力是本次升级的重点之一，具体变化如下： 视频超级夜景 ：联合高通定制超级夜景算法，视频录制时智能抑制夜景噪点，画面更干净、细节更清晰。官方注：AI 画质支持 1080p@30fps、16:9 和 9:16 两个画幅，其他模式组合暂不支持； 瞬间抓拍 ：拍摄响应速度提升 28%，快门按下即完成记录。 个性体验方面，AI 灵感画集升级为可随时生成"
+  },
+  {
+   "title": "OpenAI 声称攻克四维光滑庞加莱猜想，六篇论文 465 页数学证明仍待独立验证",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/501.htm",
+   "published": "2026-12-05T09:41:23+00:00",
+   "age_hours": 4.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 5 日消息，OpenAI 在其公开数学研究仓库中发布了一组关于四维光滑庞加莱猜想的预印本论文，声称利用内部 AI 模型构造出了该猜想的反例。 其中，论文《利用霍瓦诺夫同调检测奇异四维球面》（Exotic four-spheres detected by Khovanov homology）提出了一系列光滑同伦四维球面，并试图证明它们虽然与标准四维球面具有相同的拓扑结构，却无法通过光滑变换相互转换。 四维光滑庞加莱猜想是拓扑学领域长期悬而未决的问题之一。该猜想认为，任何与标准四维球面具有相同同伦类型的闭光滑四维流形，都应当与标准四维球面光滑同胚。OpenAI 此次论文则试图证"
+  },
+  {
+   "title": "特斯拉：Terafab 芯片超级工厂有望成为地球上最大的建筑",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/499.htm",
+   "published": "2026-12-05T09:32:53+00:00",
+   "age_hours": 4.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 5 日消息，特斯拉今日发文称，超大规模 AI 芯片制造项目 Terafab 迎来更多建设进展。 据其透露，特斯拉奥斯汀芯片超级工厂将于 2027 年上半年进行设备调试， 预计同年 6 月产出首颗测试芯片 ，目标 2028 年底实现规模化生产。 Terafab 芯片超级工厂全面建成后，面积将达约 929 万平方米，有望成为地球上最大的建筑。2032 年后，目标月产 100 万片晶圆，为人工智能的发展提供更多算力。 IT之家注意到，今年 10 月，埃隆 · 马斯克（Elon Musk）在 SpaceX 电话会议上表示，SpaceX 与特斯拉合资成立的芯片制造企业 Terafab"
+  },
+  {
+   "title": "豪威集团拟 84.29 亿元收购镭芯光电，上交所火速问询估值与资金安排",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/498.htm",
+   "published": "2026-12-05T09:31:44+00:00",
+   "age_hours": 4.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 5 日消息，12 月 4 日晚间，豪威集团披露拟以现金 84.29 亿元收购南京镭芯光电股份有限公司 99.1671% 股份，交易完成后镭芯光电将纳入合并报表范围。 公告发布约 3 小时后，上交所即向豪威集团下发监管问询函，要求就交易必要性、估值合理性、资金安排及商誉风险等事项补充披露。 公开资料显示，镭芯光电主营 CW-DFB 激光器芯片及光源模组，是 AI 数据中心硅光模块的核心光源器件，具备 IDM 全链条制造能力。75mW 和 100mW 产品已实现量产，分别对应 800G 和 1.6T 光模块需求，并通过全球头部云厂商及光模块厂商认证；更先进的 200mW 产品仍"
+  },
+  {
+   "title": "消息称欧加系明年新机尺寸丰富，阔直板、2K 超高刷新屏、7 英寸超大屏通通安排",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/496.htm",
+   "published": "2026-12-05T09:13:40+00:00",
+   "age_hours": 4.8,
+   "score": 7.5,
+   "summary": "IT之家 12 月 5 日消息，博主 @数码闲聊站 今日爆料，欧加系（OPPO、一加）明年新机尺寸丰富，尺寸跨度从 6.32 英寸小屏一直到 7 英寸超大屏，不仅有阔直板，还有 2K 超高刷新屏。 具体如下： 6.35\"16:9 阔直板 6.89\"2K 超高刷新屏 7\"1.5K 超大屏 6.32\"1.5K 小屏 6.59\"1.5K 中屏 6.78\"1.5K 大屏 IT之家注意到，该博主此前透露 京东方 / 华星 / 天马 / 维信诺 等面板厂商都在积极送测阔直板，安卓阵营的阔直板会在明年迎来集中爆发。 爆料显示，安卓阵营的阔直板手机中，OPPO 有望率先登场，荣耀紧随其后，剩下几家进度较缓慢，"
+  },
+  {
+   "title": "Claude之父：黄仁勋是个贪婪的人",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/515393.html",
+   "published": "2026-12-05T05:16:43+00:00",
+   "age_hours": 8.7,
+   "score": 7.5,
+   "summary": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。"
+  },
+  {
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "published": "2026-12-05T01:29:08+00:00",
+   "age_hours": 12.5,
+   "score": 7.5,
+   "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+  },
+  {
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "published": "2026-12-05T00:14:47+00:00",
+   "age_hours": 13.8,
+   "score": 7.5,
+   "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+  },
+  {
+   "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+   "published": "2026-12-04T22:57:28+00:00",
+   "age_hours": 15.1,
+   "score": 7.5,
+   "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO "
+  },
+  {
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "published": "2026-12-04T21:02:42+00:00",
+   "age_hours": 17.0,
+   "score": 7.5,
+   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+  },
+  {
+   "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+   "published": "2026-12-04T17:53:03+00:00",
+   "age_hours": 20.1,
+   "score": 7.5,
+   "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 […]"
+  },
+  {
+   "title": "荣耀 X10 Note 更多规格曝光：7.5 英寸 LCD 屏、骁龙入门级 5G 芯片，本月发布",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/459.htm",
+   "published": "2026-12-05T07:57:37+00:00",
+   "age_hours": 6.1,
+   "score": 7.0,
+   "summary": "IT之家 12 月 5 日消息，博主 @数码闲聊站 今日曝光荣耀 X10 Note 产品的部分规格，新品预计本月发布。 据其爆料，该机正面配备一块 7.5 英寸左右 1080p LTPS LCD 居中单孔大屏，采用 16:9 比例设计， 搭载骁龙入门级 5G 芯片 ，支持插卡 5G 通信，内置 8800mAh 大电池，新品定位中低端。 IT之家注意到，荣耀 X10 Note 产品今日早些时候曝光，被看作是“能当手机用的入门级平板”。随后荣耀终端股份有限公司平板与 IOT 产品领域总经理 @荣耀平板利用哥 转发确认了这一新品。 关于这款新品的具体发布时间，官方暂未公布，IT之家也会持续关注并带来"
+  },
+  {
+   "title": "“能当手机用的入门级平板”荣耀 X10 Note 曝光：7.45± 英寸 1080P LCD 屏，可插卡",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/454.htm",
+   "published": "2026-12-05T07:39:00+00:00",
+   "age_hours": 6.4,
+   "score": 7.0,
+   "summary": "IT之家 12 月 5 日消息，有网友曝光了荣耀 X10 Note 平板，随后荣耀终端股份有限公司平板与 IOT 产品领域总经理 @荣耀平板利用哥 转发确认了这一新品。 IT之家注意到，@荣耀平板利用哥 在评论区表示，这款新品没有 12GB 内存版本。 另据博主 @体验more 透露，这款产品搭载 7.45± 英寸 1080P LCD 屏 ，摄像头 50MP， 可插卡 ，将于 12 月中下旬发布，属于“ 能当手机用的入门级平板 ”。"
+  },
+  {
+   "title": "MiniMax M4 获 Artificial Analysis 47 分，下一代 M4.1 模型已在开发中并承诺继续缩小与 Opus 5.5 的差距",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/451.htm",
+   "published": "2026-12-05T07:28:58+00:00",
+   "age_hours": 6.5,
+   "score": 7.0,
+   "summary": "IT之家 12 月 5 日消息，稀宇科技（MiniMax）开发者关系负责人 Ryan Lee 今日表示，新一代大模型 M4.1 已在研发中，公司已经找到进一步扩大强化学习（RL）规模的技术路径。 他称，MiniMax M4 只是一个开始，虽然不会承诺 M4.1 的表现能够超越 Claude Opus 5.5，但与后者的性能差距将继续缩小。 今日早些时候，Artificial Analysis 公布了 MiniMax M4 的最新评测结果。评测显示，MiniMax M4 在 Artificial Analysis Intelligence Index 中获得 47 分，与 Kimi K3.1 P"
+  },
+  {
+   "title": "影响全球约 400 万辆特斯拉汽车，马斯克承认 HW3 硬件有缺陷",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/450.htm",
+   "published": "2026-12-05T07:26:00+00:00",
+   "age_hours": 6.6,
+   "score": 7.0,
+   "summary": "IT之家 12 月 5 日消息，美国当地时间 12 月 3 日周四下午 3 点（北京时间 12 月 4 日凌晨 4 点）在得州超级工厂举办的特斯拉 2026 年度股东大会上， 埃隆 · 马斯克（Elon Musk）承认全球约 400 万辆搭载 HW3 的特斯拉汽车存在硬件缺陷。 IT之家注：HW3 是特斯拉主导设计的车载计算平台，用来运行 Autopilot 和 FSD（完全自动驾驶）软件，于 2019 年发布，并搭载于约 2019 年至 2023 年出厂的特斯拉汽车，目前保有量约 400 万辆。 在本周四的问答环节中，有车主询问 HW3 内存带宽偏低的问题。马斯克回应称，HW3 的有效内存带"
+  },
+  {
+   "title": "英国国王查尔斯三世会见谷歌、英伟达、OpenAI 等科技企业，推动建立 AI 监管框架",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/449.htm",
+   "published": "2026-12-05T07:16:53+00:00",
+   "age_hours": 6.7,
+   "score": 7.0,
+   "summary": "IT之家 12 月 5 日消息，据彭博社报道，当地时间 4 日，英国国王查尔斯三世在白金汉宫举行招待会，与谷歌 DeepMind、英伟达、OpenAI、Anthropic、微软和亚马逊的高管共同 发布一套联合制定的原则 。 这套原则旨在确保 AI 未来的开发与部署 最大限度地维护人的尊严、造福社会 。 查尔斯三世在开场致辞中指出，这套原则并非、也不可能成为这一快速变化领域的最终定论，不过希望能够推动更广泛讨论：“或许可以搭建一个交流空间，让拥有不同经历、专业知识和观点的人共同探讨一个影响所有人的议题。” 英国首相安迪 · 伯纳姆也出席了此次会议，并加入了要求 加强 AI 开发和使用安全约束 的"
+  },
+  {
+   "title": "Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，近期 AI 能力提升相比算力更依赖于算法改进",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/448.htm",
+   "published": "2026-12-05T07:16:41+00:00",
+   "age_hours": 6.7,
+   "score": 7.0,
+   "summary": "IT之家 12 月 5 日消息，Anthropic 联合创始人、负责规模化安全事务的 Sam McCandlish 当地时间 12 月 4 日表示，外界普遍高估了 Anthropic 训练 Claude 模型所需的计算资源。 据介绍，公司在今年发布的大多数 Claude 模型，训练算力均低于 10²⁶ FLOPs（浮点运算次数），其中包括一些推动 AI 能力前沿发展的模型，部分模型的计算量还明显低于这一数字。 他表示，这一情况对 AI 技术发展速度的判断和监管政策制定都有重要影响。他认为，算力多少并不能像外界预期的那样准确反映 AI 能力前沿的推进速度，近期大量能力提升来自算法改进，而不只是增"
+  },
+  {
+   "title": "微软 Edge 浏览器计划下月上线“AI 维修师”",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/445.htm",
+   "published": "2026-12-05T07:11:07+00:00",
+   "age_hours": 6.8,
+   "score": 7.0,
+   "summary": "IT之家 12 月 5 日消息，科技媒体 Neowin 昨日（12 月 4 日）发布博文，报道称微软计划下月（2027 年 1 月）为 Microsoft Edge 浏览器引入“修复问题”（Fix an issue）功能， 通过 AI 辅助用户排除故障。 该路线图条目为 RM582586，根据微软描述，Edge 将在“设置”中加入全新的故障排除体验，经用户同意后，Edge 会调用相关的浏览器诊断和设置信息，识别潜在原因并给出后续步骤建议。 IT之家援引博文介绍，在最新的 Edge Canary 版本（160.0.4442.0）中已找到该功能。用户需先进入“Copilot 和 AI”下的“AI "
+  },
+  {
+   "title": "浙江省司法厅联合千问办公发布“法问”智能体，支持多种法律服务",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/444.htm",
+   "published": "2026-12-05T07:10:38+00:00",
+   "age_hours": 6.8,
+   "score": 7.0,
+   "summary": "IT之家 12 月 5 日消息，12 月 4 日，在第十三个国家宪法日到来之际，浙江省第六个“宪法与浙江”主题宣传月活动启动仪式在杭州举行，由浙江省委省政府部署、浙江省司法厅转化落地的“法问”法律服务智能体在会上正式上线运行。 据“千问办公”公众号介绍，“法问”智能体以“懂法律、会思考、能办事”为核心定位，依托省级法治知识中心与 千问办公 和千问大模型技术底座打造，面向公众、企业、法律服务人员及政府部门提供全场景 AI 法律服务。 IT之家查询获悉，“法问”智能体于今年 8 月由浙江省司法厅联合阿里云团队启动开发，采用“一底座支撑、四端口赋能、全场景覆盖”的建设架构， 用户选择身份后进入对应工"
+  },
+  {
+   "title": "Jensen Huang’s Testimony Was an Embarrassment",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
+   "published": "2026-12-04T16:00:00+00:00",
+   "age_hours": 22.0,
+   "score": 7.0,
+   "summary": "The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It’s time for him to go."
+  },
+  {
+   "title": "广汽埃安隔空喊话特斯拉比拼辅助驾驶：马斯克称“智驾纽北 2.0”很酷，埃安 N60 曾实现智驾纽北零接管",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/547.htm",
+   "published": "2026-12-05T13:32:56+00:00",
+   "age_hours": 0.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 5 日消息，针对特斯拉辅助驾驶（对应 FSD V14.3.8）进入中国市场后的实测表现，广汽集团昊铂埃安 BU 副总裁杨龙今日在微博上公开回应，宣布埃安“应战”，并表示将马上为测试人员提供测试车辆。 在此之前，汽车博主“智能车研究所”在特斯拉辅助驾驶国行版推送当晚，使用一辆 2023 款特斯拉 Model 3 后轮驱动焕新版，在“智驾纽北”路线上完成了夜间一镜到底实测。相关视频被转载至 X 平台后，特斯拉 CEO 马斯克在帖子下回复了一个“Cool”。 该博主随后表示，欢迎各家国产品牌携带最新的辅助驾驶系统参与“智驾纽北”测试，以观察不同方案在复杂路况下的表现。 杨龙对此回"
+  }
+ ]
+}
