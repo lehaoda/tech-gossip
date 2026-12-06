@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-06",
+  "episode": "第27期",
+  "scenes": [
+    {"type": "open", "start": 0, "end": 1},
+    {"type": "story", "start": 2, "end": 14, "title": "黄仁勋138次我不记得", "source": "TechCrunch", "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"},
+    {"type": "story", "start": 15, "end": 22, "title": "AI发现互联网密码弱点", "source": "TechCrunch", "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"},
+    {"type": "story", "start": 23, "end": 25, "title": "微软六秒转一小时音频", "source": "Microsoft AI", "link": "https://microsoft.ai/news/mai-transcribe-2-5/"},
+    {"type": "story", "start": 26, "end": 28, "title": "Tidal删2900万首AI歌", "source": "WIRED", "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"},
+    {"type": "outro", "start": 29, "end": 32}
+  ]
+}
