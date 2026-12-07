@@ -5,7 +5,7 @@
     <description>每天一期 10-20 分钟的娱乐科技节目「科技八卦局」:首席吃瓜官瓜仔带你聊科技大佬的争议与故事、大厂竞争内幕、AI 创业圈秘闻。素材来自 TechCrunch、The Verge、WIRED、量子位、IT之家、Hacker News 等公开报道与社区讨论,事实与传闻分开表述,每集描述附原始来源链接。</description>
     <link>https://lehaoda.github.io/tech-gossip</link>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 08:46:54 -0600</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:10:38 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-gossip/cover.png</url>
       <title>科技八卦局</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
+  <item>
+    <title>科技八卦局 2026-12-07 · 第28期</title>
+    <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>特斯拉与 SpaceX 终止业务合并谈判,估值谈不拢,盘前跌近一成 <a href="https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/">特斯拉与 SpaceX 终止业务合并谈判,估值谈不拢,盘前跌近一成</a></li><li>蓝色起源首次引入外部资本:募超 100 亿美元,估值超 1400 亿,亚马逊/英伟达/OpenAI 参投 <a href="https://www.ithome.com/1/038/249.htm">蓝色起源首次引入外部资本:募超 100 亿美元,估值超 1400 亿,亚马逊/英伟达/OpenAI 参投</a></li><li>奥特曼的个人 Agent Dot 自主刷新编码理论数学世界纪录(630→646) <a href="https://www.qbitai.com/2026/12/515687.html">奥特曼的个人 Agent Dot 自主刷新编码理论数学世界纪录(630→646)</a></li><li>微软警告:Exchange Server SE 的 OWA 高危零日漏洞(CVE-2026-145693)已遭利用 <a href="https://www.ithome.com/1/038/245.htm">微软警告:Exchange Server SE 的 OWA 高危零日漏洞(CVE-2026-145693)已遭利用</a></li><li>中国科学院通报「中国天眼」付费参观:全面停止有偿参观,15 人被处理 <a href="https://www.ithome.com/1/038/272.htm">中国科学院通报「中国天眼」付费参观:全面停止有偿参观,15 人被处理</a></li><li>消息称三星电子放弃 SiC/GaN 功率半导体市场,CSS 团队核心高管离任 <a href="https://www.ithome.com/1/038/163.htm">消息称三星电子放弃 SiC/GaN 功率半导体市场,CSS 团队核心高管离任</a></li><li>CoreWeave 拟发行股票及认股权证,计划募资约 30 亿美元 <a href="https://www.ithome.com/1/038/291.htm">CoreWeave 拟发行股票及认股权证,计划募资约 30 亿美元</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-gossip/#2026-12-07</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-12-07</guid>
+    <pubDate>Mon, 07 Dec 2026 08:10:38 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-07.m4a" type="audio/mp4" length="6652591"/>
+    <itunes:duration>764</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
+  </item>
   <item>
     <title>科技八卦局 2026-12-06 · 第27期</title>
     <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>黄仁勋众议院外交事务委员会闭门作证实录:138次「我不记得」、122次「我不知道」,承认婚外情,白宫指示前后矛盾 <a href="https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/">黄仁勋众议院外交事务委员会闭门作证实录:138次「我不记得」、122次「我不知道」,承认婚外情,白宫指示前后矛盾</a></li><li>SK 海力士与台积电谋求降低对英伟达依赖:英伟达占两者营收近两成,HBM 业务占比最高可达 70% <a href="https://www.ithome.com/1/037/691.htm">SK 海力士与台积电谋求降低对英伟达依赖:英伟达占两者营收近两成,HBM 业务占比最高可达 70%</a></li><li>OpenAI 与 Anthropic 罕见联合声明:测试未发布模型时发现互联网密码学底层弱点,「一直存在」、非即时威胁,后量子迁移提前到 2027 上半年 <a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/">OpenAI 与 Anthropic 罕见联合声明:测试未发布模型时发现互联网密码学底层弱点,「一直存在」、非即时威胁,</a></li><li>微软发布 MAI Transcribe 2.5 语音转文字模型:65 种语言、一万关键词、一小时音频六秒转完、每小时零点一美元 <a href="https://microsoft.ai/news/mai-transcribe-2-5/">微软发布 MAI Transcribe 2.5 语音转文字模型:65 种语言、一万关键词、一小时音频六秒转完、每小时零点</a></li><li>Tidal 12 月 9 日起下架约 2900 万首完全 AI 生成歌曲并禁止后续上传,与 Ircam Amplify 合作检测 <a href="https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/">Tidal 12 月 9 日起下架约 2900 万首完全 AI 生成歌曲并禁止后续上传,与 Ircam Amplify </a></li><li>马斯克连帖抨击比尔·盖茨骂其「混蛋」,称 USAID 是其秘密资金;转发帖文称 USAID 向其资助机构提供超 90 亿美元 <a href="https://www.ithome.com/1/037/695.htm">马斯克连帖抨击比尔·盖茨骂其「混蛋」,称 USAID 是其秘密资金;转发帖文称 USAID 向其资助机构提供超 90 亿</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Wed, 18 Nov 2026 08:34:31 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-11-18.m4a" type="audio/mp4" length="6587875"/>
     <itunes:duration>789</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
-  </item>
-  <item>
-    <title>科技八卦局 2026-11-17 · 第8期</title>
-    <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>黄仁勋"回宫"作战室:硅谷 vs 华盛顿 <a href="https://www.theverge.com/tech/1035027/tech-leaders-nvidia-jensen-huang-theories">黄仁勋"回宫"作战室:硅谷 vs 华盛顿</a></li><li>Isomorphic Labs 完成 50 亿美元 C 轮融资 <a href="https://www.ithome.com/1/028/533.htm">Isomorphic Labs 完成 50 亿美元 C 轮融资</a></li><li>Meta 上市前斥资 1.2 亿美元扶持第三方 VR 游戏 <a href="https://www.ithome.com/1/028/512.htm">Meta 上市前斥资 1.2 亿美元扶持第三方 VR 游戏</a></li><li>加州总检察长就"失控 agent"事件起诉 OpenAI <a href="https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit">加州总检察长就"失控 agent"事件起诉 OpenAI</a></li><li>Sam Altman 回应 RAM 争议言论 <a href="https://www.theverge.com/ai-artificial-intelligence/1034787/sam-altman-ram-shortage-semafor">Sam Altman 回应 RAM 争议言论</a></li><li>OpenAI 嵌入 Apollo Research 研究员调查模型颠覆行为 <a href="https://techcrunch.com/2026/11/16/openai-will-embed-apollo-researchers-to-investigate-ai-subversion/">OpenAI 嵌入 Apollo Research 研究员调查模型颠覆行为</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-gossip/#2026-11-17</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-11-17</guid>
-    <pubDate>Tue, 17 Nov 2026 08:30:45 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-11-17.m4a" type="audio/mp4" length="6391116"/>
-    <itunes:duration>768</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
   </item>
   </channel>

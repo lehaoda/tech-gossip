@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-07",
+ "weekday": "星期一",
+ "window_hours": 24,
+ "fetched_at": "2026-12-07T14:00:53.474700+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found"
+ ],
+ "candidates": [
+  {
+   "title": "蓝色起源首次引入外部资本：英伟达 OpenAI 等参投，估值约 1400 亿美元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/249.htm",
+   "published": "2026-12-07T11:07:08+00:00",
+   "age_hours": 2.9,
+   "score": 10.0,
+   "summary": "IT之家 12 月 7 日消息，据外媒 CNBC 今天报道，杰夫 · 贝索斯旗下蓝色起源近日完成超 100 亿美元 （IT之家注：现汇率约合 667.4 亿元人民币） 融资，这是该公司首次从外部投资者筹集资金，投后估值约 1,400 亿美元 （现汇率约合 9,343.6 亿元人民币） 。 蓝色起源透露，本次融资由 Coatue 和贝索斯共同领投。参与投资的机构包括 OpenAI、英伟达以及亚马逊，摩根大通、高盛和富达也参与了本轮融资。 蓝色起源 CEO 戴夫 · 林普表示：“这轮融资对蓝色起源而言是一个重要里程碑，也体现了投资者对我们的使命和团队充满信心。这是迈出的重要一步，但并非终点。” 蓝"
+  },
+  {
+   "title": "问界详解新 M8 车型 L3 架构：为更高等级辅助驾驶预留能力，不代表已具备可合法启用的 L3 功能",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/096.htm",
+   "published": "2026-12-07T08:46:54+00:00",
+   "age_hours": 5.2,
+   "score": 10.0,
+   "summary": "IT之家 12 月 7 日消息，问界汽车官方今日发布图文，详细介绍了鸿蒙智行问界新 M8 的整车一体 L3 架构、八大冗余设计等。问界汽车官方明确， 该架构为未来更高等级辅助驾驶预留了能力，不代表车辆当前已具备可合法启用的 L3 功能 ；当前实际交付为 L2 级驾驶辅助。 参考IT之家此前报道， 鸿蒙智行问界新 M8 旗舰 SUV 已于 11 月 13 日正式上市 ，采用面向 L3 级自动驾驶架构设计，搭载华为乾崑智驾 ADS 5、新一代全向立体融合感知系统，定价 37.98 万元起。该车上市 72 小时，大定突破 11,000 台。"
+  },
+  {
+   "title": "SpaceX 回应“与特斯拉 3.5 万亿美元并购告吹”：继续专注于执行独立运营的战略与使命",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/278.htm",
+   "published": "2026-12-07T12:43:21+00:00",
+   "age_hours": 1.3,
+   "score": 9.0,
+   "summary": "IT之家 12 月 7 日消息，12 月 7 日，SpaceX 在提交给美国证券交易委员会的文件中披露，公司董事会特别委员会此前一直在评估与特斯拉潜在合并的可能性，但双方经过讨论后， 未能就交易价格及其他条款达成一致 。因此，特别委员会决定终止对与特斯拉合并方案的评估，SpaceX 董事会已解散该委员会。 SpaceX 表示， 公司将继续专注于执行独立运营的战略与使命 。此次披露意味着，双方此前探讨的潜在合并方案已不再推进。 在此之前，特斯拉已经对外公布了这一消息。特斯拉向美国证券交易委员会（SEC）提交 8-K 文件，宣布终止与 SpaceX 就潜在业务合并的谈判， 双方未能就估值等交易条款"
+  },
+  {
+   "title": "人类史上最大并购案告吹？特斯拉与 SpaceX 终止业务合并谈判，盘前跌超 10%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/259.htm",
+   "published": "2026-12-07T11:58:41+00:00",
+   "age_hours": 2.0,
+   "score": 9.0,
+   "summary": "IT之家 12 月 7 日消息，特斯拉 12 月 7 日向美国证券交易委员会（SEC）提交 8-K 文件，宣布终止与 SpaceX 就潜在业务合并的谈判，双方未能就估值等交易条款达成一致。截至IT之家发文，特斯拉美股盘前一度跌超 10%。 据文件披露，特斯拉董事会此前成立特别委员会，目的是探索通过业务合并等方式深化与 SpaceX 的关系；两家公司各自的特别委员会随后就潜在合并的具体条款展开谈判，但未能达成一致。随着谈判终止， 特斯拉特别委员会已解散 ，其聘请的顾问的聘用也已终止。 在市场层面，消息公布后，特斯拉美股盘前一度跌超 10% ，报 368.34 美元 （IT之家注：现汇率约合 2,"
+  },
+  {
+   "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
+   "published": "2026-12-07T13:20:40+00:00",
+   "age_hours": 0.7,
+   "score": 8.5,
+   "summary": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not."
+  },
+  {
+   "title": "2026 was the make-or-break year for foldable phones",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1043295/foldable-phones-changed-iphone-duo-passport-2026",
+   "published": "2026-12-07T13:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 8.0,
+   "summary": "This was the year that foldable phones changed for good. They changed shape, the market matured, perhaps they even went mainstream, mostly thanks to Apple's arrival. Whether all of us are flipping and folding our phones this way and that 10 years from now, or slab phones are all that anyone uses, we"
+  },
+  {
+   "title": "CoreWeave 拟以每股 60 美元组合价发行股票及认股权证，计划募资约 30 亿美元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/291.htm",
+   "published": "2026-12-07T13:57:04+00:00",
+   "age_hours": 0.1,
+   "score": 7.5,
+   "summary": "IT之家 12 月 7 日消息，AI 云服务商 CoreWeave 今日向美国证券交易委员会（SEC）提交初步招股说明书补充文件，计划发行 700 万股 A 类普通股、5000 万份可分离认股权证，以及 4300 万份预融资认股权证， 相关证券及认股权证行权后可发行的股票合计涉及 9300 万股 。 每份可分离认股权证可按每股 95 美元 （IT之家注：现汇率约合 634 元人民币） 的价格认购一股 A 类普通股，有效期至 2031 年 12 月 19 日；每份预融资认股权证的行权价为每股 0.000005 美元 （现汇率约合 0.000033 元人民币） 。此次发行预计募集约 30 亿美元 "
+  },
+  {
+   "title": "5499 → 4019 元：苹果 iPad mini 8 国补再降，京东多重优惠再降价",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/290.htm",
+   "published": "2026-12-07T13:43:47+00:00",
+   "age_hours": 0.3,
+   "score": 7.5,
+   "summary": "苹果 iPad mini（A20 Pro）搭载 8.5 英寸 OLED 屏幕，比上一代薄了 14%，采用 A20 Pro 芯片 ，定价 5499 元起，今日京东国补后低至 4499 元。 PLUS 会员 12 月 8 日 0 点、10 点、14 点、20 点 蹲点抢 800-80 元神券： 点此兑券 。 兑换 80 元券后，低至 4419 元起： 京东 iPad mini A20 Pro 128G 起 标准版 券后 4499 元起 直达链接 教育优惠版 128G 国补后 4099 元 ，兑换 PLUS 会员券后，低至 4019 元起： 京东 iPad mini A20 Pro 教育优惠 券后 "
+  },
+  {
+   "title": "微软 CEO 纳德拉：企业使用最好的前沿 AI 模型未必会带来提升，动态调度更重要",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/280.htm",
+   "published": "2026-12-07T12:46:45+00:00",
+   "age_hours": 1.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 7 日消息，微软 CEO 萨提亚 · 纳德拉于当地时间 12 月 6 日在他的个人博客 sn scratchpad 发表了长文《 智能的两大前沿 》（The Two Frontiers of Intelligence），并在 X（推特）平台上同步发布。 在文章中，纳德拉认为目前 AI 模型能力已经绰绰有余， 加大投入而忽视实际应用效果不仅会产生浪费，甚至可能因为模型未对齐而增加内部安全风险 。 “企业部署的每一个 AI 系统，都应该产生一个可以被具体验证的现实世界结果。这才是其评测体系应该衡量的内容。任何没有明确成果实现路径的智能使用行为，都是一项成本，而不是一项资产。”纳"
+  },
+  {
+   "title": "消息称三星电子晶圆代工向现代汽车提议升级 ADAS 芯片工艺至 2nm",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/277.htm",
+   "published": "2026-12-07T12:36:19+00:00",
+   "age_hours": 1.4,
+   "score": 7.5,
+   "summary": "IT之家 12 月 7 日消息，韩媒 ZDNET Korea 当地时间今日报道称，三星电子旗下晶圆代工业务已向客户现代汽车提议， 希望将 ADAS（高级驾驶辅助系统）芯片的工艺从此前规划的 5nm 升级至 2nm 。 三星晶圆代工当前在车用级 2nm 制程 SF2A 上仅有一家大客户，即特斯拉。但这也意味着 SF2A 的盈利前景与特斯拉的需求高度绑定 。如果现代汽车也选择 SF2A，那么风险将得到稀释，三星晶圆代工的前期研发固定投入也能被进一步分摊。 同时， 5nm 也限制了现代汽车 ADAS 芯片的表现 。这点一方面体现在最直观的 PPA（性能、功耗、面积）三大参数上；另一方面，部分为先进制"
+  },
+  {
+   "title": "How a Secret Longevity Project in Bhutan Fell Apart",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/",
+   "published": "2026-12-07T12:00:00+00:00",
+   "age_hours": 2.0,
+   "score": 7.5,
+   "summary": "The Gelephu Frontier was supposed to be a place where startups could enjoy loose regulations and low taxes to test anti-aging treatments, but it never got off the ground."
+  },
+  {
+   "title": "The Potential Case—Sorry, Cases—Against Jensen Huang",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/",
+   "published": "2026-12-07T11:00:00+00:00",
+   "age_hours": 3.0,
+   "score": 7.5,
+   "summary": "Revelations in the Nvidia CEO’s congressional testimony, combined with a late SEC filing, add up to an incredible amount of legal exposure for Huang. WIRED digs in."
+  },
+  {
+   "title": "杰普特：与北美某 AI 数据通信客户签订 5 亿美金战略框架协议",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/241.htm",
+   "published": "2026-12-07T10:37:29+00:00",
+   "age_hours": 3.4,
+   "score": 7.5,
+   "summary": "IT之家 12 月 7 日消息，杰普特今日发布公告称，公司近日与北美 AI 数据通信领域某客户签署战略合作协议。 2027 年度，该客户预计向杰普特采购高密度光纤连接器相关产品（MPO / MMC 光纤跳线、Shuffle Box 连接盒等光连接产品）， 总需求预测目标金额为 5 亿美元 （IT之家注：现汇率约合 33.37 亿元人民币） 。该协议为意向性约定，无强制约束力，最终供货、结算及交付计划以客户正式订单为准。 互联网公开资料显示，深圳市杰普特光电股份有限公司成立于 2006 年，是主营激光器、激光 / 光学智能装备及光纤器件的国家级高新技术企业，也是中国首家商用脉宽可调（MOPA）脉"
+  },
+  {
+   "title": "消息称三星电子放弃 SiC / GaN 功率半导体市场，CSS 团队核心高管悉数离任",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/163.htm",
+   "published": "2026-12-07T09:33:10+00:00",
+   "age_hours": 4.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 7 日消息，据韩媒 ZDNet Korea 今天报道，三星电子正调整此前布局的 SiC（碳化硅）、GaN（氮化镓）等下一代功率半导体市场进军计划。一直负责相关业务的多名高管已经离职。 据报道，三星电子化合物半导体解决方案（IT之家注：CSS）事业团队负责人洪锡俊已经卸任，目前转任顾问。作为参考，CSS 事业团队归属 DS（电子设备解决方案）部门旗下，由晶圆代工事业部、LED 事业团队以及三星综合技术院等部门整合组建而成。 自 2023 年前后起， 该团队开始关注 SiC、GaN 等下一代功率半导体市场 ，并成立专项工作组，推动相关业务布局。随着洪锡俊离职， 三星是否能进军下"
+  },
+  {
+   "title": "OpenAI 奥尔特曼：密码学是“重大国家安全议题”，美国政府有权监管",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/106.htm",
+   "published": "2026-12-07T09:16:22+00:00",
+   "age_hours": 4.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 7 日消息，OpenAI 首席执行官萨姆 · 奥尔特曼最近在《The a16z Show》播客表示，密码学是“重大的国家安全议题”， 美国政府应该在这一领域制定规则 。 IT之家注意到，奥尔特曼认为，美国政府会对密码学研究应该在哪里开展、以何种方式开展持有强烈意见，开发新型加密算法需要政府与企业间，建立更加紧密的新型合作关系。 据路透社上周日报道，美国国家安全局正在考虑实施多项限制措施，包括要求从事敏感密码学研究的 AI 研究人员取得安全许可，以及限制商业化 AI 模型发现加密算法漏洞的能力。 该机构还可能要求 AI 公司在披露其他重大密码学研究成果之前报告。目前尚不清楚美"
+  },
+  {
+   "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/515687.html",
+   "published": "2026-12-07T06:21:22+00:00",
+   "age_hours": 7.7,
+   "score": 7.5,
+   "summary": "奥特曼：我根本没派活"
+  },
+  {
+   "title": "Apple could build an App Store for AI agents",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "published": "2026-12-06T19:11:59+00:00",
+   "age_hours": 18.8,
+   "score": 7.5,
+   "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company m"
+  },
+  {
+   "title": "Tesla and SpaceX give up on their mega merger",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger",
+   "published": "2026-12-07T12:14:03+00:00",
+   "age_hours": 1.8,
+   "score": 7.0,
+   "summary": "Tesla and SpaceX have ended talks on a possible merger, leaving Elon Musk's companies separate for now. Musk, who serves as CEO of both companies, had previously called the merger \"a good idea,\" but admitted that the required shareholder approval for any deal was \"a high hurdle to try to achieve.\" S"
+  },
+  {
+   "title": "国产大模型的天花板，不该由英伟达决定",
+   "source": "爱范儿",
+   "link": "https://www.ifanr.com/1699315?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-07T10:47:24+00:00",
+   "age_hours": 3.2,
+   "score": 7.0,
+   "summary": "国产大模型的上限，不该由英伟达决定 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+   "source": "Hacker News (frontpage)",
+   "link": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+   "published": "2026-12-07T08:28:33+00:00",
+   "age_hours": 5.5,
+   "score": 7.0,
+   "summary": "Article URL: https://www.doubleai.com/research/gb300-speed-on-b200-hardware Comments URL: https://news.ycombinator.com/item?id=50792703 Points: 54 # Comments: 14"
+  },
+  {
+   "title": "上汽通用五菱：不法分子假借名义发虚假短信，请车主提高警惕",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/292.htm",
+   "published": "2026-12-07T13:58:41+00:00",
+   "age_hours": 0.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 7 日消息，上汽通用五菱今日通过官方公众号“五菱银标”发布声明，称有不法分子冒充公司名义向车主发送虚假召回短信，短信中提及的产品召回“纯属虚构”。 声明称，这些信息谎称车辆零部件存在安全隐患、需办理召回手续，并把不明链接说成上汽通用五菱官网地址， 目的是诱导车主点击链接、提供个人信息 。 据声明附带的截图，伪造内容至少有两个版本。一版冒用“上汽通用五菱汽车股份有限公司”名义出具红头文件，称高压燃油泵内部零件可能产生裂纹、导致燃油泄漏。该文件声称已按《缺陷汽车产品召回管理条例》向国家市场监督管理总局备案实施强制召回， 并按“8200 元”的标准理赔、通过统一渠道发放至车主账户"
+  },
+  {
+   "title": "华为乾崑：HUAWEI XSCENE 车载激光投影未来将解锁歌词滚动、小艺互动等功能",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/284.htm",
+   "published": "2026-12-07T13:05:03+00:00",
+   "age_hours": 0.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 7 日消息，华为乾崑智能汽车解决方案今日发文，HUAWEI XSCENE 车载激光投影再升级，带来全新椅背精灵，支持上车尊享迎宾、行车信息常显、下车安全提醒。 官方还透露，HUAWEI XSCENE 车载激光投影 未来还将解锁歌词滚动、小艺互动等更多功能 。 据IT之家此前报道，HUAWEI XSCENE 车载激光投影“椅背精灵”已在全新一代问界 M9 车型上首发搭载。 HUAWEI XSCENE 车载激光投影此前已支持 5 种投影模式，分别为悬浮窗、单屏、双屏、全屏和露天影院。新增“椅背精灵”后，实现“一机六投”。 相关阅读： 《 OTA 实现一机六投：华为 XSCENE"
+  },
+  {
+   "title": "吉利银河 TT 上市 88 天交付突破 3 万台，限时先享价 12.99 万元起",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/276.htm",
+   "published": "2026-12-07T12:32:59+00:00",
+   "age_hours": 1.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 7 日消息，@银河TT产品经理 今日宣布，银河 TT 上市 88 天，交付突破 30,000 台。 据IT之家此前报道， 吉利银河 TT 于 9 月 10 日正式上市 ，上市限时先享价为 12.99 万元-18.59 万元： 640 后驱尊享版：12.99 万元 640 后驱尊贵版：13.99 万元 640 后驱旗舰版：14.99 万元 725 后驱旗舰版：15.99 万元 Ultra：18.59 万元 吉利银河 TT 整车尺寸为 4999/1919/1479mm，轴距达 2920mm。新车依托吉利原生纯电专属架构，搭配宁德时代超薄电池与 CTB 一体化技术，令整车纵向乘坐"
+  },
+  {
+   "title": "中国科学院通报“中国天眼”付费参观：全面停止有偿参观，15 人被处理",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/272.htm",
+   "published": "2026-12-07T12:30:20+00:00",
+   "age_hours": 1.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 7 日消息，据央视新闻报道，今天，中国科学院发布情况通报。 今年 10 月 10 日，有网民反映游客付费入住特定酒店可进入“中国天眼”基地参观，引起广泛关注。中国科学院高度重视，迅速成立调查工作组赴现场核查。 经查，国家天文台管理监督失职，所属天宇公司违规允许游客有偿进入“中国天眼”基地参观。 “中国天眼”基地办公室执行参观审批、安检制度不严格，履行安全管理职责不力。 根据调查结论，中国科学院已采取以下整改和处理措施： 责成国家天文台 第一时间全面停止有偿进入“中国天眼”基地参观活动 ，涉事光年之外酒店也已立即停业。 严格督促“中国天眼”基地办公室落实安全管理各项制度，禁止"
+  },
+  {
+   "title": "高通 25.74 亿新台币收购见臻，提升眼动追踪领域技术实力",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/256.htm",
+   "published": "2026-12-07T11:48:36+00:00",
+   "age_hours": 2.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 7 日消息，Qualcomm（高通）今日宣布通过英国全资子公司 收购中国台湾地区企业见臻科技 (Ganzin) 。这笔价值约 25.74 亿新台币 （IT之家注：现汇率约合 5.21 亿元人民币） 的交易有望进一步增强高通在眼动追踪领域的技术实力。 IT之家了解到，见臻开发了面向智能眼镜和 XR 设备的眼动追踪软硬件解决方案 Aurora、研究级穿戴式眼动仪 Sol Glasses，并为 Sol Glasses 打造了配套的分析软件。"
+  },
+  {
+   "title": "GTA VI unofficial PC port now runs on Ryzen and SteamOS handhelds - VideoCardz.com",
+   "source": "Google News Tech",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWFBEVTVjWUItT2FWV1puV09HVFdvMk9saHNRMFB6WkpkSThyTVpORUJjeDlVa3RJSmVaV19mT212RS1teE9fRUpGcGZIc2FhNWlnSEd2MXZwT2dSNVlvSF9FMHZCaE54dlM3TmJPTGhQNmItdm9QSUN5YXhheDJPakNBeHBWWEZpaENJQTQ5ZjhxRlMtVF9hNg?oc=5",
+   "published": "2026-12-07T11:35:06+00:00",
+   "age_hours": 2.4,
+   "score": 6.5,
+   "summary": "GTA VI unofficial PC port now runs on Ryzen and SteamOS handhelds VideoCardz.com GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports PCMag Someone got GTA 6 working on a Lenovo Legion Go S, and it’s already looking quite promising XDA Grand Theft Auto VI Unofficial PC Port Run"
+  },
+  {
+   "title": "微软警告：Exchange Server SE 的 OWA 高危零日漏洞已遭利用",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/245.htm",
+   "published": "2026-12-07T10:54:53+00:00",
+   "age_hours": 3.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 7 日消息，据科技媒体 neowin 今天报道，微软已披露 Exchange Server Subscription Edition（SE）的一项安全漏洞，影响 Exchange Outlook Web Access（OWA）， 攻击者可在特定条件下在浏览器执行任意 JavaScript 代码 。 据报道，该漏洞编号为 CVE-2026-145693，CVSS 评分高达 9.3。黑客可向用户发送一条特殊的电子邮件，如果用户通过 OWA 打开邮件，并且满足某些交互条件，就能让黑客执行代码。微软称已经有人利用该漏洞发起攻击。 微软表示，本次漏洞仅影响本地版本，不影响 Excha"
+  },
+  {
+   "title": "蔚来余东明：合肥警方发布网络谣言案例，涉及对车企的造谣者已被行政处罚",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/240.htm",
+   "published": "2026-12-07T10:28:33+00:00",
+   "age_hours": 3.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 7 日消息，安徽蔚来总经理余东明今日发文，合肥警方发布网络谣言案例，涉及对车企的造谣者已被行政处罚。 2026 年 11 月，网民缪某、秦某为博取流量，在某投资平台及论坛编造发布“某车企拖欠供应商账款数百亿，已实质性暴雷”等不实信息。 该不实内容被大量转发和讨论，直接影响该企业声誉，扰乱了正常的市场秩序。 目前， 缪某、秦某已被合肥市公安机关依法予以行政处罚 。 据IT之家此前报道，蔚来 2026 年第三季度财报数据显示， 蔚来公司第三季度实现经营利润 1.2 亿元、净利润 8.4 亿元，均创历史新高，连续四个季度实现盈利 。第三季度总营收 339.6 亿元，同比增长 55"
+  },
+  {
+   "title": "Meta 将在英国推出防网络诱骗措施，隐藏青少年用户好友、关注列表",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/197.htm",
+   "published": "2026-12-07T09:51:23+00:00",
+   "age_hours": 4.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 7 日消息，英国通信管理局（Ofcom）今天表示，美国企业 Meta 已同意在英国推出一系列保护青少年的网络安全措施。 IT之家了解到，此次调整将影响 Facebook 和 Instagram 上年龄 13 至 17 岁的用户。Meta 将隐藏这些青少年用户的好友、关注列表， 其他人将无法查看英国青少年在平台上与哪些人建立了联系 。 同时，Meta 还将在 Facebook 和 Instagram 关闭鼓励青少年扩大社交网络的提示功能。该公司计划在 12 月中旬落实第一批调整，第二批调整计划在明年 2 月初跟进。此次调整是在英国通信管理局施压后进行的。"
+  },
+  {
+   "title": "虎牙因提供含有危害社会公德内容的网络表演，被没收违法所得 587.5 元、并处罚款 2 万元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/191.htm",
+   "published": "2026-12-07T09:40:13+00:00",
+   "age_hours": 4.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 7 日消息，据新黄河今日报道，广州虎牙信息科技有限公司因提供含有危害社会公德内容的网络表演，被广州市文化广电旅游局 没收违法所得 587.5 元，并处罚款 2 万元 。 行政处罚信息显示，该处罚决定于 2026 年 12 月 2 日作出，决定书文号为“穗文综罚字〔2026〕019 号”。目前公开的处罚信息未披露涉事主播、具体表演内容及违法行为发生时间。 IT之家注意到，早在 2022 年 6 月 23 日，广州市番禺区文化广电旅游体育局就曾因虎牙平台提供含有危害社会公德内容的互联网文化产品，对同一公司没收违法所得 913.5 元，并处罚款 2 万元。 根据当时的行政处罚决定"
+  }
+ ]
+}

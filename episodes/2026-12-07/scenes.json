@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-07",
+  "episode": "第28期",
+  "scenes": [
+    {"type": "open", "start": 0, "end": 2},
+    {"type": "story", "start": 3, "end": 15, "title": "史上最大并购告吹", "source": "Ars Technica", "link": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/"},
+    {"type": "story", "start": 16, "end": 25, "title": "蓝色起源首次融资", "source": "IT之家", "link": "https://www.ithome.com/1/038/249.htm"},
+    {"type": "story", "start": 26, "end": 37, "title": "奥特曼AI实习生刷纪录", "source": "量子位", "link": "https://www.qbitai.com/2026/12/515687.html"},
+    {"type": "story", "start": 38, "end": 43, "title": "快瓜打包", "source": "IT之家", "link": "https://www.ithome.com/1/038/245.htm"},
+    {"type": "outro", "start": 44, "end": 47}
+  ]
+}

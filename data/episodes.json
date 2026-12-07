@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-07",
+  "title": "科技八卦局 2026-12-07 · 第28期",
+  "description_html": "<p>本期吃瓜原料与原始来源:</p><ul><li>特斯拉与 SpaceX 终止业务合并谈判,估值谈不拢,盘前跌近一成 <a href=\"https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/\">特斯拉与 SpaceX 终止业务合并谈判,估值谈不拢,盘前跌近一成</a></li><li>蓝色起源首次引入外部资本:募超 100 亿美元,估值超 1400 亿,亚马逊/英伟达/OpenAI 参投 <a href=\"https://www.ithome.com/1/038/249.htm\">蓝色起源首次引入外部资本:募超 100 亿美元,估值超 1400 亿,亚马逊/英伟达/OpenAI 参投</a></li><li>奥特曼的个人 Agent Dot 自主刷新编码理论数学世界纪录(630→646) <a href=\"https://www.qbitai.com/2026/12/515687.html\">奥特曼的个人 Agent Dot 自主刷新编码理论数学世界纪录(630→646)</a></li><li>微软警告:Exchange Server SE 的 OWA 高危零日漏洞(CVE-2026-145693)已遭利用 <a href=\"https://www.ithome.com/1/038/245.htm\">微软警告:Exchange Server SE 的 OWA 高危零日漏洞(CVE-2026-145693)已遭利用</a></li><li>中国科学院通报「中国天眼」付费参观:全面停止有偿参观,15 人被处理 <a href=\"https://www.ithome.com/1/038/272.htm\">中国科学院通报「中国天眼」付费参观:全面停止有偿参观,15 人被处理</a></li><li>消息称三星电子放弃 SiC/GaN 功率半导体市场,CSS 团队核心高管离任 <a href=\"https://www.ithome.com/1/038/163.htm\">消息称三星电子放弃 SiC/GaN 功率半导体市场,CSS 团队核心高管离任</a></li><li>CoreWeave 拟发行股票及认股权证,计划募资约 30 亿美元 <a href=\"https://www.ithome.com/1/038/291.htm\">CoreWeave 拟发行股票及认股权证,计划募资约 30 亿美元</a></li></ul>",
+  "duration": 764,
+  "bytes": 6652591,
+  "pubdate": "Mon, 07 Dec 2026 08:10:38 -0600"
+ },
+ {
   "date": "2026-12-06",
   "title": "科技八卦局 2026-12-06 · 第27期",
   "description_html": "<p>本期吃瓜原料与原始来源:</p><ul><li>黄仁勋众议院外交事务委员会闭门作证实录:138次「我不记得」、122次「我不知道」,承认婚外情,白宫指示前后矛盾 <a href=\"https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/\">黄仁勋众议院外交事务委员会闭门作证实录:138次「我不记得」、122次「我不知道」,承认婚外情,白宫指示前后矛盾</a></li><li>SK 海力士与台积电谋求降低对英伟达依赖:英伟达占两者营收近两成,HBM 业务占比最高可达 70% <a href=\"https://www.ithome.com/1/037/691.htm\">SK 海力士与台积电谋求降低对英伟达依赖:英伟达占两者营收近两成,HBM 业务占比最高可达 70%</a></li><li>OpenAI 与 Anthropic 罕见联合声明:测试未发布模型时发现互联网密码学底层弱点,「一直存在」、非即时威胁,后量子迁移提前到 2027 上半年 <a href=\"https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/\">OpenAI 与 Anthropic 罕见联合声明:测试未发布模型时发现互联网密码学底层弱点,「一直存在」、非即时威胁,</a></li><li>微软发布 MAI Transcribe 2.5 语音转文字模型:65 种语言、一万关键词、一小时音频六秒转完、每小时零点一美元 <a href=\"https://microsoft.ai/news/mai-transcribe-2-5/\">微软发布 MAI Transcribe 2.5 语音转文字模型:65 种语言、一万关键词、一小时音频六秒转完、每小时零点</a></li><li>Tidal 12 月 9 日起下架约 2900 万首完全 AI 生成歌曲并禁止后续上传,与 Ircam Amplify 合作检测 <a href=\"https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/\">Tidal 12 月 9 日起下架约 2900 万首完全 AI 生成歌曲并禁止后续上传,与 Ircam Amplify </a></li><li>马斯克连帖抨击比尔·盖茨骂其「混蛋」,称 USAID 是其秘密资金;转发帖文称 USAID 向其资助机构提供超 90 亿美元 <a href=\"https://www.ithome.com/1/037/695.htm\">马斯克连帖抨击比尔·盖茨骂其「混蛋」,称 USAID 是其秘密资金;转发帖文称 USAID 向其资助机构提供超 90 亿</a></li></ul>",
