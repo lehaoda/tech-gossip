@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-08",
+  "episode": "第29期",
+  "scenes": [
+    {"type": "open", "start": 0, "end": 2},
+    {"type": "story", "start": 3, "end": 14, "title": "纽约时报告马斯克", "source": "The Verge", "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"},
+    {"type": "story", "start": 15, "end": 21, "title": "欧盟首次管云了", "source": "IT之家", "link": "https://www.ithome.com/1/038/775.htm"},
+    {"type": "story", "start": 22, "end": 25, "title": "梁汝波挂帅大模型", "source": "IT之家", "link": "https://www.ithome.com/1/038/841.htm"},
+    {"type": "story", "start": 26, "end": 33, "title": "英伟达北京密约", "source": "TechCrunch", "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"},
+    {"type": "story", "start": 34, "end": 36, "title": "AI假海报造谣被罚", "source": "IT之家", "link": "https://www.ithome.com/1/038/824.htm"},
+    {"type": "story", "start": 37, "end": 39, "title": "ChatGPT重新喊名字", "source": "IT之家", "link": "https://www.ithome.com/1/038/863.htm"},
+    {"type": "outro", "start": 40, "end": 43}
+  ]
+}
