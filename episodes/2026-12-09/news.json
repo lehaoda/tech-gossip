@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-09",
+ "weekday": "星期三",
+ "window_hours": 24,
+ "fetched_at": "2026-12-09T14:00:54.545161+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found"
+ ],
+ "candidates": [
+  {
+   "title": "HWiNFO v8.61 新增英伟达 RTX 60 系列核心架构 Rubin 早期支持",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/039/497.htm",
+   "published": "2026-12-09T12:18:17+00:00",
+   "age_hours": 1.7,
+   "score": 10.0,
+   "summary": "IT之家 12 月 9 日消息，Wccftech 今日发现，硬件监测软件 HWiNFO 最新发布的 v8.61 Build 6135 预览版更新内容涉及 NVIDIA Rubin 架构的早期支持。 这表明开发团队已经开始为相关新一代 GPU 平台进行适配，引发外界对 GeForce RTX 60 系列显卡的关注。 作为 RTX 60 系列的基础架构，Rubin 已率先面向 AI 和数据中心市场公布。爆料者 Kopite7kimi 此前透露，基于 Rubin 架构的 RTX 60 系列可能要到 2028 年才会推出。英伟达当时回应称，不会评论传闻或尚未发布的产品。 英伟达目前仍以 RTX 50 "
+  },
+  {
+   "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "published": "2026-12-08T23:06:51+00:00",
+   "age_hours": 14.9,
+   "score": 10.0,
+   "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models."
+  },
+  {
+   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "published": "2026-12-08T19:45:07+00:00",
+   "age_hours": 18.3,
+   "score": 10.0,
+   "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms."
+  },
+  {
+   "title": "1498 元起雷克沙缪斯超薄移动固态硬盘上市：3.8mm 厚、26.5g 重，苹果授权店独家发售",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/039/485.htm",
+   "published": "2026-12-09T11:21:07+00:00",
+   "age_hours": 2.7,
+   "score": 9.0,
+   "summary": "IT之家 12 月 9 日消息，雷克沙官方今日宣布推出 Lexar Muse 缪斯超薄移动固态硬盘国行版本。该产品为苹果授权专营店独家发售，提供 512GB 与 1TB 两种规格，售价分别为 1498 元和 2668 元。 该产品最厚处仅 3.8 毫米，边缘厚度 1 毫米，整机重量 26.5 克，采用磁吸触点连接方式，内外兼容 Apple 多设备。 由于其特殊设计，该产品未提供标准形式的 USB 接口，而是通过 Pogo Pin 式的 SnapLink 磁吸触点传输数据，顺序读取可达 1050MB/s、顺序写入则可达 1000MB/s。 Lexar Muse 适配 iPhone、iPad 及 "
+  },
+  {
+   "title": "苹果就 18.4 亿欧元欧盟反垄断罚款上诉：法院开庭审理，涉及 App Store 音乐流媒体规则",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/039/388.htm",
+   "published": "2026-12-09T10:01:22+00:00",
+   "age_hours": 4.0,
+   "score": 9.0,
+   "summary": "IT之家 12 月 9 日消息，据道琼斯今日报道，苹果公司律师代表于当地时间 12 月 9 日上午出席欧盟普通法院庭审，对欧盟反垄断机构开出的 18.4 亿欧元 （现汇率约合 133.5 亿元人民币） 罚款提出上诉。 公开报道显示，欧盟委员会于 2020 年开始调查苹果 App Store 条款。调查起因是 Spotify 提交的投诉。Spotify 的音乐流媒体业务与苹果自家的 Apple Music 存在竞争。 欧盟委员会在 2024 年认定，苹果以不公平的方式阻止 Spotify 等音乐流媒体公司告知 iPhone 用户，App Store 之外还有更便宜的支付方式。 苹果方面表示，监管"
+  },
+  {
+   "title": "小米 REDMI 新机通过 3C 认证：支持 100W 快充",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/039/329.htm",
+   "published": "2026-12-09T09:19:07+00:00",
+   "age_hours": 4.7,
+   "score": 9.0,
+   "summary": "IT之家 12 月 9 日消息，昨日有一款型号为 M016EB 的小米 5G 新机通过国家 3C 认证，目前三证齐全只待发布，预计有望在今年年底或 2027 年初发布。IT之家后续将保持关注。 认证信息显示，该机搭配 MDY-18-EW 充电器，最高输出功率 100W，确认支持 100W 有线快充。IMEI TAC 数据库的信息表明，这一型号属于 REDMI 产品线。 该机的生产厂为蓝思科技（湘潭）有限公司。蓝思科技湘潭基地是小米整机组装的重要合作方，此前曾承担小米 14 系列的独家组装。 关于这款机型的真实身份目前尚无官方定论。CNMO 指出，REDMI 接下来预计推出 Note 18 系列"
+  },
+  {
+   "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+   "published": "2026-12-08T20:08:46+00:00",
+   "age_hours": 17.9,
+   "score": 9.0,
+   "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies."
+  },
+  {
+   "title": "Google’s Nano Banana 3 AI image generator can match your custom style - The Verge",
+   "source": "Google News Tech",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdkN4dmtaX0J5cV9TSjJYWVlVc2RoUzhJSU1CMHpFalZ4ODhrRWlYa1pHZDJHeHBWYUVmMGVsSko4LW5BSUFCVjljSHhycWs0QlJoeEI2cnRVbGktdjJ4U3JZdGtfMHNjQWs1QVEteVRVREowdEhGc0FnWVhMR1RPZmJXZkltbWNOY2RYTQ?oc=5",
+   "published": "2026-12-08T17:00:00+00:00",
+   "age_hours": 21.0,
+   "score": 8.5,
+   "summary": "Google’s Nano Banana 3 AI image generator can match your custom style The Verge Nano Banana 3 brings precise creative control to your images blog.google Google unveils Nano Banana 3 image model supporting transparency and layers Ars Technica Google Wants AI Art to Grow Up—and Hired an Ex-Apple Desig"
+  },
+  {
+   "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+   "published": "2026-12-09T12:00:00+00:00",
+   "age_hours": 2.0,
+   "score": 8.0,
+   "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office o"
+  },
+  {
+   "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/516185.html",
+   "published": "2026-12-09T10:02:40+00:00",
+   "age_hours": 4.0,
+   "score": 8.0,
+   "summary": "构建智能的前沿，以及用智能去构建的前沿"
+  },
+  {
+   "title": "早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价：做不到4999起/Nano Banana 3发布，生图进入「图层时代」",
+   "source": "爱范儿",
+   "link": "https://www.ifanr.com/1699752?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-09T00:13:05+00:00",
+   "age_hours": 13.8,
+   "score": 8.0,
+   "summary": "· 马斯克、赵长鹏声援遇难华人，家属募款已达 840 万美元 · 消息称英伟达部分董事希望再次推迟提交季报 · 比特币开发者提出抗量子签名方案，贝莱德等机构承诺支持测试 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "title": "消息称华为星芒 OSTA O1 Pro 手机销量破万，首发价 5499 元起",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/039/514.htm",
+   "published": "2026-12-09T13:09:49+00:00",
+   "age_hours": 0.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 9 日消息，长期关注国内手机市场份额的博主 @RD观测 今日曝光了华为子品牌星芒手机的销量最新数据： 截至 2026 W48（11.23-11.29）子系 SO-OSTA OSTA O1 Pro 约 1.24 万 参考IT之家此前报道， 华为全新子品牌星芒于 11 月 20 日发布首款机型 OSTA O1 Pro ，12GB+256GB 版本首发价 5499 元，顶配 16GB+1TB 首发 8799 元。 新机提供星芒紫、星云白、星空黑三款配色；配备一块 6.39 英寸 16:9.5 比例 1.5K LTPS 直屏；后置 200Mp 1/1.28\" RYYB 主摄 + 5"
+  },
+  {
+   "title": "华为鸿蒙阅读 App 重发 3.1.58.300 版本，更新日志去除短剧栏目上线描述",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/039/493.htm",
+   "published": "2026-12-09T11:51:56+00:00",
+   "age_hours": 2.1,
+   "score": 7.5,
+   "summary": "IT之家 12 月 9 日消息，华为官网服务支持页面回应了“钱包刷卡页看到短剧推荐服务”， 称已经取消相关推荐服务 。 IT之家注意到，华为阅读 App 今日在鸿蒙端 App Gallery 又发布了 3.1.58.300 (30158300) 版本。该版本首次于 12 月 7 日上线，带来了短剧栏目、阅读助手能力升级和集成 AI 评论互动消息能力。 而今日重发的新版本去除了关于短剧栏目上线的描述 。 IT之家实测，虽然更新日志去除了短剧内容， 但阅读 App 仍旧保留相关功能 。书架顶部的分栏可查看收藏的短剧，书城部分栏目也能查看并播放短剧。 相关阅读： 《 华为回应“钱包刷卡页看到短剧推荐"
+  },
+  {
+   "title": "汽车 AI 充电也有 L0 至 L4 等级：AI 智能充电专委会在京成立，理想汽车、特来电等加入",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/039/488.htm",
+   "published": "2026-12-09T11:32:42+00:00",
+   "age_hours": 2.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 9 日消息，据充电联盟 EVCIPA 今日消息，在 2026 中国汽车充换电生态大会期间，AI 智能充电发展研究专题会议暨 AI 智能充电专委会成立会议于北京阳光国际会议中心举行。 会议举行了 AI 智能充电专委会成立仪式。 理想汽车、国广顺能、绿能慧充、特来电、星星充电、亿创智联、吉利浩瀚能源、中国电科院等 8 家单位获授副主任单位证书 ，两批委员单位代表以及中国汽车工程研究院股份有限公司充放电测评研究高级专家熊萌、中汽新能源汽车检验（天津）有限公司充电技术部部长李川两位专家委员现场受证。 会上发布《AI 智能充电专业委员会工作条例》。据介绍， 专委会首批成员单位 45 "
+  },
+  {
+   "title": "首款第三方品牌入耳式星闪耳机开售：漫步者 Lolli Spark 搭载海思谛听芯片、支持双模连接，379 元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/039/487.htm",
+   "published": "2026-12-09T11:31:14+00:00",
+   "age_hours": 2.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 9 日消息，漫步者官方今日宣布，首款第三方品牌入耳式星闪耳机 —— Lolli Spark 正式上市， 搭载海思谛听芯片、支持星闪 / 蓝牙双模连接 ，售价 379 元。 京东 漫步者（EDIFIER）Lolli Spark 首款第三方品牌入耳式星闪耳机 379 元 直达链接 星闪、蓝牙双模连接 | 兼容星闪 SLE 2.0 及蓝牙 V6.0 双模协议 Hi-Fi 级无损音质 | 搭载海思谛听芯片，2.3Mbps 高带宽直通 Polar 编码远距离传输 | 传输距离近百米 -50dB 自适应降噪 | 微秒级噪声时延处理 据介绍，Lolli Spark 搭载海思谛听旗舰级音频"
+  },
+  {
+   "title": "中国信通院 12 月“方升”大模型评测结果揭晓：Claude Fable 5.2 居首，MiniMax M4 成前十唯一国模",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/039/458.htm",
+   "published": "2026-12-09T10:58:57+00:00",
+   "age_hours": 3.0,
+   "score": 7.5,
+   "summary": "IT之家 12 月 9 日消息，中国信通院今日公布了最新的 2026 年 12 月“方升”大模型基准测试结果。 在综合能力榜单中，Anthropic Claude Fable 5.2 位列第一，OpenAI GPT-6.2 Astra 紧随其后。前十名中，MiniMax M4 位列第十，是唯一上榜的国产模型，其综合得分为 61.5 分。 本轮测试覆盖国内外 30 余个大模型或智能体，共执行 132 次系统评估，维度包括复杂学科推理、代码能力、智能体可靠性以及 Token 服务性能。信通院称，2026 年大模型综合能力整体提升超过 30%。 ▲ 复杂学科推理能力测试结果 MiniMax M4 于"
+  },
+  {
+   "title": "微软 AI 负责人苏莱曼：AI 无法真正感受到痛苦",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/039/455.htm",
+   "published": "2026-12-09T10:45:01+00:00",
+   "age_hours": 3.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 9 日消息，据科技媒体 TechRadar 今天报道，微软 AI 负责人苏莱曼反对 ChatGPT、Claude 等聊天机器人拥有意识的说法。他强调，AI 表达情感的能力与其他内容的生成过程没区别，本质上都是人类创作内容的训练结果。 苏莱曼认为，只有某种事物拥有以生物学机制构建的疼痛网络，并且能激活痛苦时，AI 才可能真正感受到痛苦。 即使有研究表明，AI 能够形成模仿疼痛反应的内部模式。苏莱曼坚持认为，这些数学运算背后并不存在任何生物学层面的机制。 他还补充道，让 AI 拥有情感的假象不仅是哲学层面的干扰，还会对 AI 开发造成实际风险。他特别提到 Anthropic 的"
+  },
+  {
+   "title": "2027 年高位内存千元机新玩法：曝有头部厂商做「优选 5G 手机」，ID 设计和硬件由 ODM 贴牌交付",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/039/422.htm",
+   "published": "2026-12-09T10:17:39+00:00",
+   "age_hours": 3.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 9 日消息，博主 @数码闲聊站 刚刚发文，透露有头部厂商在做「优选 5G 手机」，属于 2027 年高位内存下的千元机新玩法。 听说有头部厂商在做「优选 5G 手机」， ID 设计和硬件全都由 ODM 贴牌交付 ，最终直接上架商城和渠道， 2027 年高位内存下的千元机新玩法 …… 据IT之家此前报道，小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰 12 月 7 日在微博发文谈到了今年内存涨价对科技行业的影响。他认为这是全手机行业共同面对的命题。这一年来，每家厂商都非常努力、竭尽全力。但行业里每个从业者都清楚， 这一轮内存涨价远未结束，手机价格接下来还会继续上涨"
+  },
+  {
+   "title": "灵巧手公司达显身手机器人完成数亿元人民币融资",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/039/336.htm",
+   "published": "2026-12-09T09:35:07+00:00",
+   "age_hours": 4.4,
+   "score": 7.5,
+   "summary": "IT之家 12 月 9 日消息，据界面新闻今天报道，灵巧手公司达显身手机器人已于近日完成数亿元人民币融资。本轮由老股东顺为资本持续加注，中关村资本、慧目资本等跟投。资金将用于核心技术研发、产品可靠性提升，以及制造交付能力建设。 IT之家查询互联网公开资料获悉，达显身手 是一家成立于 2026 年 5 月的北京机器人初创公司，专注于高自由度五指“灵巧手”及具身智能末端执行方案 。该公司团队以清华硕博团队为骨干，创始人方晨曦曾有科创板汽车电子 Tier1 上市公司 12 年从业经历。"
+  },
+  {
+   "title": "英伟达：OEM 厂商可推出更大尺寸的 RTX Spark 桌面电脑",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/039/326.htm",
+   "published": "2026-12-09T09:09:45+00:00",
+   "age_hours": 4.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 9 日消息，科技媒体 TechPowerUp 近日向英伟达提问时，询问 RTX Spark 桌面电脑是否必须维持迷你主机形态，即类似 NUC、Mac mini 和 DGX Spark。 英伟达对此回应称， OEM 厂商可以自由采用更大的机箱设计 。TechPowerUp 据此猜测，理论上这类主机的尺寸与 Steam Machine 差不多也行，从而为更安静、可自行更换的 80 毫米或 120 毫米风扇留出空间。 IT之家注意到，英伟达已经在今年 6 月的 Computex 展会发布 RTX Spark。该产品将 20 核 Grace CPU 与 Blackwell GPU "
+  },
+  {
+   "title": "千问创作上线HappyWan，首次生成限时免费",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/516091.html",
+   "published": "2026-12-09T02:36:50+00:00",
+   "age_hours": 11.4,
+   "score": 7.5,
+   "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan"
+  },
+  {
+   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+   "published": "2026-12-08T21:31:00+00:00",
+   "age_hours": 16.5,
+   "score": 7.5,
+   "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguar"
+  },
+  {
+   "title": "Apple’s robot HomeView may launch next year",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+   "published": "2026-12-08T21:25:51+00:00",
+   "age_hours": 16.6,
+   "score": 7.5,
+   "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm"
+  },
+  {
+   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+   "published": "2026-12-08T17:00:38+00:00",
+   "age_hours": 21.0,
+   "score": 7.5,
+   "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States."
+  },
+  {
+   "title": "Rivian’s answer to Tesla FSD unlocks an investment from Uber",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
+   "published": "2026-12-09T14:00:00+00:00",
+   "age_hours": 0.0,
+   "score": 7.0,
+   "summary": "Rivian will begin rolling out what it hopes will be a compelling alternative to Tesla’s Full Self-Driving software — an automated driving feature that allows drivers to keep their hands off the wheel as their vehicle navigates city streets and highways."
+  },
+  {
+   "title": "Rivian’s new point-to-point driving assistant surprised me with its confidence",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/transportation/1052410/rivian-point-to-point-hands-free-driving-test-drive",
+   "published": "2026-12-09T14:00:00+00:00",
+   "age_hours": 0.0,
+   "score": 7.0,
+   "summary": "Next year, Rivian plans on rolling out a point-to-point, hands-free (but eyes-on) assisted driving feature, marking the biggest test yet of its in-house autonomy push. The system is designed to handle local roads and complex urban environments, including traffic lights, stop signs, and unprotected l"
+  },
+  {
+   "title": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
+   "source": "爱范儿",
+   "link": "https://www.ifanr.com/1699948?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-09T10:00:03+00:00",
+   "age_hours": 4.0,
+   "score": 7.0,
+   "summary": "卡住苹果的，又是 AI #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/516163.html",
+   "published": "2026-12-09T09:56:30+00:00",
+   "age_hours": 4.1,
+   "score": 7.0,
+   "summary": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。"
+  },
+  {
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "source": "OpenAI Blog",
+   "link": "https://openai.com/index/vulnerability-response-with-ai",
+   "published": "2026-12-08T18:00:00+00:00",
+   "age_hours": 20.0,
+   "score": 7.0,
+   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+  },
+  {
+   "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+   "published": "2026-12-08T17:00:00+00:00",
+   "age_hours": 21.0,
+   "score": 7.0,
+   "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images."
+  }
+ ]
+}

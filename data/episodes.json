@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-09",
+  "title": "科技八卦局 2026-12-09 · 第30期",
+  "description_html": "<p>本期吃瓜原料与原始来源:</p><ul><li>英伟达推迟提交季报、自曝内控「重大缺陷」,董事会调查黄仁勋与 Megaspeed 高管关系 <a href=\"https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/\">英伟达推迟提交季报、自曝内控「重大缺陷」,董事会调查黄仁勋与 Megaspeed 高管关系</a></li><li>三名中间人被控向 Megaspeed 转售约 25 亿美元英伟达 GPU、违反出口管制 <a href=\"https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/\">三名中间人被控向 Megaspeed 转售约 25 亿美元英伟达 GPU、违反出口管制</a></li><li>Anthropic 禁止用 Claude 研究破解主流加密算法的漏洞 <a href=\"https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/\">Anthropic 禁止用 Claude 研究破解主流加密算法的漏洞</a></li><li>OpenAI 披露 AI 辅助漏洞响应: NemesIIS(.NET/Exchange/SharePoint)漏洞 <a href=\"https://openai.com/index/vulnerability-response-with-ai\">OpenAI 披露 AI 辅助漏洞响应: NemesIIS(.NET/Exchange/SharePoint)漏洞</a></li><li>微软呼吁 AI 立法、警告智能体用 neuralese 交流;纳德拉《智能的两条前沿》长文被指阴阳达里奥 <a href=\"https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/\">微软呼吁 AI 立法、警告智能体用 neuralese 交流;纳德拉《智能的两条前沿》长文被指阴阳达里奥</a></li><li>苹果据报研发机械臂版 HomeView(J595),争取 2027 年底前推出 <a href=\"https://www.theverge.com/tech/1052352/apple-robot-homeview\">苹果据报研发机械臂版 HomeView(J595),争取 2027 年底前推出</a></li></ul>",
+  "duration": 810,
+  "bytes": 6612430,
+  "pubdate": "Wed, 09 Dec 2026 08:13:09 -0600"
+ },
+ {
   "date": "2026-12-08",
   "title": "科技八卦局 2026-12-08 · 第29期",
   "description_html": "<p>本期吃瓜原料与原始来源:</p><ul><li>纽约时报起诉 SpaceX(Grok 版权侵权,诉求含销毁模型) <a href=\"https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright\">纽约时报起诉 SpaceX(Grok 版权侵权,诉求含销毁模型)</a></li><li>欧盟委员会将亚马逊 AWS 和微软 Azure 列为\"守门人\",须遵守《数字市场法》,六个月合规 <a href=\"https://www.ithome.com/1/038/775.htm\">欧盟委员会将亚马逊 AWS 和微软 Azure 列为\"守门人\",须遵守《数字市场法》,六个月合规</a></li><li>字节跳动组织架构调整:CEO 梁汝波兼任大模型(Seed)部门负责人,信息平台产品线整合 <a href=\"https://www.ithome.com/1/038/841.htm\">字节跳动组织架构调整:CEO 梁汝波兼任大模型(Seed)部门负责人,信息平台产品线整合</a></li><li>英伟达与北京监管层的非公开协议(Mellanox 收购附加条件)助中国 AI 实验室补算力短板 <a href=\"https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/\">英伟达与北京监管层的非公开协议(Mellanox 收购附加条件)助中国 AI 实验室补算力短板</a></li><li>美团辟谣\"上线酷跑\":海报系 AI 伪造,始发者韩某被行政处罚 <a href=\"https://www.ithome.com/1/038/824.htm\">美团辟谣\"上线酷跑\":海报系 AI 伪造,始发者韩某被行政处罚</a></li><li>OpenAI 承认矫枉过正,修复 ChatGPT 不主动称呼用户姓名的问题 <a href=\"https://www.ithome.com/1/038/863.htm\">OpenAI 承认矫枉过正,修复 ChatGPT 不主动称呼用户姓名的问题</a></li></ul>",

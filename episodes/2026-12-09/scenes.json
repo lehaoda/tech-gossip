@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-09",
+  "episode": "第30期",
+  "scenes": [
+    {"type": "open", "start": 0, "end": 1},
+    {"type": "story", "start": 2, "end": 29, "title": "英伟达的恩ron时刻", "source": "TechCrunch", "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/"},
+    {"type": "story", "start": 30, "end": 46, "title": "AI挖出加密漏洞被禁", "source": "TechCrunch", "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"},
+    {"type": "story", "start": 47, "end": 59, "title": "纳德拉长文阴阳同行", "source": "TechCrunch", "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"},
+    {"type": "story", "start": 60, "end": 69, "title": "苹果屏幕长出机械臂", "source": "The Verge", "link": "https://www.theverge.com/tech/1052352/apple-robot-homeview"},
+    {"type": "outro", "start": 70, "end": 74}
+  ]
+}

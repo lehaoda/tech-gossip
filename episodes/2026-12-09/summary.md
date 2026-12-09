@@ -1,0 +1,8 @@
+# 科技八卦局 2026-12-09 第30期 · 本期瓜单
+
+- 英伟达推迟提交季报、自曝内控「重大缺陷」,董事会调查黄仁勋与 Megaspeed 高管关系 | TechCrunch | https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/ (交叉核实: SEC 12b-25 文件 https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm 、WSJ、NYT、CFO Dive、investing.com;历史巧合「2001年英伟达取代恩ron进标普500」出自 TechCrunch)
+- 三名中间人被控向 Megaspeed 转售约 25 亿美元英伟达 GPU、违反出口管制 | TechCrunch | https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/ (起诉书仅指控中间人,未指控英伟达/Megaspeed 任何人)
+- Anthropic 禁止用 Claude 研究破解主流加密算法的漏洞 | TechCrunch | https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/ (交叉核实: The Verge https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research ;NSA 警告与 NYT 椭圆曲线漏洞报道均转引自 TechCrunch)
+- OpenAI 披露 AI 辅助漏洞响应: NemesIIS(.NET/Exchange/SharePoint)漏洞 | OpenAI Blog | https://openai.com/index/vulnerability-response-with-ai
+- 微软呼吁 AI 立法、警告智能体用 neuralese 交流;纳德拉《智能的两条前沿》长文被指阴阳达里奥 | TechCrunch | https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/ (交叉核实: 量子位 https://www.qbitai.com/2026/12/516185.html)
+- 苹果据报研发机械臂版 HomeView(J595),争取 2027 年底前推出 | The Verge | https://www.theverge.com/tech/1052352/apple-robot-homeview (交叉核实: 爱范儿 https://www.ifanr.com/1699948 ,源头为彭博社 Mark Gurman 爆料,属传闻级,稿件中已标注「据爆料/据报道」)
