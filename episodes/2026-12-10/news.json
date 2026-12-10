@@ -1,0 +1,283 @@
+{
+ "date": "2026-12-10",
+ "weekday": "星期四",
+ "window_hours": 24,
+ "fetched_at": "2026-12-10T14:00:55.043923+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found",
+  "Google News Tech: network: HTTPError: HTTP Error 429: Too Many Requests",
+  "IT之家: network: ConnectionResetError: [Errno 54] Connection reset by peer"
+ ],
+ "candidates": [
+  {
+   "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+   "published": "2026-12-09T22:45:59+00:00",
+   "age_hours": 15.2,
+   "score": 9.5,
+   "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO."
+  },
+  {
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "published": "2026-12-10T00:38:14+00:00",
+   "age_hours": 13.4,
+   "score": 9.0,
+   "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
+  },
+  {
+   "title": "早报｜黄仁勋年薪降至1美元，英伟达补交财报/三星官宣史上最大收购/甄子丹将担任TGA颁奖嘉宾",
+   "source": "爱范儿",
+   "link": "https://www.ifanr.com/1700019?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-10T00:09:32+00:00",
+   "age_hours": 13.9,
+   "score": 9.0,
+   "summary": "· 苹果 App Store 等五项服务崩了，现已全部恢复 · 中国科大「词元计划」用量突破 10 万亿，师生每天可领 1 亿 Token · 华为否认余承东不再负责 AI 大模型业务传闻 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
+   "published": "2026-12-10T10:00:00+00:00",
+   "age_hours": 4.0,
+   "score": 8.0,
+   "summary": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. While more than 200 games already support the original Reflex tech, which reduces latency in multiplayer and single-player games, Reflex 2 is only launching in The Finals today. Nvi"
+  },
+  {
+   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "published": "2026-12-09T23:19:04+00:00",
+   "age_hours": 14.7,
+   "score": 7.5,
+   "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 "
+  },
+  {
+   "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+   "published": "2026-12-09T21:43:58+00:00",
+   "age_hours": 16.3,
+   "score": 7.5,
+   "summary": "A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the U.S. import ban on Ultrahuman's Ring Air. Oura says it will appeal if necessary."
+  },
+  {
+   "title": "You might be able to get an iPhone Duo for the holidays after all",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+   "published": "2026-12-09T20:21:26+00:00",
+   "age_hours": 17.7,
+   "score": 7.5,
+   "summary": "A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find."
+  },
+  {
+   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+   "published": "2026-12-09T19:00:00+00:00",
+   "age_hours": 19.0,
+   "score": 7.5,
+   "summary": "Anthropic is also releasing a curated page of public artifacts."
+  },
+  {
+   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+   "published": "2026-12-09T17:50:19+00:00",
+   "age_hours": 20.2,
+   "score": 7.5,
+   "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant."
+  },
+  {
+   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+   "published": "2026-12-09T17:47:47+00:00",
+   "age_hours": 20.2,
+   "score": 7.5,
+   "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut."
+  },
+  {
+   "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+   "source": "Hacker News (frontpage)",
+   "link": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+   "published": "2026-12-10T08:34:00+00:00",
+   "age_hours": 5.4,
+   "score": 7.0,
+   "summary": "Article URL: https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/ Comments URL: https://news.ycombinator.com/item?id=50835309 Points: 88 # Comments: 30"
+  },
+  {
+   "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+   "published": "2026-12-09T21:00:00+00:00",
+   "age_hours": 17.0,
+   "score": 7.0,
+   "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use."
+  },
+  {
+   "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+   "published": "2026-12-09T19:45:00+00:00",
+   "age_hours": 18.3,
+   "score": 7.0,
+   "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests."
+  },
+  {
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "source": "OpenAI Blog",
+   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "published": "2026-12-09T18:00:00+00:00",
+   "age_hours": 20.0,
+   "score": 7.0,
+   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+  },
+  {
+   "title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
+   "published": "2026-12-09T17:25:52+00:00",
+   "age_hours": 20.6,
+   "score": 7.0,
+   "summary": "The prediction market has launched a First Amendment legal challenge to Utah’s attempted ban, claiming that it’s a free speech issue for traders."
+  },
+  {
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "source": "OpenAI Blog",
+   "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "published": "2026-12-09T16:00:00+00:00",
+   "age_hours": 22.0,
+   "score": 7.0,
+   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+  },
+  {
+   "title": "Meta Muse Charm Review: Spectacularly Pointless",
+   "source": "WIRED",
+   "link": "https://www.wired.com/review/meta-muse-charm/",
+   "published": "2026-12-10T12:00:00+00:00",
+   "age_hours": 2.0,
+   "score": 6.5,
+   "summary": "Send this expensive Tamagotchi dupe directly to the garbage bin. With its limited functionality and unreliable answers, the Charm sucks."
+  },
+  {
+   "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+   "source": "Hacker News (frontpage)",
+   "link": "https://github.com/apple-aiml-research/ml-simplefold",
+   "published": "2026-12-10T06:20:01+00:00",
+   "age_hours": 7.7,
+   "score": 6.5,
+   "summary": "Article URL: https://github.com/apple-aiml-research/ml-simplefold Comments URL: https://news.ycombinator.com/item?id=50834275 Points: 52 # Comments: 0"
+  },
+  {
+   "title": "以前买 Mac 交「苹果税」，现在买 Mac 避「AI 税」",
+   "source": "爱范儿",
+   "link": "https://www.ifanr.com/1699994?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-10T06:20:18+00:00",
+   "age_hours": 7.7,
+   "score": 6.5,
+   "summary": "除了算力够用，更在于：端侧模型与真前沿的距离越来越近了。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+   "source": "Hacker News (frontpage)",
+   "link": "https://github.com/facebookresearch/universal-brain",
+   "published": "2026-12-10T02:39:35+00:00",
+   "age_hours": 11.4,
+   "score": 6.5,
+   "summary": "Article URL: https://github.com/facebookresearch/universal-brain Comments URL: https://news.ycombinator.com/item?id=50832741 Points: 271 # Comments: 161"
+  },
+  {
+   "title": "House House confirms it pulled Untitled Goose Game from Xbox",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+   "published": "2026-12-10T00:45:02+00:00",
+   "age_hours": 13.3,
+   "score": 6.5,
+   "summary": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement designated Microsoft a \"priority\" target in 2025 because of the company's connections with Is"
+  },
+  {
+   "title": "Microsoft finally addresses years of complaints about Windows Search",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+   "published": "2026-12-09T22:18:23+00:00",
+   "age_hours": 15.7,
+   "score": 6.5,
+   "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane."
+  },
+  {
+   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "published": "2026-12-09T21:48:56+00:00",
+   "age_hours": 16.2,
+   "score": 6.5,
+   "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
+  },
+  {
+   "title": "Just how shady is Trump’s Nvidia stock?",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+   "published": "2026-12-09T21:00:00+00:00",
+   "age_hours": 17.0,
+   "score": 6.5,
+   "summary": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses from the volatility that followed Huang's departure. When he pushed the board into "
+  },
+  {
+   "title": "5499 元起，小米 18 标准版来了：双 2 亿影像下放，电池比 Pro 还大",
+   "source": "爱范儿",
+   "link": "https://www.ifanr.com/1700258?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-10T13:27:00+00:00",
+   "age_hours": 0.6,
+   "score": 6.0,
+   "summary": "「标准版 Pro」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "title": "Apple tests locking iPhone apps over missed device payments",
+   "source": "Hacker News (frontpage)",
+   "link": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+   "published": "2026-12-10T10:00:28+00:00",
+   "age_hours": 4.0,
+   "score": 6.0,
+   "summary": "Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/ Comments URL: https://news.ycombinator.com/item?id=50835942 Points: 106 # Comments: 68"
+  },
+  {
+   "title": "Howard Lutnick Is About to Sit in the Hot Seat",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/howard-lutnick-is-about-to-sit-in-the-hot-seat/",
+   "published": "2026-12-09T22:00:00+00:00",
+   "age_hours": 16.0,
+   "score": 6.0,
+   "summary": "Congressional investigators want to know if the Commerce Department gave Nvidia sensitive information."
+  },
+  {
+   "title": "I wore Google’s trendy new AI glasses for a week",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+   "published": "2026-12-10T14:00:00+00:00",
+   "age_hours": 0.0,
+   "score": 5.5,
+   "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top"
+  },
+  {
+   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "published": "2026-12-10T13:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 5.5,
+   "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises."
+  },
+  {
+   "title": "Uber launches EV charging features to get more drivers to go electric",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
+   "published": "2026-12-10T13:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 5.5,
+   "summary": "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app."
+  }
+ ]
+}

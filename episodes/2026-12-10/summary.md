@@ -1,0 +1,8 @@
+# 科技八卦局 2026-12-10 第31期 · 本期瓜单
+
+- 英伟达迟交季报正式提交:自曝遭 SEC、司法部、商务部及多个州当局调查,黄仁勋年薪降至一美元、高管获巨额股权 | WIRED | https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/ (交叉核实: TechCrunch 10-Q 风险因素分析 https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/ 、TechCrunch 8-K 薪酬公告 https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/ 、The Verge 特朗普持仓报道 https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia 、WIRED 卢特尼克听证会报道 https://www.wired.com/story/howard-lutnick-is-about-to-sit-in-the-hot-seat/ ;稿件中特朗普内幕交易相关明确标注为「质疑,不是事实」)
+- OpenAI 联合安全机构 Moonshot 推出 ChatGPT 暴力对话干预机制(警告/终止对话/临时封号),前一天加拿大枪击案家属诉讼新进展被报道 | The Verge | https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations (交叉核实: OpenAI 官方博客 https://openai.com/index/violence-interventions-in-chatgpt ;家属指控属诉讼指控,司法未决,稿件已标注)
+- ChatGPT 连续第二年登顶美区免费 iPhone 应用下载榜,Gemini 从第十跳到第二 | TechCrunch | https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/
+- Meta 智能体 Muse 进驻 Messenger 和 Facebook 聊天,谷歌推出智能体 minis,Muse 用户超千万 | TechCrunch | https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/
+- Meta Muse Charm 硬件评测:299 美元,AI 挂件,满分十分给三分,「昂贵的电子宠物该进垃圾桶」 | WIRED | https://www.wired.com/review/meta-muse-charm/
+- Palantir 前高管创办的 Conduct 融资一亿美元,估值十三点五亿美元,六个月翻四点五倍 | TechCrunch | https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/

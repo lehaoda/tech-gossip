@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-10",
+  "episode": "第31期",
+  "scenes": [
+    {"type": "open", "start": 0, "end": 1},
+    {"type": "story", "start": 2, "end": 15, "title": "英伟达季报自曝家丑", "source": "WIRED", "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/"},
+    {"type": "story", "start": 16, "end": 23, "title": "ChatGPT 暴力干预机制", "source": "The Verge", "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"},
+    {"type": "story", "start": 24, "end": 25, "title": "ChatGPT 下载榜登顶", "source": "TechCrunch", "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"},
+    {"type": "story", "start": 26, "end": 26, "title": "智能体大战开打", "source": "TechCrunch", "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"},
+    {"type": "story", "start": 27, "end": 27, "title": "三百块电子宠物翻车", "source": "WIRED", "link": "https://www.wired.com/review/meta-muse-charm/"},
+    {"type": "story", "start": 28, "end": 28, "title": "Palantir 老兵融十亿", "source": "TechCrunch", "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"},
+    {"type": "outro", "start": 29, "end": 31}
+  ]
+}
