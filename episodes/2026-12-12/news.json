@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-12",
+ "weekday": "星期六",
+ "window_hours": 24,
+ "fetched_at": "2026-12-12T14:00:52.569884+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found"
+ ],
+ "candidates": [
+  {
+   "title": "消息称特斯拉 20 万美元年薪挖角三星工程师，底薪高出近 70%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/045.htm",
+   "published": "2026-12-12T13:38:45+00:00",
+   "age_hours": 0.4,
+   "score": 10.0,
+   "summary": "IT之家 12 月 12 日消息，据韩媒《每日经济新闻》12 月 10 日报道，三星电子美国得州奥斯汀、泰勒工厂正面临资深工程师流失，特斯拉、台积电及多家 AI 数据中心运营商正在高薪挖角。 报道称，一名拥有 5 年工作经验的三星工程师于 11 月跳槽特斯拉，获得 20 万美元 （IT之家注：现汇率约合 133.8 万元人民币） 基本年薪 及股票期权。三星泰勒工厂同等资历工程师基本年薪约 12 万美元 （现汇率约合 80.3 万元人民币） ，特斯拉开出的底薪高出近 70%，计入股权激励后总薪酬约为两倍。 据报道，三星目前在奥斯汀雇用约 3000 人，在泰勒雇用约 1500 人。泰勒 Fab 1"
+  },
+  {
+   "title": "消息称有厂商考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/029.htm",
+   "published": "2026-12-12T11:36:05+00:00",
+   "age_hours": 2.4,
+   "score": 10.0,
+   "summary": "IT之家 12 月 12 日消息，博主 @数码闲聊站 今日爆料，有手机厂商在考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野，缺点是不好贴膜。 IT之家注意到，此前爆料显示京东方 / 华星 / 天马 / 维信诺等面板厂商都在积极送测阔直板，不仅是华为，安卓阵营的阔直板也会在明年迎来集中爆发。 爆料显示，安卓阵营的阔直板手机中，OPPO 有望率先登场，荣耀紧随其后，剩下几家进度较缓慢，目前立项阶段有影像阔直板手机、中端阔直板手机、性能阔直板手机等。2027 年国产 TOP5 厂商都会上阔直板新机，目前全都立项完成并加速测试中，各种定义都有。 据IT之家此前报道， 华为 Pura X View"
+  },
+  {
+   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "published": "2026-12-11T20:57:05+00:00",
+   "age_hours": 17.1,
+   "score": 10.0,
+   "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
+  },
+  {
+   "title": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
+   "source": "爱范儿",
+   "link": "https://www.ifanr.com/1700690?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-12T01:00:13+00:00",
+   "age_hours": 13.0,
+   "score": 9.0,
+   "summary": "· iPhone 分期逾期可被贷款方限制使用，电话和信息仍可用 · Google 工程师因 AI 安全担忧离职，称公司违背武器开发承诺 · 任天堂公布《黄昏血族》限定版 Switch 2，明年 3 月与游戏同日发售 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "title": "华为张熙伟：明年国内大模型加速迈向 10T 级规模，昇腾会进一步提升软件生态易用性、支撑下一代模型预训练",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/040.htm",
+   "published": "2026-12-12T12:51:41+00:00",
+   "age_hours": 1.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 12 日现场消息，以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，今日在北京中关村国际创新中心举办。 大会现场，华为副总裁、计算产品线总裁张熙伟发表致辞。他表示，AI 产业的发展充满想象和机遇，向上的高度源于向下的积累，昇腾将进一步与产业界深入实践交流，为开发者带来成就、为伙伴带来增长、为客户带来价值。 IT之家在现场获悉，过去一年，越来越多客户和伙伴基于昇腾原生合作，推出有竞争力的模型和能力并开源反哺产业，如 DeepSeek、MiniMax、Kimi、GLM、讯飞星火、电信星辰等。 明年，国内大模型参数规模从 T 级加速迈向 10T 级规模 ，昇腾超节"
+  },
+  {
+   "title": "DeepSeek Harness 0.3.0 首个候选版本发布：支持 QQ、Telegram、飞书等插件，前端升级至 React 19",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/036.htm",
+   "published": "2026-12-12T12:31:45+00:00",
+   "age_hours": 1.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 12 日消息，DeepSeek Harness 0.3.0-rc.1 版本今日正式发布。 作为 0.3.0 系列的首个候选版本，本次更新汇总了自 v0.2.2-rc.5 以来的主要变化，涉及新功能、交互体验、问题修复及开发者接口调整。 新版本新增代码审阅页面，可集中查看和处理与用户相关的 PR，并在页面内与智能体协作审阅；同时加入 MCP 和 CLI 连接器管理能力，提供 Linear、Notion、腾讯文档、飞书、企业微信、腾讯会议和钉钉等官方连接器，支持统一管理账号与授权、按需加载 MCP 工具，以及从 Codex 和 Claude Code 导入 MCP 服务器。 在"
+  },
+  {
+   "title": "海康威视：终止分拆控股子公司海康机器人上市",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/035.htm",
+   "published": "2026-12-12T12:26:56+00:00",
+   "age_hours": 1.6,
+   "score": 7.5,
+   "summary": "IT之家 12 月 12 日消息，海康威视 12 月 11 日晚间公告称，公司董事会审议通过议案， 同意终止分拆所属控股子公司杭州海康机器人股份有限公司至深交所创业板上市并撤回相关上市申请文件 。 公司承诺自公告披露之日起一个月内，不再筹划重大资产重组事项 (含分拆上市)。 IT之家注意到， 海康威视筹划海康机器人分拆上市已久 。公告显示，2021 年 12 月， 海康威视董事会同意授权公司经营层启动分拆海康机器人至境内上市的前期筹备工作 。2022 年， 海康威视董事会、股东大会审议通过相关分拆上市议案 。2023 年 3 月， 海康机器人向深交所创业板递交申请材料并获受理 。 公开资料显示"
+  },
+  {
+   "title": "工程师让 AI 接管账号 48 小时：交友匹配 49 次，仅两名女性识破",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/023.htm",
+   "published": "2026-12-12T11:01:08+00:00",
+   "age_hours": 3.0,
+   "score": 7.5,
+   "summary": "IT之家 12 月 12 日消息，据《商业内幕》今日报道，爱尔兰都柏林一名科技公司软件工程师 Maahir Sharma 让 AI 智能体接管自己的 Hinge 交友软件账号连续 48 小时，期间由 AI 自动浏览用户资料、选择匹配对象并发送消息，最终成功获得 49 次匹配，向 20 多名女性发出约会邀请，其中 6 人同意赴约。 不过，这场实验也暴露出 AI 代聊的问题：有两名女性直接指出其聊天方式像 ChatGPT，还有一次 AI 搞混了两名匹配对象的聊天记录。 Sharma 表示，自己过去每天需要花费两到三个小时浏览交友软件资料、判断是否右滑，而他认为这类重复性工作适合交给 AI 处理。在"
+  },
+  {
+   "title": "Docker 首席产品官、纳德拉前顾问维洛索指责微软借 AI 安全计划打压开放权重模型",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/022.htm",
+   "published": "2026-12-12T10:56:31+00:00",
+   "age_hours": 3.1,
+   "score": 7.5,
+   "summary": "IT之家 12 月 12 日消息，据 Windows Latest 报道，曾在微软工作 15 年、并担任过 CEO 萨提亚 · 纳德拉（Satya Nadella）顾问的马特 · 维洛索（Mat Velloso）近日公开指责微软， 称其正借“AI 安全计划”之名打压开放权重模型 。维洛索直言，微软之所以欢迎这类模型，前提仅仅是它们“永远强不到能与闭源模型竞争”。 IT之家注意到，这场风波的导火索，源于微软近期力推的 AI 安全议程及美国国会正在审议的一项相关法案。该法案要求像 Hugging Face 和微软旗下的 GitHub 等平台，必须对下载特定“开放权重”模型的人员进行登记注册； 而微"
+  },
+  {
+   "title": "潘建伟院士：2035 年量子计算机或威胁现行公钥密码，建议尽早迁移加密体系",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/999.htm",
+   "published": "2026-12-12T10:06:13+00:00",
+   "age_hours": 3.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 12 日消息，据上海证券报，12 月 12 日，中国科学院院士、中国科学技术大学常务副校长潘建伟在 2026 量子科技和产业大会上作《量子信息与量子网络的现状与展望》主旨报告。 潘建伟提到， 尽早部署向抗量子计算的密码体系迁移，到 2035 年有望实现容错通用量子计算机，对现行公钥密码构成实质性威胁。 IT之家注意到，当地时间 12 月 5 日， Anthropic 和 OpenAI 共同发布声明 ，两家 AI 公司发现部分现有加密技术底层数学中长期存在的弱点。不过，这些发现并不会影响 NIST（美国国家标准与技术研究院）提出的后量子计算标准，也不会对公众造成直接的威胁。 "
+  },
+  {
+   "title": "Meta 与英伟达把 Muse Spark Open 模型预训练提速 4 倍，其中一半来自软件优化",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/991.htm",
+   "published": "2026-12-12T09:53:33+00:00",
+   "age_hours": 4.1,
+   "score": 7.5,
+   "summary": "IT之家 12 月 12 日消息，据 PyTorch 官方博客昨日更新，Meta 的 PyTorch 团队与英伟达联合优化 TorchTitan 训练栈后，在 NVIDIA Vera Rubin NVL72 上，将基于 Muse Spark Open 预训练建模的工作负载相比最初的 NVIDIA GB300 NVL72 基线加速了 4 倍。 团队的测试规模是配备 64 个 GPU 的单个机架、32000 序列长度、每步约 210 万个 token、8160 亿参数的混合专家（MoE）模型，在优化后的运行中使用强制平衡专家路由，在初始基线中使用学习路由，通过短时间基准运行测量稳态吞吐量，最终得到"
+  },
+  {
+   "title": "音乐生成模型 ACE Music v1 Flash 开源：可在 8GB 显存硬件上运行，最长 10 分钟",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/982.htm",
+   "published": "2026-12-12T09:16:35+00:00",
+   "age_hours": 4.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 12 日消息，ACE Music 宣布开源音乐生成模型 ACE Music v1 Flash。 该模型是 ACE Music v1 专为本地推理训练 的版本，以 Qwen3.5 2B 为基础，将其改造成循环 Transformer，能在本地电脑上以快于播放的速度流式生成整首歌曲。 根据描述和可选的歌词，生成最长 10 分钟的 48 kHz 立体声歌曲，支持 30 种语言演唱，也可以生成纯音乐。 RTX 5090 上 4.4 秒、M5 Max 上 10.7 秒就能听到首段音频；一首 3 分 40 秒的歌只需 55 秒就能生成完毕。 支持 Apple 芯片、英伟达、AMD、Vu"
+  },
+  {
+   "title": "广汽埃安 2027 款 AION i60 激光雷达版上市三个月，累计交付突破 2 万台",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/974.htm",
+   "published": "2026-12-12T08:56:04+00:00",
+   "age_hours": 5.1,
+   "score": 7.5,
+   "summary": "IT之家 12 月 12 日消息，广汽埃安昨日（11 日）宣布，2027 款 AION i60 激光雷达版上市三个月，累计交付突破 20,684 台。 据IT之家此前报道，9 月 15 日， 广汽埃安旗下 2027 款埃安 i60 上市 ，共推出 6 款车型， 限时焕新价 10.68 万元起 。 520 宁德版车型：指导价 11.48 万元，限时焕新价 10.68 万元 520 宁德 激光版 车型：指导价 12.68 万元，限时焕新价 11.88 万元 700 长续航版车型：指导价 12.98 万元，限时焕新价 12.18 万元 700 激光雷达版 车型：指导价 13.98 万元，限时焕新价 "
+  },
+  {
+   "title": "OpenAI 核心产品与平台负责人：GPT-6.3 Astra 能够根据时间要求调整回答",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/972.htm",
+   "published": "2026-12-12T08:32:33+00:00",
+   "age_hours": 5.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 12 日消息，今日，OpenAI 核心产品与平台负责人蒂博・索蒂奥（Thibault Sottiaux）发文称，GPT-6.3 Astra 能够较好地响应用户提出的时间限制。 索蒂奥表示，用户可以通过“我需要在两分钟内拿到答案或“这件事不急，你可以花 20 分钟处理，我更看重最终质量”等指令， 调整模型的响应节奏和输出质量 。 据IT之家 12 月 12 日报道，OpenAI 发布全新旗舰 AI 模型 GPT-6.3 Astra，即日起在 ChatGPT 和 Codex 中向 Plus、Pro、Business、Edu 和 Enterprise 用户逐步推出，同时在 API"
+  },
+  {
+   "title": "男子被解雇时个人手机遭公司远程格式化，法院判决公司书面道歉并赔偿",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/965.htm",
+   "published": "2026-12-12T08:08:25+00:00",
+   "age_hours": 5.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 12 日消息，12 月 9 日，上海高院官方公众号发布一起个人信息权益纠纷案例。上海市黄浦区人民法院审理认定，公司在解除劳动合同会议期间远程将员工自购手机恢复出厂设置，侵害周先生个人信息权益，判决书面赔礼道歉并赔偿精神损害及维权合理开支。 周先生在某公司工作十余年，离职前担任分公司负责人。2023 年某工作日上午，公司以管理层会议名义通知其解除劳动合同。会议期间， 周先生手机突然自行黑屏重启 ，再开机时已恢复出厂设置，个人影像资料、财产信息、通信记录等全部清空。 据案例介绍，该手机为周先生自行购买， 仅按工作要求安装公司管理软件 ，用于接收公司邮件、登录内部系统。公司管理制"
+  },
+  {
+   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "published": "2026-12-11T23:13:05+00:00",
+   "age_hours": 14.8,
+   "score": 7.5,
+   "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only suppor"
+  },
+  {
+   "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
+   "published": "2026-12-11T19:55:45+00:00",
+   "age_hours": 18.1,
+   "score": 7.5,
+   "summary": "Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was \"substantial doubt\" it could continue. At the time, the Harley-Davidson spin-off raised concerns about \"recurring operating losses\" and \"negative cash flows,\" and said it had form"
+  },
+  {
+   "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+   "published": "2026-12-11T18:35:40+00:00",
+   "age_hours": 19.4,
+   "score": 7.5,
+   "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders."
+  },
+  {
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "published": "2026-12-11T16:10:27+00:00",
+   "age_hours": 21.8,
+   "score": 7.5,
+   "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
+  },
+  {
+   "title": "Time to get back into Fortnite",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+   "published": "2026-12-12T13:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 7.0,
+   "summary": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about iShowSpeed and Meta's design team and the Clicks C"
+  },
+  {
+   "title": "OpenAI 回应在华首家子公司“奥链”设立：为支持供应链运营",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/962.htm",
+   "published": "2026-12-12T07:49:43+00:00",
+   "age_hours": 6.2,
+   "score": 7.0,
+   "summary": "IT之家 12 月 12 日消息，国家企业信用信息公示系统显示，OpenAI 在华落地的首家实体公司“奥链（上海）供应链管理有限公司”（下称“奥链”）于 2026 年 10 月 12 日成立，由美国 OAI International, Inc.控股，认缴资本为 50 万元，其法定代表人、财务负责人兼董事为 Stephen Anthony Bonovich，即 OpenAI 税务与贸易事务副总裁。 据路透社报道，一位 OpenAI 发言人表示，子公司“奥链”的设立是 为支持供应链运营 。 该发言人表示， OpenAI 需要从中国供应商处采购部分专用零部件 ，这与苹果、谷歌、Meta 和亚马逊等"
+  },
+  {
+   "title": "微软称 Visual Studio 不会消失，仍是最完善的集成开发环境",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/960.htm",
+   "published": "2026-12-12T07:41:52+00:00",
+   "age_hours": 6.3,
+   "score": 7.0,
+   "summary": "IT之家 12 月 12 日消息，科技媒体 Windows Latest 昨日（12 月 11 日）发布博文，报道称微软工程师回应“集成开发环境（IDE）式微”， 称 Visual Studio 不会消失。 在今年 11 月的播客节目中，微软首席执行官萨蒂亚 · 纳德拉（Satya Nadella）表示，在 Claude Code 问世后的六个月内， IDE 已“逐渐式微” 。不过他同时强调，这未必是永久性转变，IDE 也可能迎来“重生”。 在 Ignite 2026 活动中，微软 Windows Developer Platform 团队表示，正在 WinApp CLI 及其 VS Code"
+  },
+  {
+   "title": "消息称有第二家头部手机厂商支持全局 165Hz 高刷，全局 185Hz 同步打磨中",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/957.htm",
+   "published": "2026-12-12T07:30:04+00:00",
+   "age_hours": 6.5,
+   "score": 7.0,
+   "summary": "IT之家 12 月 12 日消息，博主 @数码闲聊站 今日爆料，将有第二家头部厂商支持全局超高刷，先上全局 165Hz，全局 185Hz 同步打磨中。 据其预测，2027 年底子系旗舰会主打 240Hz 超高刷游戏 +185Hz 全局超高刷。此外，子系新旗舰还将提供极窄四等边设计。 IT之家注意到，一加 Turbo7 Pro 目前已经官宣支持全局 165Hz 超高刷，游戏支持 185Hz。一加中国区总裁李杰称其“不仅会是 Turbo 档首个，而且还会是未来一段时间唯一支持全局 165Hz 超高刷的手机”。 目前市面上已经有多款机型实现 185Hz 刷新率，例如 一加 Ace 7 系列、 荣耀 "
+  },
+  {
+   "title": "“不会打造成 10 亿级国民 AI 应用”：微软高管称不希望用户拿 Copilot 点外卖，要帮你管钱和报税",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/956.htm",
+   "published": "2026-12-12T07:30:00+00:00",
+   "age_hours": 6.5,
+   "score": 7.0,
+   "summary": "IT之家 12 月 12 日消息，科技媒体 Windows Latest 昨日（12 月 11 日）发布博文，报道称当地时间 12 月 7~8 日在美国旧金山举办的 Fortune Brainstorm AI 大会上，微软 Copilot 执行副总裁雅各布 · 安德烈欧（Jacob Andreou）表示： “Copilot 不需要成为 10 亿用户规模的消费产品”。 IT之家附上相关视频如下： 在本次活动中，安德烈欧表示不会把 Copilot 打造成为拥有十亿用户规模的消费级产品， 也不希望用户拿它来订外卖、叫网约车，或是查看社交平台上谁取消了关注。 安德烈欧指出 Copilot 面向消费者的"
+  },
+  {
+   "title": "马斯克：2 至 3 年内，智能体 Token 消耗量将达人类 1000 倍",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/952.htm",
+   "published": "2026-12-12T07:15:58+00:00",
+   "age_hours": 6.7,
+   "score": 7.0,
+   "summary": "IT之家 12 月 12 日消息，埃隆 · 马斯克在 X 平台发文称，未来 2 至 3 年内，智能体（Agents）消耗的 Token 量将达到人类的 1,000 倍。 马斯克引用了 a16z 基于 OpenRouter 数据制作的图表：截至 11 月 30 日，AI 智能体类 API 密钥每周消耗 Token 规模达 203 万亿，而人类用户仅为 24.4 万亿。 IT之家注意到，按当前数据计算， AI 智能体 Token 消耗量约为人类的 8.3 倍 。这意味着要兑现马斯克的预测，二者之间的差距还需要再扩大约 120 倍。 上月（11 月）在接受《经济学人》采访时，马斯克曾预测， 称未来约"
+  },
+  {
+   "title": "219 种情景推演全指向加速：Anthropic 称 2028 年底 AI 恐超越顶尖人类专家",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/951.htm",
+   "published": "2026-12-12T07:09:56+00:00",
+   "age_hours": 6.8,
+   "score": 7.0,
+   "summary": "IT之家 12 月 12 日消息，Anthropic 研究院于 12 月 10 日发布报告，称 219 种推演情景全部表明 AI 能力正在加速提升， 最快 2028 年底前后超越顶尖人类专家。 该研究报告使用 AECI（Anthropic Epoch Capabilities Index）内部指数衡量 AI 的整体能力水平。历史数据显示，每增加约 5 点，AI 能以 50% 成功率完成的软件任务时长大约翻一番。 报告指出 2025 年 10 月之前，该指数每年约上升 15 点。此后，每年上升速度增至约 32 点，增幅超过一倍。目前该指数约为 186，两年前约为 133。 结果显示，所有推演的 "
+  },
+  {
+   "title": "光荣特库摩宣布《三国志 15》全力开发中，将带来前所未见的进化",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/043.htm",
+   "published": "2026-12-12T13:08:27+00:00",
+   "age_hours": 0.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 12 日消息，光荣特库摩今日发布了《三国志》系列 40 周年纪念视频。并宣布《三国志 15》目前正在全力开发中，并表示新作将带来“前所未见的进化”。 《三国志》系列于 1985 年 12 月 10 日推出首部作品，至今已有 40 年历史。光荣特库摩发布的纪念视频回顾了系列发展历程，并以《三国志 15》的开发消息作为后续作品的预告。 目前，官方尚未公布《三国志 15》的具体玩法、游戏系统、发售平台及上市时间等信息。IT之家后续将保持关注。"
+  },
+  {
+   "title": "消息称三星 Galaxy S27 Ultra 开启防窥后，亮度比上代提高 40%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/042.htm",
+   "published": "2026-12-12T13:07:08+00:00",
+   "age_hours": 0.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 12 日消息，据博主 @i冰宇宙 今日爆料，三星 Galaxy S27 Ultra 的防窥屏 2.0 将带来改善：开启防窥后，亮度比上代提高 40%。 IT之家注意到，消息源 Lanzuk 此前爆料称三星 Galaxy S27 Ultra 有望搭载升级版 “隐私屏幕 2.0” ，而 Galaxy S27 Pro 或将仅配备小幅改进的“隐私屏幕 1.0+”。 在 Galaxy S26 Ultra 旗舰机型上，三星首次引入了“隐私屏幕”（Privacy Display）功能，通过特殊 OLED 面板控制像素光线的出射方向，从而收窄屏幕侧向可视角度，降低旁人偷看屏幕内容的可能性。"
+  },
+  {
+   "title": "领克 900L 旗舰大七座 SUV 上市：全系标配 EM-P 900V 超级电混，限时置换价 28.98 万元起",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/037.htm",
+   "published": "2026-12-12T12:35:43+00:00",
+   "age_hours": 1.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 12 日消息，领克 900L 旗舰大七座 SUV 上市，搭载 900V 超级电混，共推出四款车型，官方指导价 30.98 万元起，限时置换价 28.98 万元起。 320 长续航 Halo 官方指导价 30.98 万元，限时置换价 28.98 万元 320 长续航 Ultra 官方指导价 32.98 万元，限时置换价 30.98 万元 430 超长续航 Ultra 官方指导价 34.98 万元，限时置换价 32.98 万元 430 长续航 Ultra+ 官方指导价 36.98 万元，限时置换价 34.98 万元 据IT之家了解，新车长宽高分别为 5280/1999/1810"
+  },
+  {
+   "title": "《堕落之主 2》2027 年 4 月 29 日发售，登陆 PC、PS5、Xbox 和任天堂 Switch 2",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/028.htm",
+   "published": "2026-12-12T11:32:02+00:00",
+   "age_hours": 2.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 12 日消息，由 CI Games 开发的黑暗奇幻动作角色扮演游戏《堕落之主 2》（Lords of the Fallen II）在 2026 年 TGA 颁奖典礼上正式公布了其发售日期，确认游戏将于 2027 年 4 月 29 日 登陆 PC、PS5、Xbox Series X|S 和 Nintendo Switch 2 平台。 该作原计划于 2026 年推出，后调整至 2027 年。新预告片展示了游戏战斗系统的进一步扩展，包括威力更强的终结技、新增的完美闪避机制，以及名为 Umbral Grapple 的全新技能。玩家可以利用该技能迅速拉近与敌人的距离，在敌人发动攻击时"
+  }
+ ]
+}

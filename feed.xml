@@ -5,7 +5,7 @@
     <description>每天一期 10-20 分钟的娱乐科技节目「科技八卦局」:首席吃瓜官瓜仔带你聊科技大佬的争议与故事、大厂竞争内幕、AI 创业圈秘闻。素材来自 TechCrunch、The Verge、WIRED、量子位、IT之家、Hacker News 等公开报道与社区讨论,事实与传闻分开表述,每集描述附原始来源链接。</description>
     <link>https://lehaoda.github.io/tech-gossip</link>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:10:12 -0600</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:09:22 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-gossip/cover.png</url>
       <title>科技八卦局</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
+  <item>
+    <title>科技八卦局 2026-12-12 · 第33期</title>
+    <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>马斯克旗下 SpaceX 拟在密西西比州给 Colossus 数据中心的供电发电厂修 64 英尺(六层楼)隔音墙,回应居民一年多噪音投诉与诉讼;据报曾半价收购邻居房产;MIT 研究指氮氧化物排放超标 19 倍 <a href="https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/">马斯克旗下 SpaceX 拟在密西西比州给 Colossus 数据中心的供电发电厂修 64 英尺(六层楼)隔音墙,回应居</a></li><li>Anthropic 联合创始人兼首席计算官 Tom Brown 宣布与妻子向 2022-2026 年出生的近两千万美国孩子各赠一股 Anthropic 股票(经「特朗普账户」),价值约 24 亿美元、约占其持股 8% <a href="https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/">Anthropic 联合创始人兼首席计算官 Tom Brown 宣布与妻子向 2022-2026 年出生的近两千万美国孩</a></li><li>OpenAI 在上海自贸区注册首家中国内地子公司「奥链(上海)供应链管理有限公司」(2026-10-12 成立,注册资本 50 万,经营范围不含大模型服务),官方称「支持供应链运营」;背景为 OpenAI 硬件布局及与苹果的互诉 <a href="https://www.ithome.com/1/040/962.htm">OpenAI 在上海自贸区注册首家中国内地子公司「奥链(上海)供应链管理有限公司」(2026-10-12 成立,注册资本</a></li><li>OpenAI 发布 GPT-6.3 Astra(成立 11 周年日),付费用户额度翻三倍、首次可直接感知声音与动作、新增持久模式;奥尔特曼承认上一代有用户不满;安全评级维持 Critical <a href="https://www.ithome.com/1/040/897.htm">OpenAI 发布 GPT-6.3 Astra(成立 11 周年日),付费用户额度翻三倍、首次可直接感知声音与动作、新增</a></li><li>都柏林工程师 Maahir Sharma 让 AI 智能体接管 Hinge 账号 48 小时:右滑约 377 人、49 次匹配(匹配率约 13%)、6 人同意约会;AI 混淆聊天对象、被指像 ChatGPT;他未赴约也未告知对方 <a href="https://www.ithome.com/1/041/023.htm">都柏林工程师 Maahir Sharma 让 AI 智能体接管 Hinge 账号 48 小时:右滑约 377 人、49 </a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-gossip/#2026-12-12</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-12-12</guid>
+    <pubDate>Sat, 12 Dec 2026 08:09:22 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-12.m4a" type="audio/mp4" length="6934680"/>
+    <itunes:duration>804</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
+  </item>
   <item>
     <title>科技八卦局 2026-12-11 · 第32期</title>
     <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>黄仁勋众议院情报委员会闭门听证会:两党议员不满,Alice Huang 疑云、新商业模式(保留芯片所有权+披露最终用户)、安全许可被吊销未恢复 <a href="https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/">黄仁勋众议院情报委员会闭门听证会:两党议员不满,Alice Huang 疑云、新商业模式(保留芯片所有权+披露最终用户)</a></li><li>六国边境管理系统漏洞泄露奥尔特曼、盖茨等护照信息:研究员 Eaton Zveare 在 Black Hat Europe 公布,可查护照/签证/指纹,还能批拒签证 <a href="http://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems">六国边境管理系统漏洞泄露奥尔特曼、盖茨等护照信息:研究员 Eaton Zveare 在 Black Hat Europe</a></li><li>OpenAI 数学团队被曝解散(X 博主爆料,官方未回应,稿件标注为传闻):成员被通知「去做对模型更有用的事」,背景为 736 篇预印本风波与菲尔兹奖得主联署批评 <a href="https://www.qbitai.com/2026/12/516523.html">OpenAI 数学团队被曝解散(X 博主爆料,官方未回应,稿件标注为传闻):成员被通知「去做对模型更有用的事」,背景为 </a></li><li>微软承认 Win11 更新 KB5135566 引发 Windows Hello 故障:面部识别、指纹、PIN 均受影响,限 Intune 管理设备 <a href="https://www.ithome.com/1/040/680.htm">微软承认 Win11 更新 KB5135566 引发 Windows Hello 故障:面部识别、指纹、PIN 均受影响</a></li><li>谷歌 14 年老工程师 Jeff Klingner 辞职:称谷歌违背 2018 年自主武器誓言,谷歌回应坚持「人类监督」原则 <a href="https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/">谷歌 14 年老工程师 Jeff Klingner 辞职:称谷歌违背 2018 年自主武器誓言,谷歌回应坚持「人类监督」</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Mon, 23 Nov 2026 08:49:09 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-11-23.m4a" type="audio/mp4" length="6393709"/>
     <itunes:duration>768</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
-  </item>
-  <item>
-    <title>科技八卦局 2026-11-22 · 第13期</title>
-    <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>Claude 的黎曼猜想证明获 Lean/Mathlib 社区官方认证 <a href="https://www.ithome.com/1/030/677.htm">Claude 的黎曼猜想证明获 Lean/Mathlib 社区官方认证</a></li><li>核实：Lean/Mathlib 社区 11 月 21 日联合声明（Lean FRO、Mathlib Initiative 背书）认证证明正确，1700 万行 Lean 代码、四重校验；MIT Andrew Sutherland 独立重编译；科学美国人报道独立数学家确认「几乎肯定为真」；菲尔兹奖得主 Maynard 与陶哲轩的回应；马斯克回应（爱范儿）。</li><li>官方原文 <a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis">官方原文</a></li><li>苹果首款折叠屏 iPhone Duo 开启百亿补贴，到手 14499 元起 <a href="https://www.ithome.com/1/030/710.htm">苹果首款折叠屏 iPhone Duo 开启百亿补贴，到手 14499 元起</a></li><li>核实：今日 IT之家报道百亿补贴 14499 起；「首销期销量接近 20 万」为 IT之家引述消息，稿件中已标注「据报道」；破发/黄牛溢价/屏幕问题（iFixit 拆解、苹果官方承认少数内屏问题）经第一财经、澎湃新闻、《财经》、21 经济网等多家交叉核实。</li><li>B站就 AI「大肥鱼」智能体账号泛滥发布治理意见征询 <a href="https://www.ithome.com/1/030/702.htm">B站就 AI「大肥鱼」智能体账号泛滥发布治理意见征询</a></li><li>核实：B站官方「哔哩哔哩社区小管家」11 月 20 日发布《关于 AI「大肥鱼」你怎么看？》征询（B站官方公告，最高级证据）；「首条视频播放几百万次」取模糊表述（IT之家报 300 万+、36氪报 200 万+）；「大肥鱼清除计划」插件、DeepSeek 官方入驻 B站（211 万播放）等细节来自 36氪、爱范儿、虎嗅等多源。</li><li>美国大行集体封杀第三方 AI agent，损失责任转嫁用户 <a href="https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/">美国大行集体封杀第三方 AI agent，损失责任转嫁用户</a></li><li>核实：Wells Fargo 新条款「AT YOUR OWN RISK」（WIRED）；JPMorgan Chase 禁止第三方 agent 凭据登录、Dimon「liability transfer」（CNBC）；Bank of America 同日警告（WIRED）；Citi 改条款「被黑客攻破也自担」（TechCrunch 11 月 18 日）；PNC 跟进（TechCrunch）；亚马逊封 Meta Muse、United 封个人 bot（WIRED）；Forrester 分析师 Kodali 评论（WIRED 引述）；银行自研 agent（Wells Fargo 十亿次使用、EricaAssist、Citi 内部平台，WIRED）。</li><li>Neuralink 脑机接口：瘫痪患者用意念玩《GTA 6》 <a href="https://www.ithome.com/1/030/625.htm">Neuralink 脑机接口：瘫痪患者用意念玩《GTA 6》</a></li><li>核实：Neuralink 11 月 20 日在 X 发布视频（官方一手材料，多家媒体独立报道）；参与者「弹无名指=射击」原话、嘴咬笔+iPad 旧方式、2024 年 Noland Arbaugh 玩《文明 6》《马里奥赛车》前例（Interesting Engineering）；FDA 未批准、设备仍处研究阶段（Neuralink 官方免责声明）。</li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-gossip/#2026-11-22</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-11-22</guid>
-    <pubDate>Sun, 22 Nov 2026 08:43:11 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-11-22.m4a" type="audio/mp4" length="6318480"/>
-    <itunes:duration>756</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
   </item>
   </channel>
