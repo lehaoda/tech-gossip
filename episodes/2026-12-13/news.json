@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-13",
+ "weekday": "星期日",
+ "window_hours": 24,
+ "fetched_at": "2026-12-13T14:00:52.463886+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found"
+ ],
+ "candidates": [
+  {
+   "title": "消息称小米 5C 充电桩已开启站点实装，现场照曝光",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/171.htm",
+   "published": "2026-12-13T07:24:39+00:00",
+   "age_hours": 6.6,
+   "score": 8.5,
+   "summary": "IT之家 12 月 13 日消息，今年 11 月底， 博主 @神店通缉令 发文透露，小米要自己建 5C 充电桩 。博主还曝光了小米 5C 充电桩的工厂实物图。从图片来看，小米 5C 充电桩采用白色机身 + 柱体设计，正面印有小米的品牌标识，同时标注了“5C”和“800A”字样。 据网友“皮皮虾谈恋爱”分享， 小米 5C 充电桩已开启站点实装 。该网友还透露了实物情况： 看了一下就是把以前这个位置两个特来电的桩换了一下而已， 铭牌也还是特来电 。 据IT之家此前报道，早在 2024 年 3 月的小米汽车上市发布会上，小米创办人、董事长兼 CEO 雷军就表示 要建设小米超级充电站，采用 600kW"
+  },
+  {
+   "title": "微软 AI 产品负责人之一 Bustamante 给 React 判死刑：明年智能体会让世界 Rust、Solid 化",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/245.htm",
+   "published": "2026-12-13T13:15:19+00:00",
+   "age_hours": 0.8,
+   "score": 7.5,
+   "summary": "IT之家 12 月 13 日消息，据 Windows Latest 今日报道，微软 Outlook 与 Copilot 应用内 AI 信息流的产品负责人尼古拉斯・布斯塔曼特（Nicolas Bustamante）12 月 12 日在 X 上写道“ RIP React（2013-2026） ”，断言明年起智能体会改写人类写过的所有软件，Solid 将接手，2027 年将是世界被 Rust 化与 Solid 化的一年。 他认为，React 最大的护城河是那几百万已经熟练使用它的开发者，以及他们积极构建的生态； 但随着智能体越来越活跃在编程领域，这个护城河正在被侵蚀 。而智能体完全可以选择技术上架构"
+  },
+  {
+   "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+   "published": "2026-12-13T11:30:00+00:00",
+   "age_hours": 2.5,
+   "score": 7.5,
+   "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing."
+  },
+  {
+   "title": "消息称华为 Pura X Max 阔折叠手机销量突破 130 万台，定价 10,999 元起",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/229.htm",
+   "published": "2026-12-13T10:50:22+00:00",
+   "age_hours": 3.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 13 日消息，长期关注国内手机市场份额的博主 @RD观测 今日分享了华为折叠屏手机的销量情况：截至 2026 W48（IT之家注：11 月 23 日-11 月 29 日）， 华为 Pura X Max 约 72.49 万台、Pura X Max 典藏版约 60.99 万台 。 从数据来看，华为 Pura X Max 系列大阔折叠手机的总销量已破 133 万台。值得一提的是， 普通版已与典藏版拉开 11 万台的差距 （典藏版的销量此前长期高于普通版，在 W40 时期，普通版完成反超）。 参考IT之家此前报道， 华为 Pura X Max 已于今年 4 月 25 日 10:08"
+  },
+  {
+   "title": "消息称小米 18 Fold 中折叠手机销量约 13.05 万台",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/228.htm",
+   "published": "2026-12-13T10:49:02+00:00",
+   "age_hours": 3.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 13 日消息，据长期关注国内手机市场份额的数码博主 @RD观测 透露，截至 2026 年第 48 周（11 月 23 日-11 月 29 日）， 小米 18 Fold 中折叠手机销量约 13.05 万台 。 IT之家了解到， 小米 18 Fold 中折叠手机发布于 9 月 7 日 ，首发玄戒 O3 芯片，配备 5.38″ 外屏 +7.58″ 内屏，并后置徕卡专业三摄， 最新售价 11999 元起 。 在 9 月 23 日的小米秋季新品发布会上，小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰宣布， 小米 18 Fold 中折叠手机首销零售量同比上代大折叠增长 30"
+  },
+  {
+   "title": "MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，比 M4 单独运行节省约 72-77%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/188.htm",
+   "published": "2026-12-13T08:34:13+00:00",
+   "age_hours": 5.4,
+   "score": 7.5,
+   "summary": "IT之家 12 月 13 日消息，MiniMax 今日表示，近期部分用户反馈了 M Plan 中的 MiniMax M4 消耗速度问题。官方认为，目前解决这个问题的实质是提供不同价格档位的模型选择。但是太多的选择又会造成效果的割裂。 鉴于 DeepSeek Flash 是目前国产最好的 Flash 模型 ，即日起，M Plan 订阅套餐除了自有模型， 也正式支持自部署的 DeepSeek Flash 模型 ，用户可在 MiniMax Code 及任何 Agent 工具中直接使用。 同时，我们会持续聚焦 M 系列模型训练迭代，追求智能上限的同时，也致力于为开发者提供最佳效率的综合体验。 据介绍，"
+  },
+  {
+   "title": "中国信通院：2026 年 11 月国内市场手机出货量 2090.3 万部，同比下降 30.7%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/187.htm",
+   "published": "2026-12-13T08:16:12+00:00",
+   "age_hours": 5.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 13 日消息，中国信通院今日公布数据，2026 年 11 月，国内市场手机出货量 2090.3 万部， 同比下降 30.7% ，其中，5G 手机 1927.0 万部，同比下降 30.2%，占同期手机出货量的 92.2%。 IT之家获悉，2026 年 1-11 月，国内市场手机出货量 2.39 亿部， 同比下降 15.2% ，其中，5G 手机 2.17 亿部，同比下降 11.0%，占同期手机出货量的 90.9%。 ▲ 国内手机市场出货量及 5G 手机占比 2026 年 11 月，国内手机上市新机型 13 款，同比下降 58.1%，其中 5G 手机 6 款，同比下降 75.0%"
+  },
+  {
+   "title": "倍思飓风 8 号 200W 桌面充电站开售：自带 4 根伸缩线共 5C+1A、风冷散热，699 元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/185.htm",
+   "published": "2026-12-13T08:10:57+00:00",
+   "age_hours": 5.8,
+   "score": 7.5,
+   "summary": "IT之家 12 月 13 日消息，倍思飓风 8 号 200W 桌面充电站现已开售， 售价 699 元 。 倍思飓风 8 号总功率最高 200W，单口最高 140W 输出，支持 90W 小米澎湃有线秒充；搭载直流离心高速涡扇，实现 140W 满载输出 72 小时不降速，风扇开启 10 分钟可让温度直降 12℃。 倍思飓风 8 号自带 4 根 USB-C 伸缩线，采用 3 根 80cm 短线 + 1 根 120cm 长线的组合设计，另有 1C+1A 双接口，总共支持 6 口同时满载充电。 这款产品搭载 BaseusView 2.0 TFT 智能体感交互屏，可实时显示各口输出功率、分流状态与充电温度"
+  },
+  {
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "published": "2026-12-12T18:00:00+00:00",
+   "age_hours": 20.0,
+   "score": 7.5,
+   "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
+  },
+  {
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "published": "2026-12-12T17:27:55+00:00",
+   "age_hours": 20.5,
+   "score": 7.5,
+   "summary": "OpenAI reportedly missed most of its revenue targets in November."
+  },
+  {
+   "title": "OpenAI’s new water and power numbers are missing the big picture",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "published": "2026-12-12T17:24:57+00:00",
+   "age_hours": 20.6,
+   "score": 7.5,
+   "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughl"
+  },
+  {
+   "title": "Boys Noize on his tech obsessions and investing in yourself",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+   "published": "2026-12-12T16:00:00+00:00",
+   "age_hours": 22.0,
+   "score": 7.5,
+   "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We want"
+  },
+  {
+   "title": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方合作关系有望扩展至股权层面",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/175.htm",
+   "published": "2026-12-13T07:31:42+00:00",
+   "age_hours": 6.5,
+   "score": 7.0,
+   "summary": "IT之家 12 月 13 日消息，据韩媒 ChosunBiz 今天报道，三星电子正考虑向韩国 AI 芯片设计企业 Rebellions 投资约 3,000 亿韩元 （IT之家注：现汇率约合 15.08 亿元人民币） ，以获取该公司的股权。 据业内人士透露，三星电子近期正通过其美国法人，与 Rebellions 商讨投资事宜，目前市场讨论的投资金额约为 3,000 亿韩元 （现汇率约合 15.08 亿元人民币） 。据悉，此次投资可能将 Rebellions 的估值推到 5 万亿韩元 （现汇率约合 251.3 亿元人民币） ，但具体投资方式、金额等交易条件尚未最终确定。 Rebellions 成立"
+  },
+  {
+   "title": "马斯克：手动驾驶燃油车就像骑马时用翻盖手机，自动驾驶电动汽车将承担约 100% 行驶里程",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/173.htm",
+   "published": "2026-12-13T07:29:42+00:00",
+   "age_hours": 6.5,
+   "score": 7.0,
+   "summary": "IT之家 12 月 13 日消息，特斯拉 CEO 埃隆・马斯克今日在 X 平台回应一位博主关于 Cybercab 的帖子时表示，手动驾驶燃油车就像骑马时用翻盖手机，完全自动驾驶的电动汽车将承担 约 100% 的行驶里程 。 该博主在 X 发帖称，Cybercab 将让拥有私家车这件事显得很不划算， 无需车贷、保险、加油、找车位与维保 ，每天花在开车上的一小时将变成自由时间，安全性约为人类驾驶员的十倍。 马斯克回应称：“正如我多年前所说，手动驾驶燃油车就像骑马时用翻盖手机。完全自动驾驶的电动汽车将承担约 100% 的行驶里程。显然如此。” IT之家注意到，马斯克在特斯拉 2019 年度股东大会上"
+  },
+  {
+   "title": "软通动力联合华为发布首个基于 MindAgent 的智能体一体机",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/172.htm",
+   "published": "2026-12-13T07:25:42+00:00",
+   "age_hours": 6.6,
+   "score": 7.0,
+   "summary": "IT之家 12 月 13 日消息，2026 昇腾开源软件大会昨日（12 日）召开。软通动力联合华为发布 首个基于 MindAgent 的智能体一体机 —— 软通动力智能体一体机。 ▲ 华为边缘计算和一体机开发部长张俊怡（右）、软通动力副总裁于涛（左） IT之家注：MindAgent 是 华为推出的企业级 Agent 使能套件 ，基于 JiuwenAgentOS 构建 。 华为称 MindAgent 把通用能力提前做好，企业和伙伴无需耗费大量时间精力投入重复建设， 只需围绕真实业务流程做定制、对接和验证，就能快速赋能业务，实现 AI 提效落地 。 软通动力宣称，该一体机并非仅仅是一台“装了大模型"
+  },
+  {
+   "title": "华为昇腾：“国芯训国模”是必经之路，头部大模型全链路适配提速",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/169.htm",
+   "published": "2026-12-13T07:17:33+00:00",
+   "age_hours": 6.7,
+   "score": 7.0,
+   "summary": "IT之家 12 月 13 日消息，12 月 12 日，2026 昇腾开源软件大会在北京中关村国际创新中心举办。本届大会以“AI 新时代共建新生态”为主题，汇集头部模型厂商、行业客户及主流开源社区参与者，围绕昇腾开源软件的技术实践与落地成果展开深度交流。大会当天上午主论坛结束后，华为昇腾相关发言人接受了多家媒体的采访，IT之家也参与了本次采访，现在不妨将采访过程中谈到的一些重点话题给大家做一个报道。 在采访的开始，有媒体问及当前头部大模型厂商在昇腾平台的应用进展，以及后续核心业务迁移的趋势。华为昇腾发言人表示，昇腾与 DeepSeek 的合作已经覆盖训练加速算子、通信算子到推理部署的全链路，双方"
+  },
+  {
+   "title": "20 分钟搓出《王者荣耀》、基本战斗系统全有：猎豹移动傅盛自曝“特别兴奋”，已全面换成 GPT-6.3 在用",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/165.htm",
+   "published": "2026-12-13T07:06:11+00:00",
+   "age_hours": 6.9,
+   "score": 7.0,
+   "summary": "IT之家 12 月 13 日消息，昨日， OpenAI 发布全新旗舰 AI 模型 GPT-6.3 Astra ，官方称其更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作领域全面拓展能力边界。 猎豹移动董事长兼 CEO 傅盛昨日在个人微信公众号发文，分享了自己上手 OpenAI 最新发布的 GPT-6.3 的体验。他透露，自己让刚发布的 GPT-6.3 做一个网页版的《王者荣耀》， 它只用了 5 分钟 ，而上个月自己让 Fable 5.2 忙活了整整一晚上，还前前后后还追着改了好几轮。 据傅盛介绍，使用 GPT-6.3 做出来的网页版《王者荣耀》五个英雄能选，5V5 人机对战，小地图、摇"
+  },
+  {
+   "title": "消息称小米 18 手机 512GB 版补货中，销量“没有网上吹那么高，但确实相较于前代翻倍了”",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/164.htm",
+   "published": "2026-12-13T07:04:48+00:00",
+   "age_hours": 6.9,
+   "score": 7.0,
+   "summary": "IT之家 12 月 13 日消息，微博博主 @数码闲聊站 今日透露，目前小米 18 手机的 512GB 版本全渠道几乎都在补货中，好久没有见到过这种情况了。 后续有用户在评论区询问该机的销量数据，博主回应称：“只摸到了粗略的数据，没有网上吹那么高，但确实相较于前代翻倍了；但现在又陷入类似 17 Pro 系列的尴尬境况，部分版本缺货……” 据IT之家此前报道 ，小米 18 手机搭载第六代骁龙 8 至尊版处理器、徕卡“双 2 亿”影像系统，定价 5,499 元起、国补到手价 4,999 元起。 12GB+256GB：定价 5,499 元、国补到手价 4,999 元 12GB+512GB：定价 5,"
+  },
+  {
+   "title": "极氪 009 光辉敦煌限定版内饰细节公布：手工玑镂工艺旋钮、鸣沙白内饰等",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/246.htm",
+   "published": "2026-12-13T13:17:00+00:00",
+   "age_hours": 0.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 13 日消息，焕新极氪 009 光辉将于 12 月 17 日上市发布，预售价 89.9 万元起。官方现已公布敦煌限定版内饰细节，限定 99 席。 据介绍，极氪 009 光辉敦煌限定版二排座椅中央扶手的精切璀璨 旋钮 ，辅以黄铜为基底，采用手工玑镂工艺雕琢，拥有 20 微米雕刻公差标准。 此外，敦煌限定版另提供 鸣沙白内饰与细木镶嵌饰板 ，还配有九色宝石丝路苏绣饰板；和田玉饰件则含 1 枚和田玉旋钮与若干枚和田玉按键，皆源自同一块四公斤原石，苏州玉雕细琢近 400 小时。 IT之家注意到，极氪 009 光辉于 2024 年 4 月 19 日发布，现款长宽高分别为 5217/2"
+  },
+  {
+   "title": "黄峥拟减持拼多多，出售股份市值约 8308.7 万美元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/232.htm",
+   "published": "2026-12-13T11:12:51+00:00",
+   "age_hours": 2.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 13 日消息，一份递交给美国证券交易委员会（SEC）的 Form144 文件显示，黄峥关联持股主体 Walnut Street Investment, Ltd 于当地时间 12 月 11 日提交拟出售证券通知，计划通过花旗集团全球市场出售 95 万份拼多多美国存托股份（ADS），每份 ADS 代表 4 股 A 类普通股， 对应约 380 万股 。 以 2026 年 12 月 10 日 87.46 美元 （IT之家注：现汇率约合 585.6 元人民币） 收盘价计算， 拟出售股份总市值约 8,308.7 万美元 （现汇率约合 5.56 亿元人民币） 。 根据 Form144 文"
+  },
+  {
+   "title": "Unicode 联盟从微软接手 OpenType 规范，将于 2027 年完成移交",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/226.htm",
+   "published": "2026-12-13T10:31:46+00:00",
+   "age_hours": 3.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 13 日消息，当地时间 12 月 10 日，微软与 Unicode 联盟宣布，双方已达成协议，微软将 OpenType 规范的管理权移交给 Unicode 联盟，移交工作将于 2027 年完成。 OpenType 是一种字体格式，由微软和 Adobe 联合开发，是苹果公司 TrueType 字体格式的扩展。OpenType 的首个版本于 1997 年发布， OpenType 字体格式规范此前一直由微软负责维护 。 据介绍，多年来微软与包括 Adobe、苹果和谷歌在内的行业合作伙伴以及其他字体设计相关方持续合作，共同推动了该格式的发展。如今这四家公司携手支持将 OpenTyp"
+  },
+  {
+   "title": "爆料称顽皮狗新作《星际：异端先知》仍计划 2027 年末发售",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/214.htm",
+   "published": "2026-12-13T09:53:54+00:00",
+   "age_hours": 4.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 13 日消息，爆料人士 NateTheHate（又名 NateDrake）近日在 ResetEra 论坛表示， 顽皮狗新作《星际：异端先知》目前仍计划 2027 年末发售 。 顽皮狗曾在此前确认，将于 2027 年全面揭晓《星际：异端先知》，新的《最后生还者》项目也已启动开发。 据IT之家了解，《星际：异端先知》是一款科幻冒险游戏，由塔蒂 · 加布里埃尔饰演主角乔丹 ·A· 穆恩。乔丹是一名危险的赏金猎人，意外被困在遥远的、数百年前就与外界宇宙失联的森皮里亚星球。"
+  },
+  {
+   "title": "疑似蔚来 ES8 年度改款谍照曝光，现款售价 40.68 万起",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/213.htm",
+   "published": "2026-12-13T09:53:19+00:00",
+   "age_hours": 4.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 13 日消息，博主 @SugarDesign 今日分享了一张疑似蔚来 ES8 年度改款谍照，预示新车正在路上。 从图上看，曝光车型采用前部低伪装，四门厚伪装。该博主称：“大概率是要 换新门把手 了，前脸的大开口线还是在的，老车主悬着的心终于放下了”。 ▲ 现款蔚来 ES8 据IT之家此前报道， 全新蔚来 ES8 于 2025 年 9 月 20 日上市 ， 整车方案售价 40.68 万-44.68 万元 、租电方案购买 29.88 万-33.88 万元。全新 ES8 车长达到 5280mm，轴距 3130mm。该车基于全域 900V 高压架构打造，拥有 31 个高性能感知硬件"
+  },
+  {
+   "title": "消息称比亚迪天神之眼辅助驾驶明年将在欧洲正式启用，包含城市领航",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/198.htm",
+   "published": "2026-12-13T09:17:28+00:00",
+   "age_hours": 4.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 13 日消息，博主 @向北不断电 今日爆料称，明年（2027 年）天神之眼将在欧洲正式启用，包含城市领航。 据IT之家此前报道，比亚迪汽车于 11 月 14 日公布的最新数据显示， 其辅助驾驶车型保有量已超过 419 万辆 ， 天神之眼系统每天生成的数据量超过 2.6 亿公里 。 比亚迪执行副总裁李柯在 2026 巴黎车展上披露，比亚迪将在欧洲大规模投资制造， 比亚迪匈牙利工厂计划在今年第四季度启动大规模生产 。同时，比亚迪也将在欧洲建立第二、第三工厂。 12 月 8 日，比亚迪表示， 公司计划于 2027 年底前在欧洲 30 多个国家建设 3000 座闪充站 。"
+  },
+  {
+   "title": "腾讯 WorkBuddy：教师认证奖励从 1000 积分升级至 2000 积分",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/195.htm",
+   "published": "2026-12-13T09:07:08+00:00",
+   "age_hours": 4.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 13 日消息，今年 9 月，腾讯 WorkBuddy 推出教师积分福利，通过“中国教师”小程序完成认证的各级各类学校在职教师，即可免费领取 1000 积分。 腾讯 WorkBuddy 今日宣布，即日起， 认证奖励将从 1000 积分升级至 2000 积分 ，同时活动计划将持续至 2027 年 3 月 31 日，具体以活动页面为准。 首次领取限量 100 万份 ，先到先得。 IT之家注意到， 对于已经领过 1000 积分的老师 ，用原领取账号登录，进入活动页点击“立即领取”，可再领 1000 积分。不用重新认证，原积分用完或过期了也能补领。 补领不占名额 。 相关阅读： 《 "
+  },
+  {
+   "title": "长城魏牌 V8X/V9X 纯电版提前至下周上市：考虑用户用车时间和补贴申领等情况",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/183.htm",
+   "published": "2026-12-13T08:05:35+00:00",
+   "age_hours": 5.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 13 日消息，今日，长城魏牌执行副总经理谭健对外发文透露，魏牌 V8X EV、V9X EV 上市节奏将提前，新车确定于下周正式上市，具体上市日期等待官方团队后续预告。 谭健表示，此前在“全球首款混合固液电池”主题直播里，在未和团队充分沟通的前提下，初步计划将魏牌双 V 系列纯电版本安排在冬至上市。经过内部研讨后，团队综合用户 用车时间、购车补贴申领 等现实因素，建议加快上市节奏。综合多方考量，他最终决定听从团队意见，把上市时间提前至下周。 IT之家注意到，在 11 月 27 日举行的 2026 广州车展上，长城魏牌 V9X & V8X EV 正式开启预订， 搭载全球首款龙鳞"
+  },
+  {
+   "title": "刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜",
+   "source": "爱范儿",
+   "link": "https://www.ifanr.com/1700755?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-13T03:00:08+00:00",
+   "age_hours": 11.0,
+   "score": 6.5,
+   "summary": "GitHub 快成「野生数学顶刊」了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "title": "The abc conjecture [pdf]",
+   "source": "Hacker News (frontpage)",
+   "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "published": "2026-12-12T18:11:14+00:00",
+   "age_hours": 19.8,
+   "score": 6.5,
+   "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 581 # Comments: 537"
+  },
+  {
+   "title": "Why the SpaceX-Tesla merger fell apart",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+   "published": "2026-12-12T15:00:00+00:00",
+   "age_hours": 23.0,
+   "score": 6.5,
+   "summary": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as peopl"
+  },
+  {
+   "title": "Apple's password reset is offline with error 503",
+   "source": "Hacker News (frontpage)",
+   "link": "https://iforgot.apple.com/",
+   "published": "2026-12-13T12:37:27+00:00",
+   "age_hours": 1.4,
+   "score": 6.0,
+   "summary": "Article URL: https://iforgot.apple.com/ Comments URL: https://news.ycombinator.com/item?id=50875702 Points: 11 # Comments: 1"
+  }
+ ]
+}

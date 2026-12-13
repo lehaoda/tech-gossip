@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-13",
+  "episode": "第34期",
+  "scenes": [
+    {"type": "open", "start": 0, "end": 1},
+    {"type": "story", "start": 2, "end": 10, "title": "OpenAI 营收据报放缓", "source": "TechCrunch", "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"},
+    {"type": "story", "start": 11, "end": 16, "title": "AI 证明 abc 猜想", "source": "爱范儿", "link": "https://www.ifanr.com/1700755"},
+    {"type": "story", "start": 17, "end": 21, "title": "微软高管给 React 判死刑", "source": "IT之家", "link": "https://www.ithome.com/1/041/245.htm"},
+    {"type": "story", "start": 22, "end": 23, "title": "傅盛 20 分钟搓王者", "source": "IT之家", "link": "https://www.ithome.com/1/041/165.htm"},
+    {"type": "story", "start": 24, "end": 28, "title": "快瓜串:黄峥们", "source": "IT之家", "link": "https://www.ithome.com/1/041/232.htm"},
+    {"type": "outro", "start": 29, "end": 31}
+  ]
+}
