@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-14",
+ "weekday": "星期一",
+ "window_hours": 24,
+ "fetched_at": "2026-12-14T14:00:55.290045+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found"
+ ],
+ "candidates": [
+  {
+   "title": "Xbox lifts bans triggered by profane GTA VI achievement",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+   "published": "2026-12-14T10:36:50+00:00",
+   "age_hours": 3.4,
+   "score": 10.5,
+   "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions in chapter two of Rockstar's latest game was being automatical"
+  },
+  {
+   "title": "埃安 Ray7 新品发布会 12 月 16 日开启，现款车型上市限时价 11.47 万元起",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/772.htm",
+   "published": "2026-12-14T12:57:27+00:00",
+   "age_hours": 1.1,
+   "score": 10.0,
+   "summary": "IT之家 12 月 14 日消息，据易车报道，埃安 Ray7 新品发布会将于 12 月 16 日开启。官方表示， 届时将解锁 Ray7 带来的全新惊喜 。作为参考，现款车型售价 12.38 万元起，上市限时价 11.47 万元起。 IT之家了解到，现款埃安 Ray7 长宽高为 4960×1900×1455mm，轴距 2920mm，采用低趴宽体设计，风阻系数低至 0.22Cd，面向年轻市场打造；座舱配备高通骁龙 8295P 座舱芯片，搭载 15.6 英寸 2.5K 高清中控屏 + 车手互联全覆盖。 该车搭载华为 DriveONE 多合一电驱，配合埃安全新热管理系统和 28 合一热管理模块，CLT"
+  },
+  {
+   "title": "消息称三星电子将于明年 3 月全球首次量产 HBM4E",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/635.htm",
+   "published": "2026-12-14T08:54:54+00:00",
+   "age_hours": 5.1,
+   "score": 10.0,
+   "summary": "IT之家 12 月 14 日消息，据韩媒 Sedaily 报道，三星电子将于明年 3 月成为全球首家量产第七代 HBM 产品 HBM4E 的存储半导体企业。 为了配合英伟达下一代人工智能加速器“Vera Rubin Ultra”的上市，三星电子将原定于明年上半年的量产时间提前了约 3 个月。 IT之家从报道获悉，三星电子已向主要供应链合作伙伴通报了调整后的生产日程，将 HBM4E 的量产时间从原定的明年上半年提前至明年 3 月左右。 此前，三星电子曾在第三季度业绩发布电话会议上表示，将于明年上半年启动 HBM4E 量产，并从下半年开始正式扩大产能。 三星电子今年 5 月在全球首次向客户供应了将"
+  },
+  {
+   "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+   "published": "2026-12-14T11:00:00+00:00",
+   "age_hours": 3.0,
+   "score": 9.0,
+   "summary": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in."
+  },
+  {
+   "title": "Xbox is banning users for dumb reasons again — this time a GTA 6 achievement - Windows Central",
+   "source": "Google News Tech",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN0F2bjc5MEQtRVhCUkhZZ0tqWkdES1kwUE9FYVRMcGUxQkNpUUhCWkl3RWlrdHFLMk5wSThQZ3Z0a0ZnSEc5Y2hkeDc2eXY0dm1ZbHMtYjQtRWFlbVo4Wmp3RlotMnhycm43UDloZV9zZFB3RVQzS2swQmo4eWg5dm5YRHZieUowM2oycnAwVUFTaktWSm1GdF8tYmFqSXI2LVlwR3I0RFVMU0pwNUtsMm9MQVNMSUZQSFdR?oc=5",
+   "published": "2026-12-14T03:19:04+00:00",
+   "age_hours": 10.7,
+   "score": 8.5,
+   "summary": "Xbox is banning users for dumb reasons again — this time a GTA 6 achievement Windows Central GTA 6 Xbox players banned for unlocking basic achievement: Here's how to get your account back GAMINGbible Microsoft Admits Profanity-Laced GTA 6 Achievement Led to Xbox Player Chat Bans, Issues Fix Digital "
+  },
+  {
+   "title": "苹果 CEO 特努斯称每天多次使用 Siri AI，否认苹果在 AI 领域被动",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/773.htm",
+   "published": "2026-12-14T13:04:03+00:00",
+   "age_hours": 0.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 14 日消息，据德国 OMR 播客当地时间 12 月 12 日报道，苹果首席执行官约翰・特努斯（John Ternus）在柏林接受 OMR 创始人 Philipp Westermeyer 访谈时表示，自己每天多次使用 Siri AI 查找手机上的内容，并否认苹果在人工智能领域采取被动角色。 特努斯在访谈中称，自己“每天用 Siri AI 很多次，来找我手机上的东西”。他还举例称，录制访谈当天早上，自己研究不出酒店房间里的咖啡机如何开启，便询问 Siri AI，后者给出了操作方法。谈及外界对苹果 AI 战略的质疑，特努斯回应称“ 我不认为我们在扮演被动角色 ”。他表示，苹果不"
+  },
+  {
+   "title": "DeepSeek V4.1 Flash-1214 发布：Agent 能力全面提升，强化长程复杂任务执行能力",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/764.htm",
+   "published": "2026-12-14T11:49:22+00:00",
+   "age_hours": 2.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 14 日消息，DeepSeek 今晚公布了 DeepSeek-V4.1-Flash-1214 更新。 据介绍，DeepSeek V4.1 Flash 通过英伟达和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、App 与 API 模型已同步变更为新模型， API 调用方式与价格保持不变 。 DeepSeek Flash API 价格 百万 tokens 输入 （缓存命中） 空闲时段 0.02 元 高峰时段 0.04 元 百万 tokens 输入 （缓存未命中） 空闲时段 1 元 高峰时段 2 元 百万 token"
+  },
+  {
+   "title": "德国电信推出通话 AI 翻译功能：支持 17 种语言、免费至明年 6 月",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/751.htm",
+   "published": "2026-12-14T11:19:30+00:00",
+   "age_hours": 2.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 14 日消息，德国电信计划从明天起，面向所有移动通信套餐用户推出“Magenta AI Assistant”功能，支持实时翻译等操作。 据介绍，该功能由德国电信企业 ElevenLabs 与 OpenAI 合作打造，用户可在通话中说出 Hey Magenta，激活该功能。功能启用后，电话另一头的人将收到通知，并有权拒绝使用。 同时，该功能支持阿拉伯语、捷克语、克罗地亚语、丹麦语、英语、芬兰语、法语、德语、希腊语、意大利语、挪威语、波兰语、俄语、西班牙语、瑞典语、土耳其语和乌克兰语共 17 种语言。通话结束后系统将通过推送通知发送聊天摘要，用户随后可在 MeinMagenta"
+  },
+  {
+   "title": "为卷轴屏手机铺路？三星多地申请“Z Flex”商标",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/746.htm",
+   "published": "2026-12-14T10:55:11+00:00",
+   "age_hours": 3.1,
+   "score": 7.5,
+   "summary": "IT之家 12 月 14 日消息，据科技媒体 GalaxyClub 今天报道，三星现已在韩国提交“Z Flex”商标注册申请。 结合博主“Ice Universe”爆料，三星还在英国、欧盟和澳大利亚申请注册“Z Flex”商标，或许是在为卷轴屏手机铺路。这三份申请的提交日期均为 2026 年 12 月 10 日，仅比三星在韩国本土首次提交申请晚了一天。 IT之家了解到，三星在澳大利亚提交申请时明确将智能手机、移动电话列入商标类别。不过该商标的覆盖类别还包括 U 盘、电视等多种电子产品，因此我们无法直接判断“Z Flex”究竟是何物。"
+  },
+  {
+   "title": "戴盟再获数亿元战略融资，半年累计融资 10 亿",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/684.htm",
+   "published": "2026-12-14T10:19:33+00:00",
+   "age_hours": 3.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 14 日消息， 戴盟机器人今日宣布完成数亿元战略轮融资 。本轮投资方包括某全球光模块龙头、鲲鹏资本、湖南能源集团等头部产业资本，以及国信资本、天启资本等机构，老股东国中资本超额追投。 IT之家了解到，本轮资金将主要用于触觉基础模型研发、Physical AI Data Infra 体系建设以及全球市场生态拓展。戴盟将于近期发布新一代「物理交互脑」，同时推出融合通用大模型的 Agentic 精细操作框架。 结合界面新闻报道，包括本轮在内，戴盟机器人在 6 个月内连续完成多轮融资， 累计金额达 10 亿元 。"
+  },
+  {
+   "title": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/",
+   "published": "2026-12-14T10:00:00+00:00",
+   "age_hours": 4.0,
+   "score": 7.5,
+   "summary": "Axon has tested adding face recognition to body cameras, license plate readers to Amazon Ring doorbells, and Taser-equipped drones to its fleet, a WIRED investigation found."
+  },
+  {
+   "title": "CounterPoint 预计 2027 年超 5000 万部智能手机将采用翻新回收内存，成本优势达 40%-60%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/672.htm",
+   "published": "2026-12-14T09:47:45+00:00",
+   "age_hours": 4.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 14 日消息，受内存价格高企、存储厂商产能优先倾斜 AI 与服务器应用影响，越来越多智能手机厂商开始采用翻新回收 DRAM 以控制物料成本、缓解供应风险。 Counterpoint Research 估算， 2026 年搭载回收内存的智能手机出货量约为 2000 万部，2027 年将增长至 5000 万部以上 ；在 2027 年全球智能手机整体出货量预计进一步下滑 6% 的背景下，这类设备的全球出货占比将从 2026 年的 1.9% 提升至 4.9%。 部分手机厂商早在 2026 年上半年就已开始导入回收内存芯片，2026 年第四季度，更多厂商要么在产品中采用回收内存，要么"
+  },
+  {
+   "title": "长安汽车：全资子公司天枢科技拟公开挂牌增资扩股，增资金额不超过 80 亿元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/639.htm",
+   "published": "2026-12-14T09:09:39+00:00",
+   "age_hours": 4.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 14 日消息，长安汽车今日公告，全资子公司天枢科技拟以公开挂牌方式增资扩股， 增资金额不超过 80 亿元 。 其中控股股东辰致集团、间接控股股东中国长安汽车拟分别增资 3 亿元、26 亿元；公司放弃优先认缴权。评估值 62.03 亿元，增值率 80.89%。交易尚需股东会批准。 IT之家注意到，今年 11 月，重庆长安科技有限责任公司发生工商变更，企业名称变更为天枢科技（重庆）有限责任公司。该公司成立于 2022 年 12 月，经营范围包括人工智能应用软件开发、智能车载设备制造、汽车零部件研发、汽车零部件及配件制造等。 据悉，在长安汽车的架构中，天枢科技是其智能化投入的落地"
+  },
+  {
+   "title": "微软回应 XBOX 玩家解锁《GTA6》第二章成就后遭封禁：AI 审核工具误判，已修复并解封",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/634.htm",
+   "published": "2026-12-14T08:51:10+00:00",
+   "age_hours": 5.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 14 日消息，据游戏媒体 IGN 今天报道，微软现已承认，XBOX 平台的 AI 审核工具导致部分《GTA6》玩家账号被误封。 据IT之家了解，《GTA6》会在玩家完成第二章“失乐园”的所有主线任务、前往罪恶城时，自动解锁“奶 *、屁股、毒资”成就。在默认设置下，XBOX 会自动将成就解锁记录发布至公开活动动态。 随后有部分恶意用户发现，只要举报这条活动动态就可以触发 XBOX 的 AI 审核，让被举报的玩家封号。随后开始有人专门搜索公开活动动态的玩家并一一点举报， 由于 AI 审核工具无法区分玩家主动发布的粗口言论与成就记录 ， 导致账号全部被误封 。 一名受影响的玩家透"
+  },
+  {
+   "title": "华为、小米、OPPO、vivo、荣耀、字节、腾讯、百度、淘天、快手等签署自律公约，用户可关闭个性化推荐",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/599.htm",
+   "published": "2026-12-14T08:08:04+00:00",
+   "age_hours": 5.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 14 日消息，中国信通院今日发文，智能终端匿名标识符是移动互联网生态的重要基础，在数字经济发展中发挥了不可或缺的支撑作用， 有效应用于广告投放与效果监测、用户个性化内容推荐、安全风险防控、应用分析统计等场景 ，在兼顾产业商业需求、落实用户隐私保护方面发挥了积极作用。 为进一步强化智能终端匿名标识符数据安全管理，引导相关主体切实履行安全保护责任，在工业和信息化部网络安全管理局的指导下，中国信通院组织制定了《 智能终端匿名标识符数据安全管理自律公约 》（以下简称《公约》），得到相关单位的积极响应。 2026 年 12 月 2 日，《公约》发布仪式在 2026（第二届）“人工智能"
+  },
+  {
+   "title": "AI 大模型周榜：GPT-6.3 Astra 前端榜登顶，MiniMax M4 首秀杀入第 13 名",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/580.htm",
+   "published": "2026-12-14T08:03:55+00:00",
+   "age_hours": 6.0,
+   "score": 7.5,
+   "summary": "IT之家 12 月 14 日消息，Arena（ arena.ai ）平台第 50 周（2026 年 12 月 7 日 ~12 月 13 日）大模型榜单已更新。 本周最大看点集中在前端开发与智能体两个高权重维度：OpenAI 最新旗舰 GPT-6.3 Astra (Max) 于 12 月 13 日发布，首秀即以 1951 分空降前端开发榜榜首，同时以 1385.0 的成绩位列智能体榜第 2 名；国产阵营中，MiniMax 12 月 4 日发布的 MiniMax M4 前端开发榜首秀 1733 分、直接杀入第 13 名，成为本期国产模型中最亮眼的新面孔。 IT之家注 ：本榜单基于 Arena（ a"
+  },
+  {
+   "title": "Claude users’ biggest request is AI safety",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "published": "2026-12-13T19:33:17+00:00",
+   "age_hours": 18.5,
+   "score": 7.5,
+   "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+  },
+  {
+   "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+   "published": "2026-12-14T12:00:59+00:00",
+   "age_hours": 2.0,
+   "score": 7.0,
+   "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data."
+  },
+  {
+   "title": "专访 Apple 谢恩伟：AI 时代，我们得重新定义「开发者」",
+   "source": "爱范儿",
+   "link": "https://www.ifanr.com/1700882?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-14T09:49:48+00:00",
+   "age_hours": 4.2,
+   "score": 7.0,
+   "summary": "好游戏需要好舞台 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "title": "对齐原厂，阿里云百炼平台将调整 DeepSeek 模型闲时策略",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/573.htm",
+   "published": "2026-12-14T07:55:40+00:00",
+   "age_hours": 6.1,
+   "score": 7.0,
+   "summary": "IT之家 12 月 14 日消息，阿里云今日发布公告，大模型服务平台百炼将于北京时间 2026 年 12 月 18 日 00:00:00 起（以实际变更时间为准）对 DeepSeek 系列模型的闲忙时计费时段进行调整，扩大空闲时段（闲时）优惠覆盖范围， 使其对齐原厂策略 。 本次变更涉及以下模型： deepseek-v4.1-flash-1017 deepseek-v4.1-flash deepseek-v4-pro-0813 deepseek-v4-flash-0731 官方表示，本次仅扩充闲时覆盖时段， 上述 DeepSeek 模型的忙时、闲时单价均保持不变 。本次调整同时覆盖 API 按"
+  },
+  {
+   "title": "或为中端阔直板铺路：华为申请注册 nova View 商标，商品 / 服务含智能手机等类别",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/572.htm",
+   "published": "2026-12-14T07:54:05+00:00",
+   "age_hours": 6.1,
+   "score": 7.0,
+   "summary": "IT之家 12 月 14 日消息，国家知识产权局商标局最新信息显示， 华为技术有限公司近期申请注册了“nova View”商标 ，目前处于“等待实质审查”阶段，商品 / 服务含智能手机等类别。 参考华为首款阔直板手机的命名为“Pura X View”来看，该商标或许在为 nova 序列的中端产品线阔直板手机铺路。 据IT之家此前报道，博主 @数码闲聊站 今年 10 月发文透露，菊菊（此处预计指华为）阔直板手机有多产品线布局的动作， n 中端线（预计指 nova 产品线）也在评估阔直板中 。"
+  },
+  {
+   "title": "长城官宣魏牌 V9X/V8X 纯电版 12 月 18 日上市，全球首款龙鳞甲混合固液超充电池",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/777.htm",
+   "published": "2026-12-14T13:29:06+00:00",
+   "age_hours": 0.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，长城汽车今日官宣旗下魏牌 V9X/V8X 纯电版车型 12 月 18 日上市，搭载全球首款龙鳞甲混合固液超充电池。 长城魏牌执行副总经理谭健昨日发文称，此前在“全球首款混合固液电池”主题直播里，在未和团队充分沟通的前提下，初步计划将魏牌双 V 系列纯电版本安排在冬至上市。经过内部研讨后，团队综合用户用车时间、购车补贴申领等现实因素，建议加快上市节奏。综合多方考量，他最终决定听从团队意见， 把上市时间提前至下周 。 IT之家注意到，在 11 月 27 日举行的 2026 广州车展上，长城魏牌 V9X & V8X EV 正式开启预订，搭载全球首款龙鳞甲混合固液超充"
+  },
+  {
+   "title": "瑞芯微创始人励民拟向浙大教育基金会捐赠 85-90 万股，价值约 1.8 亿元-1.9 亿元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/771.htm",
+   "published": "2026-12-14T12:48:01+00:00",
+   "age_hours": 1.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，瑞芯微今日晚间公告，公司股东励民拟向浙江大学教育基金会无偿捐赠其直接持有的 85-90 万股瑞芯微无限售条件流通股。按 12 月 14 日收盘价 213.37 元 / 股计算， 对应市值约 1.8 亿～1.9 亿元 。 公告显示，2026 年 12 月 11 日，励民与浙江大学教育基金会签订《捐赠协议书》及其补充协议，自愿向母校无偿捐赠上述股份，所涉股份占公司总股本的 0.20%-0.21%。捐赠前，励民直接持有公司股份 157,504,892 股，占总股本 37.20%；捐赠后持股数量为 156,604,892~156,654,892 股， 持股比例降至 3"
+  },
+  {
+   "title": "Microsoft says December security updates may fail on some PCs - BleepingComputer",
+   "source": "Google News Tech",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbjhUZkxHNm5vd0JNYzZUWXlmeGRFenoxRFNvakJnN2JUQVByanU0cVFvZUxZSUxQMTVrRXhJc3VfMEZwakJvMXdjYVlmSGVvOXV3T01JVE04dUhLdjBnU3hPaWVkRmxFdXNNaGh6X19CRjY5WVlvdmxvRXRsdUYzWXhqTnNZOXI1SkNueTZFT3loQnBxUkxkMHZLN0FzN1RKaW9KZWVPWGZ3R1cwNmfSAbMBQVVfeXFMTnlfUTdZTUhfaVFGYW0xYWNDeU1iQ1hzV25GaS14ZFJLbEp3OUYzbGlUbDgxNTRfS1pYUWNvRy16ZUYtN3puTTh4Y1U2WFdBZXVqWlpndTM1U25kZnV1NXU1ZTVzcDJTbG5saXNKdFZkc1J4c3Q0bXAzOEZMTENid0lNdW5udEVfNnNUNE5UU0NUN2R0RXVQVndqbVRZOF9IdjE5Q1FQV05LdFRtMXcxdXZJWnc?oc=5",
+   "published": "2026-12-14T11:46:23+00:00",
+   "age_hours": 2.2,
+   "score": 6.5,
+   "summary": "Microsoft says December security updates may fail on some PCs BleepingComputer Windows 11: Microsoft Releases 3 Updates In 4 Days To Fix Zero-Day And Bluetooth Flaws Forbes Microsoft finally addresses years of complaints about Windows Search Ars Technica Unplanned Windows update brings problems heis"
+  },
+  {
+   "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption - The New York Times",
+   "source": "Google News Tech",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3RFVmU4MUNVQTgxaHBPb2gwajZqZldxaDRfenp1bUFsZnJ5Rjk2dnNGdzNWSFVGdDNYX0NvSnUyZkJQNHNGcEZUdHdXWm1nZ1RtTWRsNmFLRC1TTEpSLWtPY0YwOUdxY2s5ckNTWGdtV1JRZTFoTkJMOGsteDhIYktlemJLaUh4T1ZjaWw0TVFSZkEybEkwTw?oc=5",
+   "published": "2026-12-14T11:16:04+00:00",
+   "age_hours": 2.7,
+   "score": 6.5,
+   "summary": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption The New York Times Microsoft and Meta Outages Disrupt Online Services and Airline Operations Yahoo Microsoft 365 outage hits desktop clients, company says Seeking Alpha Is Outlook down? Microsoft reports Outlook outage, email er"
+  },
+  {
+   "title": "腾讯混元发布语音识别模型 Hy ASR 3.0，支持 9 大汉语方言大区的方言识别",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/750.htm",
+   "published": "2026-12-14T11:14:29+00:00",
+   "age_hours": 2.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，腾讯混元今日发布最新语音识别模型 Hy ASR 3.0，在通用识别精度、语境辨词、理解乡音、适应复杂场景、分档热词增强等维度全面升级。 Hy ASR 3.0 已经上线元宝、腾讯云（TokenHub / 腾讯云语音识别 / 腾讯实时音视频 TRTC / 腾讯云 WAND 等产品）、WorkBuddy、ima、腾讯音乐、腾讯客服等平台。 Hy ASR 3.0 支持 9 大汉语方言大区（含 8 个官话次片区）的方言识别 ，包括官话、粤语、闽语、吴语、客家话、湘语、晋语、赣语、徽语等汉语方言，其中官话包含西南官话、东北官话、胶辽官话、中原官话、冀鲁官话、江淮官话、北京"
+  },
+  {
+   "title": "小米手环 10 Pro 新版本内测启动：澎湃 OS 4 视觉升级，支付宝新增极速支付",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/748.htm",
+   "published": "2026-12-14T10:57:58+00:00",
+   "age_hours": 3.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，小米官方今日宣布，小米手环 10 Pro 新版本内测启动，本次“先锋体验计划”特邀 招募 300 名米粉 。 IT之家附升级相关内容如下： 升级内容： 全新的小米澎湃 OS 4 视觉升级 支付宝新增极速支付功能（需在手环端主动绑定支付宝并开启该功能、使用碰一下支付可无需二次确认直接支付） 运动结束提醒体验优化 健康研究空间不足新增同步提示 支持萌宠表盘，4 只小萌宠住进表盘市场，抬腕就能看 参与方式： 前往小米社区 App-我的-内测中心，报名“小米手环 10 Pro 新版本内测”项目 后续报名通过的用户将自动进入内测圈，用户可前往小米社区 App-内测中心查"
+  },
+  {
+   "title": "美团创始人王兴连续 8 个交易日减持理想汽车股票，套现超 8 亿港元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/675.htm",
+   "published": "2026-12-14T09:54:09+00:00",
+   "age_hours": 4.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，据《每日经济新闻》今日报道，港交所披露的权益变动信息显示，12 月 1 日至 12 月 10 日，王兴连续 8 个交易日减持理想汽车 A 类普通股，累计减持 1,866.82 万股， 套现金额约 8.28 亿港元 （IT之家注：现汇率约合 7.07 亿元人民币） 。 其中，最近一次减持发生在 12 月 10 日，王兴以每股 41.6384 港元 （现汇率约合 35.6 元人民币） 的均价减持理想汽车 146.25 万股股份，套现约 6,089.62 万港元 （现汇率约合 5,199.9 万元人民币） 。本轮减持完成后，王兴在理想汽车 A 类普通股中的持股权益比"
+  },
+  {
+   "title": "“大空头”迈克尔 · 伯里盛赞比亚迪：全球最具优势的车企",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/669.htm",
+   "published": "2026-12-14T09:44:37+00:00",
+   "age_hours": 4.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，电影《大空头》原型迈克尔 · 伯里（Michael Burry）今日发布新一期投资通讯， 分析港股抄底时机 。他在文中盛赞比亚迪，称其是“全球最具优势的车企”，拥有一些最先进的技术和制造优势。 IT之家注意到，伯里表示：“当街头血流成河时买入。恐怕很难找到比港股科技股市场更加惨烈的地方了。港股市场令人感到的无力感，在美国是前所未有的。即便是经济大萧条时期，美股的处境也要好一些。” 他指出，从市销率来看，比亚迪的估值已经降至很长一段时间以来的最低水平，且巴菲特曾经持有过这家公司的股票。"
+  },
+  {
+   "title": "黑鲨：凤鸣 BE32、头戴 Ultra 耳机将延期上市",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/646.htm",
+   "published": "2026-12-14T09:31:51+00:00",
+   "age_hours": 4.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，黑鲨外设官方今日宣布，为了更极致的听感与更稳定的游戏体验，决定将黑鲨凤鸣 BE32 电竞蓝牙耳机、黑鲨凤鸣头戴式游戏耳机 Ultra 延期上市。 官方表示，待产品上市时间确定后，将第一时间通过黑鲨官方账号公布。 IT之家注意到，这两款产品于 10 月 30 日在黑鲨 2026 年度秋季新品发布会上发布， 黑鲨凤鸣 BE32 电竞蓝牙耳机首发价 249 元 ， 黑鲨凤鸣头戴式游戏耳机 Ultra 首发价 479 元 。 凤鸣 BE32 蓝牙耳机电竞版自带 2.4G 接收器（支持 2.4G + 蓝牙双模连接），采用 10mm 镀钛振膜喇叭，提供混合式 ANC 主动"
+  }
+ ]
+}

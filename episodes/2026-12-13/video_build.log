@@ -1,0 +1,14 @@
+segments=32 total=739.7s
+scenes: [('open', 40.8), ('story', 205.4), ('story', 145.0), ('story', 110.9), ('story', 53.9), ('story', 129.9), ('outro', 50.7)]
+rendering scene 0 [open ] 40.8s
+rendering scene 1 [story OpenAI 营收据报放缓] 205.4s
+rendering scene 2 [story AI 证明 abc 猜想] 145.0s
+rendering scene 3 [story 微软高管给 React 判死刑] 110.9s
+rendering scene 4 [story 傅盛 20 分钟搓王者] 53.9s
+rendering scene 5 [story 快瓜串:黄峥们] 129.9s
+rendering scene 6 [outro ] 50.7s
+OK video: /Users/haodale/projects/tech-gossip/episodes/2026-12-13/video.mp4  12.3 min  38MB
+OK preview: /Users/haodale/projects/tech-gossip/episodes/2026-12-13/preview.mp4  1582KB
+OK HDD: /Volumes/DataVault/podcast/tech_gossip/videos/2026-12-13.mp4
+URL: https://podcast.lehaoda.com/tech_gossip/videos/2026-12-13.mp4
+EXIT:0
