@@ -1,0 +1,5 @@
+英国 CMA 命令 WhatsApp 向第三方 AI 助手开放 | TechCrunch | https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/ (经 gov.uk CMA 官方公告、The Verge、The Register 交叉核实;Meta 回应与 Muse 细节均出自 TechCrunch 原文)
+国区 Apple 智能随 iOS 27.3 上线,牵手阿里千问 | IT之家 | https://www.ithome.com/1/042/211.htm (苹果官方公告+CEO 特努斯微博,最高级证据;IT之家另有报道 /1/042/209.htm;Siri Recap/Live Rewind 不随本次上线经 TechCrunch 核实)
+Meta 被法国监管机构罚款 2.75 亿欧元 | IT之家 | https://www.ithome.com/1/042/439.htm (经 Reuters 交叉核实:滥用在线广告市场支配地位,Adloox 2022 年投诉、2025 年立案;英伟达调查"顺利推进"亦出自 Reuters)
+OpenAI 推出 Skydive 语音控制电脑功能 | TechCrunch | https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/ (经 The Verge 交叉核实:17 倍于语音功能、最快模式每分钟点击 300 次、Pro 用户专属、费 token)
+郭明錤:OpenAI 首款消费级 AI 硬件推迟至 2027 年 Q2 量产 | IT之家 | https://www.ithome.com/1/042/393.htm (分析师供应链预测,非官方公告,节目中已标注"别当圣旨";甜甜圈造型/Jony Ive 合作出自该文相关阅读标题)

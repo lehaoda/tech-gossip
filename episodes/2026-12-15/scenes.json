@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-15",
+  "episode": "第36期",
+  "scenes": [
+    {"type": "open", "start": 0, "end": 1},
+    {"type": "story", "start": 2, "end": 11, "title": "英国强开WhatsApp", "source": "TechCrunch", "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"},
+    {"type": "story", "start": 12, "end": 18, "title": "苹果AI在华落地", "source": "IT之家", "link": "https://www.ithome.com/1/042/211.htm"},
+    {"type": "story", "start": 19, "end": 22, "title": "Meta法国被罚", "source": "IT之家", "link": "https://www.ithome.com/1/042/439.htm"},
+    {"type": "story", "start": 23, "end": 26, "title": "OpenAI的Skydive", "source": "TechCrunch", "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"},
+    {"type": "story", "start": 27, "end": 29, "title": "OpenAI硬件跳票", "source": "IT之家", "link": "https://www.ithome.com/1/042/393.htm"},
+    {"type": "outro", "start": 30, "end": 34}
+  ]
+}

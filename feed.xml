@@ -5,7 +5,7 @@
     <description>每天一期 10-20 分钟的娱乐科技节目「科技八卦局」:首席吃瓜官瓜仔带你聊科技大佬的争议与故事、大厂竞争内幕、AI 创业圈秘闻。素材来自 TechCrunch、The Verge、WIRED、量子位、IT之家、Hacker News 等公开报道与社区讨论,事实与传闻分开表述,每集描述附原始来源链接。</description>
     <link>https://lehaoda.github.io/tech-gossip</link>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 08:18:44 -0600</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:09:30 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-gossip/cover.png</url>
       <title>科技八卦局</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
+  <item>
+    <title>科技八卦局 2026-12-15 · 第36期</title>
+    <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>英国 CMA 命令 WhatsApp 向第三方 AI 助手开放 <a href="https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/">英国 CMA 命令 WhatsApp 向第三方 AI 助手开放</a></li><li>国区 Apple 智能随 iOS 27.3 上线,牵手阿里千问 <a href="https://www.ithome.com/1/042/211.htm">国区 Apple 智能随 iOS 27.3 上线,牵手阿里千问</a></li><li>Meta 被法国监管机构罚款 2.75 亿欧元 <a href="https://www.ithome.com/1/042/439.htm">Meta 被法国监管机构罚款 2.75 亿欧元</a></li><li>OpenAI 推出 Skydive 语音控制电脑功能 <a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/">OpenAI 推出 Skydive 语音控制电脑功能</a></li><li>郭明錤:OpenAI 首款消费级 AI 硬件推迟至 2027 年 Q2 量产 <a href="https://www.ithome.com/1/042/393.htm">郭明錤:OpenAI 首款消费级 AI 硬件推迟至 2027 年 Q2 量产</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-gossip/#2026-12-15</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-12-15</guid>
+    <pubDate>Tue, 15 Dec 2026 08:09:30 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-15.m4a" type="audio/mp4" length="6323183"/>
+    <itunes:duration>736</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
+  </item>
   <item>
     <title>科技八卦局 2026-12-14 · 第35期</title>
     <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>Xbox AI 审核误封《GTA6》玩家:完成第二章解锁含粗口成就(名字即第三章标题,IT之家作"奶、屁股、毒资"),成就默认自动发布到公开活动动态,被其他玩家批量举报后,Xbox AI 审核误判、封号两天且申诉无门、计入违规记录、连累绑定的 OneDrive;记者 Tom Warren 也中招;微软承认系统错误暂停部分账号、已发布修复并解除封禁;TechSpot 补刀称上月另有玩家因把 GTA6 裸体海滩截图发给朋友被 PSN 认定色情内容封一个月 <a href="https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban">Xbox AI 审核误封《GTA6》玩家:完成第二章解锁含粗口成就(名字即第三章标题,IT之家作"奶、屁股、毒资"),成</a></li><li>美团创始人王兴连续8个交易日减持理想汽车:港交所权益变动披露,12月1日至10日累计减持理想 A 类普通股1866.82万股,套现约8.28亿港元(约合人民币7.07亿),持股比例由21.44%降至20.36%、持股约3.68亿股降至3.49亿股,最近一次12月10日均价41.6384港元/股;理想2026财年Q3营收288.34亿元(同比+5.4%、环比+12.3%)、归母净亏损3.14亿元(同比减亏49.7%),11月交付45250辆,四季度预计交付11万-11.5万辆(同比+0.7%至+5.3%);理想方面不予回应 <a href="https://www.ithome.com/1/041/675.htm">美团创始人王兴连续8个交易日减持理想汽车:港交所权益变动披露,12月1日至10日累计减持理想 A 类普通股1866.82</a></li><li>苹果新CEO特努斯上任后首访德国(慕尼黑/柏林、出席苹果欧洲首个开发者中心开幕),在 OMR 播客称自己每天多次用 Siri AI 找手机内容、否认苹果在 AI 领域被动("我不认为我们在扮演被动角色"),举例酒店咖啡机问 Siri;并承认 AI 擅长查找软件漏洞、苹果重视安全与个人数据隐私;因苹果与欧盟委员会《数字市场法》争议,Siri AI 目前在欧盟 iPhone/iPad 不可用;背景:库克9月1日起改任董事会执行董事长、特努斯接任CEO <a href="https://www.ithome.com/1/041/773.htm">苹果新CEO特努斯上任后首访德国(慕尼黑/柏林、出席苹果欧洲首个开发者中心开幕),在 OMR 播客称自己每天多次用 Si</a></li><li>DeepSeek 发布 V4.1 Flash-1214:与英伟达、昇腾950DT联合训练,强化 Agent 能力尤其 CUA(自己用电脑干活)、并行工具调用压缩端到端耗时,支持 DeepSeek Harness/Codex/Claude Code/OpenCode 等框架,3D 建模进阶,权重开源在 Hugging Face/ModelScope,网页/App/API 同步、调用方式与价格不变 <a href="https://www.ithome.com/1/041/764.htm">DeepSeek 发布 V4.1 Flash-1214:与英伟达、昇腾950DT联合训练,强化 Agent 能力尤其 C</a></li><li>腾讯混元发布语音识别模型 Hy ASR 3.0:支持9大汉语方言大区(含8个官话次片区)识别,两档热词增强(高召回档个性化词召回率绝对提升20%),内部句内/历史问答上下文目标关键词召回率61.88%/83.94%为同类最高,长音频/老人儿童/低音量噪声字错误率2.35%/6.25%/7.49%为参评最低,已上线元宝、腾讯云、腾讯音乐、腾讯客服等 <a href="https://www.ithome.com/1/041/750.htm">腾讯混元发布语音识别模型 Hy ASR 3.0:支持9大汉语方言大区(含8个官话次片区)识别,两档热词增强(高召回档个性</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Thu, 26 Nov 2026 08:49:17 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-11-26.m4a" type="audio/mp4" length="6486976"/>
     <itunes:duration>773</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
-  </item>
-  <item>
-    <title>科技八卦局 2026-11-25 · 第16期</title>
-    <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>黄仁勋复职后首场全员大会:道歉、承认违反行为准则、每日 90 分钟心理治疗、否认特朗普主导复职 <a href="https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/">黄仁勋复职后首场全员大会:道歉、承认违反行为准则、每日 90 分钟心理治疗、否认特朗普主导复职</a></li><li>核实:CNBC(在场人士):周二全员大会「忏悔基调」、"I hurt all of you"、第二难的公司会议/最难是与妻子、承认违反行为准则、不认为需要接班人计划、周一复职消息股价 +30%、周二回落;WIRED(引述内部讲话稿):"I go to therapy every day for an hour and a half"、违反准则≠立即解雇("facts, circumstances, a lot of assessments")、女性员工安全表态、"I'm the longest-running tech CEO in history";TechCrunch(引 WSJ):否认「政府高层要求我回来」(WSJ 同日报道特朗普直接致电董事会游说)、感谢政府「quick access to intelligence」;The Verge:特朗普自称对复职 "totally involved" 并确认与万斯一起行动、黄 "no story has been more tortured than this one in human history"(Marisa Kabas 转述)、下周三(12-1)参院银行委员会公开听证、会计做法调查(Reuters)与间谍风波内部调查继续、特朗普 Truth Social 称 AG「没有证据」证明违法行为。间谍指控为美国官员怀疑/媒体报道阶段,北京否认,司法未决,稿件已按「据多家媒体报道…未经证实」标注。</li><li>微软宣布「Code Red」大整改:11-12/13 近 24 小时 Outlook/Exchange 大故障后 <a href="https://www.theverge.com/news/1042025/microsoft-code-red-outlook-outage">微软宣布「Code Red」大整改:11-12/13 近 24 小时 Outlook/Exchange 大故障后</a></li><li>核实:Reuters 独家(11-24,内部备忘录):Code Red=最高级别警报扩展至防大故障、11-12/13 故障影响澳/日/美政府及交易/航空通信、纳德拉公开道歉、7 月埋入的 Windows 扩展性缺陷、Henderson「Exchange Online 历史上客户影响最大的事件」、Code Red 五条线(含 load shedding、地理分区)、1 小时全球恢复/紧急安全修复 1 小时部署目标、派 AI agent 辅助诊断;Ars:维护抽走近 14% 网关容量、Teams 流量 failover 叠加北美高峰、Amanda Silver「fog of war」、11 个 Teams 群 1.1 万+ 消息、Lamanna「约十年可容忍失败」、紧急生产修复 5-6 天才全球饱和 vs 1 小时目标;Dow Jones:Code Red 扩展至服务故障处置。微软官方:与网络攻击/AI 工具无关。</li><li>Flipkart CEO Kalyan Krishnamurthy 下周五(12-4)离任,IPO 悬置 <a href="https://techcrunch.com/2026/11/25/flipkart-ceo-kalyan-krishnamurthy-to-step-down-next-week-amid-ipo-uncertainty/">Flipkart CEO Kalyan Krishnamurthy 下周五(12-4)离任,IPO 悬置</a></li><li>核实:Flipkart 周三官方声明(TechCrunch/Indian Express):2017 年 1 月上任、11 年+、最后工作日 12-4、接任者数周内公布、首席产品技术官 Balaji Thiagarajan 联合董事会过渡;TechCrunch:沃尔玛发言人确认 12-4 离任、2018 年 160 亿美元收购控股股权;Mint:3 月总部新加坡迁印度(reverse flip)备战 IPO、5 月沃尔玛要求推迟 IPO 先做到 FY27 EBITDA 盈亏平衡(引 Moneycontrol)、10 月前高管(Bansal/Baweja/Nagori)联名要求回购期权、1000+ 前员工要求流动性、7 月 ESOP 回购估值 382 亿美元、FY26 营收 +18% 至 ₹1,45,880 crore、净亏损 ₹8,468 crore(约 846 亿卢比)、Tracxn 联创「peacetime CEO」评语;Indian Express(引 Moneycontrol):过去一年 14+ 高管离职/在走。</li><li>快瓜)Anthropic 股价跌破 83 美元发行价,破发仅用 4 个交易日 <a href="https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/">快瓜)Anthropic 股价跌破 83 美元发行价,破发仅用 4 个交易日</a></li><li>核实:CNBC:上周四纳斯达克敲钟、募资 813 亿美元(史上最大)、首日开盘 111.50 美元、IPO 超额认购约一半机构未获配、周二收 81.91(-6.5%)跌破 83 发行价、Canaccord 买入 135/Wedbush 120/Oppenheimer 150 目标价;Yahoo Finance(11-25 盘前):周三盘前再跌 5.3% 至 77.58、较高点跌超 30%、市值约 1.09 万亿、Dario 与 Daniela Amodei 各按发行价向承销商出售约 2.8 亿美元;MarketWatch:周二盘中最低 75.61、市值一度跌破 1 万亿;CNBC(期权):4 个交易日破发 vs SpaceX 21 天、隐含波动率 96。</li><li>快瓜)Tidal 12-9 起封杀纯 AI 歌曲,删除 2700 万首存量 <a href="https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/">快瓜)Tidal 12-9 起封杀纯 AI 歌曲,删除 2700 万首存量</a></li><li>核实:Tidal 官方 X(11-24,Robert Anderson 发文):12-9 起 100% AI 生成歌曲拒绝上传并移除、曲库 2700 万首(6.3%)已标记纯 AI、过去 90 天 43% 新分发曲目检测为纯 AI、11-6 当天超 60%、96% 纯 AI 曲目近三个月零播放、6.5 万+ 首仿冒艺人曲目已下架、AI 辅助歌曲仍可、封禁投递纯 AI 歌曲的分发商、检测合作方 Ircam Amplify;TechCrunch:年底前删除量超 2900 万首(含后续清理)、每天拒 8-8.5 万首、Bandcamp 为 1 月先例、Deezer 提供 AI 过滤开关、Spotify/YouTube Music 仅贴标签。</li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-gossip/#2026-11-25</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-11-25</guid>
-    <pubDate>Wed, 25 Nov 2026 08:35:35 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-11-25.m4a" type="audio/mp4" length="6304566"/>
-    <itunes:duration>763</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
   </item>
   </channel>

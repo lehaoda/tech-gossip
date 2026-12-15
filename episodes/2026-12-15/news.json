@@ -1,0 +1,282 @@
+{
+ "date": "2026-12-15",
+ "weekday": "星期二",
+ "window_hours": 24,
+ "fetched_at": "2026-12-15T14:00:58.974335+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found",
+  "Google News Tech: network: HTTPError: HTTP Error 429: Too Many Requests"
+ ],
+ "candidates": [
+  {
+   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "published": "2026-12-15T12:41:58+00:00",
+   "age_hours": 1.3,
+   "score": 10.5,
+   "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues"
+  },
+  {
+   "title": "鸿蒙智行问界新 M7 旗舰 SUV 上市 1 小时大定突破 5800 台，售价 28.98 万元起",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/442.htm",
+   "published": "2026-12-15T11:37:46+00:00",
+   "age_hours": 2.4,
+   "score": 10.0,
+   "summary": "IT之家 12 月 15 日消息，据多位博主分享，鸿蒙智行问界新 M7 旗舰 SUV 上市 1 小时， 大定突破 5800 台 。 据IT之家今日早些时候报道，在下午的鸿蒙智行问界新 M7 发布会上， 问界新 M7 正式上市 ，新车提供纯电 + 增程可选，核心升级集中在智能驾驶硬件架构、座舱交互与动力电池三个维度， 增程版定价为 28.98 万元起、纯电版 30.98 万元起 。 华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东表示，问界新 M7 焕新而来， 面向未来更高等级自动驾驶做好准备 。该车全系标配华为乾崑智驾 ADS 5 系统，升级面向 L3 的全域冗余架构，搭载有全新"
+  },
+  {
+   "title": "消息称华为 Pura 90 系列手机销量突破 200 万台",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/402.htm",
+   "published": "2026-12-15T11:04:19+00:00",
+   "age_hours": 2.9,
+   "score": 10.0,
+   "summary": "IT之家 12 月 15 日消息，长期关注国内手机市场份额的博主 @RD观测 今日爆料，截至 2026 年第 49 周（11 月 30 日-12 月 6 日）， 华为 Pura 90 系列手机销量约 200.1 万台 。 作为参考，今年 7 月，该博主爆料，截至 2026 年第 29 周（7 月 13 日-7 月 19 日），华为 Pura 90 系列手机销量破 100 万台。从数据来看， 华为 Pura 90 系列用时约 20 周，达成了第二个百万台销量 。 据IT之家此前报道， 4 月 29 日，华为 Pura 90 Pro / Pro Max 手机正式开售 ，首发麒麟 9030S 处理器"
+  },
+  {
+   "title": "郭明錤预测 OpenAI 首款消费级 AI 硬件 2027 年 Q2 量产，全年出货 600~700 万台",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/393.htm",
+   "published": "2026-12-15T10:54:57+00:00",
+   "age_hours": 3.1,
+   "score": 10.0,
+   "summary": "IT之家 12 月 15 日消息，天风国际证券分析师郭明錤今日透露，OpenAI 首款消费级 AI 硬件设备的量产时间预计将推迟至 2027 年第二季度，此前预期为 2027 年第一季度。 郭明錤预计，该设备 2027 年出货量将达到 600 万至 700 万台，目标是在正式发售一年后累计出货量达到 1000 万台。 郭明錤认为，这款 AI 硬件设备可能成为 OpenAI 在首次公开募股（IPO）叙事中区别于 Anthropic 和 SpaceX 的关键差异化因素。他认为，消费级 AI 硬件有望成为 OpenAI 展示自身业务布局和竞争优势的重要组成部分。 此前，郭明錤曾多次披露 OpenAI"
+  },
+  {
+   "title": "小米 REDMI Pad 3 平板粉色官图公开：万级电池、学玩双界面，12 月 18 日发布",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/282.htm",
+   "published": "2026-12-15T09:32:27+00:00",
+   "age_hours": 4.5,
+   "score": 10.0,
+   "summary": "IT之家 12 月 15 日消息，小米 REDMI Pad 3 平板官宣将于 12 月 18 日 10:00 上市，主打大屏长续航，学习、娱乐多场景使用。 IT之家注意到，REDMI 红米手机官方微博今日发布了该平板的粉色官图。 根据官方最新预热，小米 REDMI Pad 3 平板采用 11″ 黄金尺寸设计，配备一块 2.5K 超清护眼屏幕（ 276 PPI 像素密度 + 600nits 峰值亮度 ），并通过德国莱茵 TÜV 三重护眼认证。 新平板拥有万级续航， 内置 10000mAh 超大电池 ，宣称“连续看视频长达 13 小时、待机长达 70 天”，1600 次循环后电池容量≥80%，号称"
+  },
+  {
+   "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+   "published": "2026-12-15T01:06:42+00:00",
+   "age_hours": 12.9,
+   "score": 10.0,
+   "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh."
+  },
+  {
+   "title": "Meta 因滥用在线广告市场支配地位，被法国监管机构罚款 2.75 亿欧元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/439.htm",
+   "published": "2026-12-15T11:23:27+00:00",
+   "age_hours": 2.6,
+   "score": 9.0,
+   "summary": "IT之家 12 月 15 日消息，据彭博社报道，法国竞争管理局今日宣布，对 Facebook 母公司 Meta 处以 2.75 亿欧元 （IT之家注：现汇率约合 19.81 亿元人民币） 罚款， 原因是该公司滥用其在线广告市场的支配地位 ， 致使独立第三方广告验证公司处于不公平的竞争劣势 。 据报道，广告验证公司 Adloox 曾在此前指控 Meta 未能公平开放其广告分析工具，随后法国监管机构于 2025 年对 Meta 发起调查。 据法国竞争管理局透露，Meta 在法国社交媒体广告市场占据约 60% 的份额，该市场去年规模约为 42 亿欧元 （现汇率约合 302.58 亿元人民币） 。"
+  },
+  {
+   "title": "Claude now lets you create widgets on iOS and Android",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+   "published": "2026-12-15T12:24:20+00:00",
+   "age_hours": 1.6,
+   "score": 8.0,
+   "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store."
+  },
+  {
+   "title": "“没有 Flyme 的魅族手机”魅蓝 30 今日开售：Helio G99 处理器，首发 899 元起",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/461.htm",
+   "published": "2026-12-15T13:16:34+00:00",
+   "age_hours": 0.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 15 日消息，魅族科技官方今日宣布，魅蓝 30 今日在京东独家开售， 首发 899 元起 。 8GB+128GB 规格：预售价 999 元、首发 899 元； 8GB+256GB 规格：预售价 1099 元、首发 999 元。 京东 魅蓝 30 魅族手机 首发 899 元 直达链接 IT之家注：官方配置表称该机预装系统是 Android 16，魅族京东自营旗舰店客服也确认， 魅蓝 30 未搭载 Flyme 。 据介绍，魅蓝 30 全系标配 8GB 运存，存储规格最高可选 256GB，同时支持 TF 存储卡拓展。 新机搭载联发科 Helio G99 处理器，采用 6nm 制程"
+  },
+  {
+   "title": "深圳将利用 AI 识别、取证和查处电动自行车交通违法行为，个人非法改装车辆最高可罚 5000 元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/447.htm",
+   "published": "2026-12-15T12:12:49+00:00",
+   "age_hours": 1.8,
+   "score": 7.5,
+   "summary": "IT之家 12 月 15 日消息，深圳市人民政府今天（12 月 15 日）公布《深圳市电动自行车管理规定》（市政府令第 373 号），自 2027 年 1 月 15 日起正式施行。 IT之家注意到，新版《管理规定》共 59 条，其中提到深圳将依法对电动自行车实行总量调控，并推行智能信息化号牌。 交警将利用人工智能等信息化技术识别、取证和查处电动自行车交通违法行为 。对于个人非法加装、改装车辆，处 500 元至 5000 元罚款；经营主体情节严重的，最高可罚款 10 万元。 同时，《管理规定》明确提到深圳电动自行车号牌有效期为 5 年（自登记之日起计算），符合强制性国家标准的车辆，可在号牌到期前"
+  },
+  {
+   "title": "消息称赛力斯赛豆科技 AIVA 首款车型 ME7 将于 12 月 21 日开启盲订，未采用华为乾崑辅助驾驶方案",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/445.htm",
+   "published": "2026-12-15T11:45:47+00:00",
+   "age_hours": 2.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 15 日消息，据汽车之家报道，赛力斯赛豆科技 AIVA 首款车型 ME7 将于 12 月 21 日开启盲订。 在智能化方面，AIVA 将与火山引擎联合定义、联合设计车载 AI 体验。火山引擎向 AIVA 输出豆包大模型、智能座舱相关技术，支撑车载智能交互开发，汽车可以与人对话，能扫码支付，用影像记录生活，车辆能为露营提供电力，理解用户需求。 辅助驾驶方案不采用华为乾崑，合作方为元戎启行 。 公开信息显示，AIVA ME7 是赛豆品牌旗下纯电动多用途乘用车，IT之家参考工信部第 412 批《道路机动车辆生产企业及产品公告》申报图，其中显示相应车型提供推单电机以及双电机两个版本"
+  },
+  {
+   "title": "华为 Mate 80 系列手机推鸿蒙 7“130”版本补丁包，实测下放 3D 动态照片功能",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/440.htm",
+   "published": "2026-12-15T11:32:51+00:00",
+   "age_hours": 2.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 15 日消息，华为今日面向 Mate 80 系列手机推送了鸿蒙 HarmonyOS 7.0.0.130 SP6/SP8 Patch05 补丁包，大小约 474.06MB。 IT之家第一时间更新实测，在升级该补丁包后， Mate 80 系列手机获 3D 动态照片功能下放 。 作为参考，华为在 Pura 90 系列手机上率先推出了 3D 动态照片功能， 可以生成出类似“子弹时间”的效果 。功能路径如下： 打开相机 - 拍摄动态图片 - 图库 - 效果栏内点击“3D 动态照片”- 等待生成"
+  },
+  {
+   "title": "软银在日本市场推出 5G SA 网络专属活动标识，手机状态栏运营商信息可直接显示场馆名称",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/437.htm",
+   "published": "2026-12-15T11:21:10+00:00",
+   "age_hours": 2.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 15 日消息，据日媒 K-Tai 报道，日本运营商软银宣布推出一项新功能，当用户在活动现场等场所连接其 5G SA 网络时，手机状态栏将显示活动专属的网络标识，其中包含活动名称或场馆名称等信息。 据报道，该项目由软银与活动主办方合作推出， 是日本移动通信运营商首次尝试此类服务 ，首个应用场景为音乐活动“Spotify On Stage Tokyo 2026 -10th Anniversary Special-”，该活动将于 12 月 19 日至 20 日在东京花园剧场举行。 软银表示，目前支持 5G SA 网络的苹果 iPhone 和 iPad 已可以看到相应运营商信息更新"
+  },
+  {
+   "title": "GPT-6.3 Astra 被网友直呼“恐怖如斯”，可通过分析声音或动作轨迹判断用户写的字",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/380.htm",
+   "published": "2026-12-15T10:16:20+00:00",
+   "age_hours": 3.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 15 日消息，本月 12 日， OpenAI 最强 AI 模型 —— GPT-6.3 Astra 发布 ，官方称其更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作领域全面拓展能力边界。 随着使用者逐渐增多，模型更多玩法被探索了出来。其中一项能力 —— 看写字的动作猜字（没有拍到纸上所写的内容），让网友直呼“恐怖如斯”。具体来看，GPT-6.3 Astra 可以通过分析声音或动作轨迹，判断出用户所写的字。 博主 @螺蛳粉哥 随后分享了自己的测试过程，并提醒：“以后你取款时记得遮挡严实了！” 据IT之家今日早些时候报道，由首席执行官蒂姆 · 斯威尼（Tim Sweene"
+  },
+  {
+   "title": "The Best 3-in-1 Apple Charging Stations After Testing 30+ Models",
+   "source": "WIRED",
+   "link": "https://www.wired.com/gallery/best-apple-3-in-1-wireless-chargers/",
+   "published": "2026-12-15T10:15:00+00:00",
+   "age_hours": 3.8,
+   "score": 7.5,
+   "summary": "I tried all the top models to find the best 3-in-1 Apple charging stations, pads, and more. Keep your iPhone, Apple Watch, and AirPods topped up with these WIRED-tested docking systems."
+  },
+  {
+   "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+   "published": "2026-12-15T10:00:00+00:00",
+   "age_hours": 4.0,
+   "score": 7.5,
+   "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt."
+  },
+  {
+   "title": "安卓手机运行 Darwin 内核：HackiOS 团队称“苹果无意对项目采取法律行动”",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/317.htm",
+   "published": "2026-12-15T09:44:28+00:00",
+   "age_hours": 4.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 15 日消息，HackiOS 是由独立开发团队 OOSexGang 发起的开源实验项目，旨在将苹果开源的 XNU（Darwin）内核移植到搭载高通骁龙 SoC 的安卓手机及 QEMU 环境中运行。 不过部分用户担心苹果法务可能会对该项目采取行动，对此 HackiOS 团队称，据团队成员联系苹果北京法务部门后获得的信息，苹果已知晓 HackiOS 和 uniXNU 等项目，无意对 HackiOS 团队的活动采取法律行动。 团队还称，HackiOS 将于 12 月 31 日在中国正式亮相，届时团队将介绍项目进展和后续开发计划。"
+  },
+  {
+   "title": "OpenAI 宣布不追求完全 RSI，同日 DeepSeek 高调宣布迈向国产 RSI",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/286.htm",
+   "published": "2026-12-15T09:33:15+00:00",
+   "age_hours": 4.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 15 日消息，OpenAI 和 DeepSeek 两大 AI 公司均在 12 月 14 日发文，对 AI 模型的 RSI（Recursive Self-Improvement，递归式自我改进）进行了表态。 OpenAI 于 12 月 14 日发文《Preserving human understanding in the age of superintelligence（在超级智能时代保持人类的理解力）》， 表示打算在人类指导下维持模型的 RSI 。 OpenAI 表示，完全的 RSI 是一个闭环开发循环，在该循环中，AI 系统设计、训练和使用连续多代模型，而无需人类对研究"
+  },
+  {
+   "title": "联想旗下 Moto Vision Buds Pro 耳机曝光：自带摄像头，预计 CES 2027 亮相",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/276.htm",
+   "published": "2026-12-15T09:29:13+00:00",
+   "age_hours": 4.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 15 日消息，消息源 Evan Blass 现已曝光了联想旗下摩托罗拉 Vision Buds Pro 耳机更多信息，该产品在耳机柄处配备了摄像头用于 AI 识别，有望于 2027 年 1 月 6 日举办的 CES 2027 中亮相。 这款耳机采用了 Moto Buds Loop 的环绕式耳挂设计，在耳机柄上增加了摄像头，使其具备一定的视觉感知能力，预计其能够与摩托罗拉 Qira AI 助手深度结合，用户能够通过耳机拍摄周围环境，让 AI 识别眼前的物体、回答有关周边事物的问题，甚至实现类似 Meta 智能眼镜的视觉交互体验。 事实上，为耳机配备摄像头并非摩托罗拉首次涉足的"
+  },
+  {
+   "title": "华为 Pura X View 阔直板手机最新销量曝光：周增超十万，已破 138 万台",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/239.htm",
+   "published": "2026-12-15T09:12:18+00:00",
+   "age_hours": 4.8,
+   "score": 7.5,
+   "summary": "IT之家 12 月 15 日消息，长期关注国内手机市场份额的博主 @RD观测 今日发文，曝光了华为旗舰手机 Pura X View 的最新销量情况 —— 截至 2026 W49（11 月 30 日-12 月 6 日）， 该机约 138.61 万台 。 从该博主此前公布的数据来看，华为 Pura X View 目前保持着周销超十万台的势头。另外，博主 @数码闲聊站 曾在 10 月透露， 该机为今年势头最猛的国产旗舰 ， 实销均价 7000 元左右 ，其中约 30％用户来自苹果用户。 参考IT之家此前报道， 华为 Pura X View 于 9 月 9 日开启首销 ，搭载麒麟 9030S 处理器，"
+  },
+  {
+   "title": "百度萝卜快跑无人驾驶出行服务在迪拜市场增时扩区，运营范围达 200 平方公里",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/215.htm",
+   "published": "2026-12-15T08:59:32+00:00",
+   "age_hours": 5.0,
+   "score": 7.5,
+   "summary": "IT之家 12 月 15 日消息，据新浪科技报道，近日，百度旗下无人驾驶出行服务平台萝卜快跑在迪拜增时扩区，服务版图已从朱美拉、乌姆苏奎姆沿海区域及阿尔库兹等地拓展至朱美拉湖塔（JLT）、迪拜山庄（Dubai Hills）和阿尔巴沙（Al Barsha）三大核心片区，运营时间延长至 7：00—23：00。 据报道，扩区后，萝卜快跑在迪拜的运营范围达到 200 平方公里，是目前迪拜覆盖面积最大、服务时间最长、车队规模最大的出行服务平台。 目前，当地居民和游客可通过 Apollo Go 平台直接呼叫无人驾驶服务 。 如今，萝卜快跑已在迪拜串联起商务办公区、中高端居住区与大型商圈，覆盖早晚高峰及夜间"
+  },
+  {
+   "title": "3499 元：小米推出米家冰箱巨能装 Pro 513L 法式，双系统设计",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/214.htm",
+   "published": "2026-12-15T08:58:58+00:00",
+   "age_hours": 5.0,
+   "score": 7.5,
+   "summary": "IT之家 12 月 15 日消息，小米近日推出米家冰箱巨能装 Pro 513L 法式，新品已在有品平台上架， 售价 3499 元 。（商品页： https://www.xiaomiyoupin.com/detail ?gid=186059&spmref= YouPin_A.share.share_pop_copy.4.56202320 ） 据介绍，这款冰箱采用双系统设计，带有 2 个蒸发器、2 个风机，可减少食材串味现象，高效锁鲜。配备离子全域净化系统，除菌率可达 99.999%。 同时，该冰箱的冷冻层配备双层直开大抽屉，上层最宽可达 65cm 宽，可轻松存储战斧牛排、大羊腿等食材。机身薄至 "
+  },
+  {
+   "title": "不到 1 年 5599 → 3048 元：荣耀 Magic 8 Pro Air 手机直降，重 155g 厚 6.1mm",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/212.htm",
+   "published": "2026-12-15T08:51:04+00:00",
+   "age_hours": 5.2,
+   "score": 7.5,
+   "summary": "荣耀 Magic8 Pro Air 手机开售于 1 月 23 日，该机搭载联发科天玑 9500 处理器，配备旗舰级 3 摄。 支持 80W 荣耀超级快充 + 50W 荣耀无线超级快充 + 无线反向充电，IP68 + IP69 防尘抗水，支持双卡双通（四卡双待），配双扬声器。 16GB+512GB 版上市价 5599 元，今日京东 PLUS 仅需 3048 元即可入手： 共 3 步 点击下方卡片加购物车 1 件： 京东 荣耀 Magic 8 Pro Air 16+512G 加购物车 1 件 直达链接 打开 微信小程序“京东” → 点击右下角“ 我的 ” → 点击中部“ 领好券 ” 进入页面后 →"
+  },
+  {
+   "title": "苹果 CEO 特努斯：很高兴今天把 Apple 智能首批核心功能带给中国用户",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/211.htm",
+   "published": "2026-12-15T08:45:41+00:00",
+   "age_hours": 5.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 15 日消息，苹果公司今天（12 月 15 日）发布公告，宣布伴随着今日发布的 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3 软件更新，苹果面向中国 iPhone、iPad 和 Mac 用户带来首批 Apple 智能体验。 随后，苹果 CEO 约翰 · 特努斯在微博发文：“很高兴今天把 Apple 智能首批核心功能带给中国用户！Excited to bring our initial set of Apple Intelligence features to China today!” 目前，Apple 智能在国行机型上的首批核"
+  },
+  {
+   "title": "国区 Apple 智能随 iOS / iPadOS 27.3 推送上线，OPPO 刘作虎发文欢迎苹果智能落地",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/209.htm",
+   "published": "2026-12-15T08:42:49+00:00",
+   "age_hours": 5.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 15 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS / iPadOS 27.3 更新（内部版本号：24C69），本次更新距离上次发布正式版间隔 35 天。此次更新提到， 在中国境内推出了由 Apple 智能提供支持的初代核心功能 。 OPPO 首席产品官、一加创始人刘作虎今日就国区 Apple 智能上线发文： 欢迎苹果智能落地 ，期待与朋友们一起探索 AI 与终端的更多可能。 据IT之家今日早些时候报道，Apple 智能深度整合于用户日常使用的各种 App 与体验中，可辅助用户书写、表达自我，并处理各项事务。 首批功能涵盖实时翻译、写作工具、视觉智能、"
+  },
+  {
+   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "published": "2026-12-14T20:41:52+00:00",
+   "age_hours": 17.3,
+   "score": 7.5,
+   "summary": "Perplexity's pivot to enterprise AI is working."
+  },
+  {
+   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "published": "2026-12-14T19:38:11+00:00",
+   "age_hours": 18.4,
+   "score": 7.5,
+   "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
+  },
+  {
+   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+   "published": "2026-12-14T19:32:28+00:00",
+   "age_hours": 18.5,
+   "score": 7.5,
+   "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
+  },
+  {
+   "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+   "published": "2026-12-14T19:00:00+00:00",
+   "age_hours": 19.0,
+   "score": 7.5,
+   "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click "
+  },
+  {
+   "title": "Apple’s iOS 27.3 update expands Siri AI",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+   "published": "2026-12-14T18:32:19+00:00",
+   "age_hours": 19.5,
+   "score": 7.5,
+   "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting"
+  }
+ ]
+}
