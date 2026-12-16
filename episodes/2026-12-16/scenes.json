@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-16",
+  "episode": "第37期",
+  "scenes": [
+    {"type": "open", "start": 0, "end": 1},
+    {"type": "story", "start": 2, "end": 9, "title": "四州起诉AI巨头", "source": "The Verge", "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"},
+    {"type": "story", "start": 10, "end": 15, "title": "英伟达暂停对华出货", "source": "TechCrunch", "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"},
+    {"type": "story", "start": 16, "end": 17, "title": "克拉克:明年冲击十倍", "source": "IT之家", "link": "https://www.ithome.com/1/042/966.htm"},
+    {"type": "story", "start": 18, "end": 20, "title": "穆拉蒂:我没背叛谁", "source": "WIRED", "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/"},
+    {"type": "story", "start": 21, "end": 22, "title": "安全审计公司融资", "source": "TechCrunch", "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"},
+    {"type": "outro", "start": 23, "end": 25}
+  ]
+}

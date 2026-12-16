@@ -1,0 +1,5 @@
+美国四州联合起诉 OpenAI、Anthropic、谷歌等公司,要求暂缓新模型开发 | The Verge | https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity (经 Reuters、CNBC、IT之家/axios 交叉核实;NYT 首报;起诉书系各州指控,法院未裁决;州数报道有分歧:Verge/IT之家 四州,Reuters 五州含路易斯安那)
+英伟达据报暂停合规 AI 芯片对华出货 | TechCrunch | https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/ (路透社独家援引匿名信源,CNBC/SCMP/Tom's Hardware 跟进;英伟达未确认未回应,节目中已标注"据报道";10-Q 披露暂停 H200 出货作旁证)
+Anthropic 联合创始人克拉克:明年 AI 冲击将是今年十倍 | IT之家 | https://www.ithome.com/1/042/966.htm (英国天空新闻 12 月 15 日专访,观点为受访者个人预测;RSI 时间线提前至 2027、收回灭绝概率说法均出自该文)
+"我没有背叛任何人":穆拉蒂谈打造 OpenAI 竞争对手与好莱坞翻拍 | WIRED | https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/ (本人深度访谈,最高级证据;400 亿美元估值、Meta 收购报价、联创出走均系"据报道",节目中已标注)
+Goodfire(OpenAI 安全审计方之一)融资 2 亿美元,估值 21 亿 | TechCrunch | https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/ (融资为公司官宣,NEA 领投;估值出自 Semafor)
