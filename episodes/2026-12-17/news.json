@@ -1,0 +1,282 @@
+{
+ "date": "2026-12-17",
+ "weekday": "星期四",
+ "window_hours": 24,
+ "fetched_at": "2026-12-17T13:31:12.928640+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found",
+  "Google News Tech: network: HTTPError: HTTP Error 429: Too Many Requests"
+ ],
+ "candidates": [
+  {
+   "title": "Tesla spent 2026 quietly quitting the car business",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+   "published": "2026-12-17T12:00:00+00:00",
+   "age_hours": 1.5,
+   "score": 9.5,
+   "summary": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a wedge-shaped, cold-gas-thruster-equipped party trick with lots of impressive engineeri"
+  },
+  {
+   "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+   "published": "2026-12-16T22:30:49+00:00",
+   "age_hours": 15.0,
+   "score": 9.0,
+   "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state."
+  },
+  {
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "published": "2026-12-16T20:40:00+00:00",
+   "age_hours": 16.9,
+   "score": 9.0,
+   "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
+  },
+  {
+   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "published": "2026-12-17T13:30:00+00:00",
+   "age_hours": 0.0,
+   "score": 8.0,
+   "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions"
+  },
+  {
+   "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+   "published": "2026-12-16T15:14:56+00:00",
+   "age_hours": 22.3,
+   "score": 8.0,
+   "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal."
+  },
+  {
+   "title": "苹果收紧 Apple 账户限制：中国大陆需绑定 +86 手机号、新增 90 天换区等待期",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/734.htm",
+   "published": "2026-12-17T12:47:35+00:00",
+   "age_hours": 0.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 17 日消息，当地时间 12 月 17 日，苹果更新了 Apple 支持页面，其中 Apple 账户新增针对中国大陆地区的 90 天换区等待限制。 根据苹果官方支持页面，用户若要将 Apple 账户地区切换至中国大陆，需要绑定一个 +86 手机号码并通过短信验证码验证。成功切换后，必须等待 90 天才能再次更改账户所在地区（官方支持人员也无法缩短或跳过等待期）。 从 2027 年 1 月 21 日起，用户如果将 Apple 账户地区从中国大陆更改为其他地区，必须等待 90 天才能再次切换回中国大陆。不过，等待期间仍然可以将账户地区更改为其他国家或地区。 苹果特别提醒，用户如"
+  },
+  {
+   "title": "波士顿动力 Atlas 机器人在现代汽车工厂打工一周：零部件排序完成率 98%，但还是干得太慢",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/732.htm",
+   "published": "2026-12-17T12:35:22+00:00",
+   "age_hours": 0.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 17 日消息，当地时间 12 月 16 日，波士顿动力（Boston Dynamics）公布人形机器人 Atlas 在美国佐治亚州现代汽车集团 Metaplant America（HMGMA）工厂完成为期一周的概念验证（POC）测试， 零部件排序任务端到端完成率达到 98% ，人工干预率为 9.5% 。 据官方公布信息，测试在 HMGMA 园区内的机器人元工厂应用中心（RMAC）进行， 场地模拟真实生产环境 ，并非由 Atlas 直接承担生产任务的正式装配线。 Atlas 本次承担零部件排序任务：从工厂制造执行系统（MES）接收订单，找到指定型号内饰件，从货箱取出并搬运至另"
+  },
+  {
+   "title": "31.98 万元起上汽智己 LS9 2.0 上市：全线控 + 三激光、高通骁龙 8797、零重力悬浮座椅、B&O 音响",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/724.htm",
+   "published": "2026-12-17T11:58:30+00:00",
+   "age_hours": 1.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 17 日消息，上汽全新智己 LS9 2.0 今日正式上市，上市权益价 31.98 万元起。 据介绍，智己 LS9 的核心策略是“标配即满配”。全系车型在底盘、智驾、座舱三块决定旗舰体验的硬件上不做版本区分，双电机与三电机之间的选择成为唯一的动力分岔。 外观方面，其长宽高为 5279mm/2000mm/1806mm，轴距 3160mm，拥有璀璨星曜灯钻、北斗星轨尾灯、「逸影星翼」豪华迎宾光毯、「逸影鎏光」剧院氛围灯，搭载全新的半隐藏式门把手。 座舱方面，新车换装 30 英寸 6K 贯穿一体屏，预装 IM AIOS 4，搭载高通骁龙 8797 芯片，接入千问大模型赋能的 IM "
+  },
+  {
+   "title": "支持全国补贴：华为 Mate80 Pro Max 风驰版 16+512G 京东 5501 元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/723.htm",
+   "published": "2026-12-17T11:55:54+00:00",
+   "age_hours": 1.6,
+   "score": 7.5,
+   "summary": "华为 Mate80 Pro Max 风驰版今年 3 月开售，搭载隐藏式无感出风设计，16GB+512GB 版定价 8499 元。 前两天京东 5499 元大促国补限地区， 今日 5501 元国补不限地区 （高 2 元但 加赠 59 元磁吸支架 ）。 京东 华为 Mate 80 Pro Max 风驰版 16GB+512GB 国补后 5501 元 直达链接 华为 Mate 80 Pro Max 风驰版搭载麒麟 9030 Pro 芯片，搭载仿生羽翼涡扇（长短翼型扇叶 + 高功率密度电机），同等噪声下风量提升 60%。 配备超导热弯流翅片（强弱风分区 + 低阻力稳流设计），同等风量下散热效率提升 30"
+  },
+  {
+   "title": "多品牌显示器固件被曝 HDCP 私钥泄露，研究人员已成功解密 4K Netflix 视频",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/717.htm",
+   "published": "2026-12-17T11:38:06+00:00",
+   "age_hours": 1.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 17 日消息，安全研究人员 Xusheng Li 借助 AI 工具，在公开下载的显示器固件中发现了 HDCP 2.x 私钥。 根据其公布的研究结果，研究人员检查了 814 份固件文件，发现 12 组不同的 HDCP 接收端身份及对应私钥，涉及 31 个品牌的 303 款显示器。 比较戏剧性的是，本次调查最初并非针对 HDCP。他原本想确认显示器是否像部分智能电视一样，通过自动内容识别（ACR）功能识别屏幕上的内容并向厂商回传观看信息，因此让 ChatGPT 检查显示器固件。AI 没有发现相关追踪功能，却意外找到了 HDCP 接收端证书及其对应的私钥。 随后，他使用 AI 扩"
+  },
+  {
+   "title": "明年或超 5000 万新手机用上“二手芯”，曝部分厂商开始把从废旧主板拆下的回收存储芯片纳入采购范围",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/715.htm",
+   "published": "2026-12-17T11:31:47+00:00",
+   "age_hours": 2.0,
+   "score": 7.5,
+   "summary": "IT之家 12 月 17 日消息，据 21 世纪经济报道，新手机未拆封，内部存储芯片却可能已在旧手机上使用过。 随着 AI 数据中心建设加速，HBM、DRAM 需求持续增长，存储厂商将先进产能优先投向服务器和 AI 应用，通用内存供应趋紧、价格上行。为控制物料成本、缓解供应风险， 部分手机厂商开始把从废旧主板拆下的回收存储芯片纳入采购范围 。 报道提到，这条产业链在成本端具备吸引力，但问题同样突出。回收芯片来自使用状况各异的旧设备，批次间质量难以一致，二次拆焊带来可靠性隐患；货源多经灰色市场转手，不易追溯；消费者购买新机时，往往不知道存储芯片是否经过回收。 据IT之家此前报道，市场研究机构 C"
+  },
+  {
+   "title": "阿里 MaaS ARR（AI 模型与应用服务年化经常性收入）突破 300 亿元，提前 3 个月完成财年目标",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/708.htm",
+   "published": "2026-12-17T11:17:46+00:00",
+   "age_hours": 2.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 17 日消息，据央广网今天报道，阿里巴巴宣布，在新模型 HappyWan 的推动下， 阿里巴巴 MaaS ARR（AI 模型与应用服务年化经常性收入）突破 300 亿元 ，提前 3 个月完成本财年目标（至 2027 年 3 月底），阿里视频模型单日收入一周时间暴增 250%。 今年 5 月，阿里首次披露 MaaS ARR 为 80 亿，并提出财年底 300 亿元的目标。今年 8 月，该数字增长到 160 亿元。 据IT之家此前报道 ，HappyWan 模型支持单次原生生成最长 45 秒的视频，并且一次生成最多可以接收 70 个参考素材。API 价格最低每秒 0.3 元，按 "
+  },
+  {
+   "title": "曝中兴终端架构调整：子公司申启纪元市场化独立运作，统筹中兴手机、努比亚、红魔三大品牌",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/664.htm",
+   "published": "2026-12-17T10:58:37+00:00",
+   "age_hours": 2.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 17 日消息，据新浪科技今日报道，中兴通讯知情人士透露，近日中兴通讯已启动终端业务架构调整，明确旗下子公司上海申启纪元智能终端有限责任公司（下称“申启纪元”）实施独立经营、市场化运作，届时该主体将作为集团统一的终端运作平台， 承载 AI 终端软硬件研发、品牌运营等业务，统筹中兴手机、努比亚、红魔三大品牌发展 。 报道称，中兴通讯本次业务调整，在业务边界上做了清晰的划分： 面向 B 端市场的移动互联与云电脑业务及相关团队，整合至中兴通讯股份公司； 面向 C 端市场的手机产品、境内个人移动互联业务及对应团队划入申启纪元。 报道提到，申启纪元承接的业务范围，包含三大品牌智能手机、"
+  },
+  {
+   "title": "手机主频再破纪录：曝三星 Galaxy S27 系列将用 5.1GHz 骁龙芯片",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/651.htm",
+   "published": "2026-12-17T10:42:15+00:00",
+   "age_hours": 2.8,
+   "score": 7.5,
+   "summary": "IT之家 12 月 17 日消息，消息源 @i冰宇宙 今天（12 月 17 日）发布博文，爆料称在 Galaxy S27 系列旗舰手机上， 三星将为其装备高通第六代骁龙 8 超级至尊版 for Galaxy 芯片，主频达到 5.1GHz。 IT之家附上微博内容如下： 已独家确认，三星 Galaxy S27 系列搭载的骁龙 8 Elite Extreme Gen 6 for Galaxy，CPU 超大核频率将从标准版的 5.0GHz 提升至 5.1GHz，其余核心频率保持不变。 高通于今年 9 月发布第六代骁龙 8 超级至尊版芯片，声称是“全球最快移动 CPU”，也是首个最高主频达到 5GHz "
+  },
+  {
+   "title": "马斯克“超级应用”关键一步：X Money 面向全美用户免费开放",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/649.htm",
+   "published": "2026-12-17T10:37:29+00:00",
+   "age_hours": 2.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 17 日消息，当地时间 12 月 16 日，马斯克旗下数字金融服务 X Money 正式面向美国所有用户开放，包括免费用户。 X Money 于今年 7 月正式启动，但仅向 X Premium 和 Premium+ 付费订阅用户开放。此次扩大开放范围后，美国符合条件的普通用户也可以注册使用该服务。 根据 X Money 官方资料，注册用户须年满 18 周岁，拥有可通过验证的美国手机号，且 X 账户状态良好。 此外，用户还需要完成身份验证，按照美国金融监管要求提供法定姓名、社会安全号码（SSN）和居住地址等个人信息。 功能方面，X Money 支持用户之间发送、接收、请求转账"
+  },
+  {
+   "title": "化零为整：Pluralis 跨 7 国公网部署 DeepSeek V4 Pro 模型，中位速度 17.8 Token/s",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/642.htm",
+   "published": "2026-12-17T10:13:02+00:00",
+   "age_hours": 3.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 17 日消息，AI 研究团队 Pluralis Research 今日宣布其通过普通公网连接分布在欧洲 7 个国家的 11 张 NVIDIA RTX PRO 6000 显卡，以流水线并行方式成功部署运行 1.6 万亿参数的 DeepSeek V4 Pro 模型。 Pluralis 团队公布的测试结果显示，该模型单路生成速度中位数达到每秒 17.8 个 Token；规模较小的 DeepSeek V4 Flash 则在 3 张显卡上达到每秒 76.4 个 Token。 Pluralis Research 将这套系统命名为 Lampas，其核心思路是将模型的不同层切分到多张显卡上"
+  },
+  {
+   "title": "数学家联名谴责：Anthropic 故意混淆证明代码，但 41 个猜想全部通过验证",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/583.htm",
+   "published": "2026-12-17T09:29:15+00:00",
+   "age_hours": 4.0,
+   "score": 7.5,
+   "summary": "Claude 前几天给数学界整的大活儿，有后续了！！！ 41 个数学命题的证明，全部通过 Lean 内核验证 。包括大名鼎鼎的 abc 猜想、扩展黎曼猜想、Vojta 猜想…… 而这批证明的 Lean 工程规模，加起来足足有 1457 万行代码 。 MIT 数学家 Andrew Sutherland 刚刚更新了独立验证结果，拉出来的表格一路往下滑，全是 Pass。 没错，就是前段时间借助 Claude 证明黎曼猜想、一战成名的 Anthropic 数学家 Levent Alpöge 。 一周前，这哥突然宣布，自己和一位暂时匿名的同事，在大量使用 Claude 的情况下，又搞定了一长串数学难题。"
+  },
+  {
+   "title": "消息称 OPPO Find 系列手机高端阔直板规划中",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/572.htm",
+   "published": "2026-12-17T09:18:44+00:00",
+   "age_hours": 4.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 17 日消息，博主 @数码闲聊站 刚刚发布了一则超前瞻爆料 —— OPPO Find 系列高端阔直板规划中 。 据该博主此前报道， OPPO“阔家族”2027 年规划有 3 台直板新机 ，包括一台 6.35 英寸天玑 9 旗舰线阔直板、一台轻薄拍照线，同时年底大迭代线也规划了一杯阔直板。 据IT之家此前报道，还有爆料称 OPPO 阔直板手机是标准 16:9 比例，工程机测试天玑旗舰芯、3D 超声波指纹，屏幕分辨率为 2560*1440p， 采用 LIPO 极窄四等边设计 ，目测边框 1mm±，看标准视频会铺满整块屏幕，机身宽度大概是 81mm。"
+  },
+  {
+   "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+   "published": "2026-12-17T01:25:21+00:00",
+   "age_hours": 12.1,
+   "score": 7.5,
+   "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro."
+  },
+  {
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "published": "2026-12-17T01:09:22+00:00",
+   "age_hours": 12.4,
+   "score": 7.5,
+   "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
+  },
+  {
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "published": "2026-12-17T00:21:58+00:00",
+   "age_hours": 13.2,
+   "score": 7.5,
+   "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices."
+  },
+  {
+   "title": "Muse arrives on Meta AI glasses in the US",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "published": "2026-12-16T20:38:07+00:00",
+   "age_hours": 16.9,
+   "score": 7.5,
+   "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
+  },
+  {
+   "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+   "published": "2026-12-16T20:21:56+00:00",
+   "age_hours": 17.2,
+   "score": 7.5,
+   "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn"
+  },
+  {
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "published": "2026-12-16T18:00:00+00:00",
+   "age_hours": 19.5,
+   "score": 7.5,
+   "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings."
+  },
+  {
+   "title": "Open models had a moment this year: Here's what you need to know about them.",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+   "published": "2026-12-17T12:00:05+00:00",
+   "age_hours": 1.5,
+   "score": 7.0,
+   "summary": "Experts explain why open models don’t work quite like open source software."
+  },
+  {
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "source": "OpenAI Blog",
+   "link": "https://openai.com/business/customer-stories/perfectted",
+   "published": "2026-12-17T00:00:00+00:00",
+   "age_hours": 13.5,
+   "score": 7.0,
+   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+  },
+  {
+   "title": "微软为 Surface Laptop Ultra 笔记本推送固件更新，修复意外重启问题",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/731.htm",
+   "published": "2026-12-17T12:34:49+00:00",
+   "age_hours": 0.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 17 日消息，微软现已为 Surface Laptop Ultra 笔记本推送固件更新，版本号为 200.0.13.0， 修复设备可能频繁意外重启的问题 。 据介绍，本次更新还将设备管理器的 Surface System Aggregator - Firmware（IT之家注：Surface 系统聚合器固件）版本升级至 6.68.146.0。 同时，微软已经在一周内为 Surface Laptop Ultra 推送两次固件更新。上一次更新（12 月 10 日）修复了 9 项问题，涉及屏幕闪烁、设备频繁关机等问题。 要安装本次更新，您可以在 Windows 设置中点击查找更新"
+  },
+  {
+   "title": "79.9 万元焕新极氪 009 光辉上市：敦煌限定版 139.9 万元全球限量 99 台",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/729.htm",
+   "published": "2026-12-17T12:29:03+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 17 日消息，焕新极氪 009 光辉系列正式上市，共推出三款车型。其中，普通 009 光辉售价 79.9 万元，光辉典藏版 89.9 万元，光辉敦煌限定版 139.9 万元（全球限量 99 台）。 针对极氪用户及 009 光辉车主，官方提供至高价值 12 万元的购车尾款减免，并可叠加多项专属礼遇。新车计划于 2027 年 1 月起陆续开启交付。 敦煌限定版在光辉版基础上深度融合敦煌文化意象。外观采用紫银珍萃双色车漆，内饰以鸣沙白为主色调，座椅纹样融入九色鹿等元素。座舱内使用和田玉旋钮与按键、手工打磨饰板及苏绣工艺饰板，并配备专属 20 英寸悬浮锻造轮毂。 敦煌限定版另提供鸣"
+  },
+  {
+   "title": "欧盟以违反《数字服务法》为由对 TikTok 罚款 19.1 亿欧元，TikTok 将上诉",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/726.htm",
+   "published": "2026-12-17T12:18:47+00:00",
+   "age_hours": 1.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 17 日消息，欧盟委员会今日决定对 TikTok 处以 19.1 亿欧元 （IT之家注：现汇率约合 137.18 亿元人民币） 的罚款。TikTok 对此表示强烈反对，称该决定基于“政治原因而非客观证据”， 并将向欧盟法院提起上诉 。 欧盟委员会认为 TikTok 违反《数字服务法》（DSA），指其成瘾性设计和算法对所有用户，尤其是未成年人的身心健康构成严重风险，平台未采取充分措施予以缓解。 IT之家了解到，TikTok 发言人回应称： 我们强烈反对欧盟委员会的决定 ， 并将向欧盟法院提起上诉 。我们本着诚意参与了磋商，并提出了切实可行的方案以回应其关切。但是，欧盟委员会选"
+  },
+  {
+   "title": "《恋与深空》回应实习生泄密：保留追究法律责任的权利，呼吁玩家拒绝传播",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/725.htm",
+   "published": "2026-12-17T12:05:45+00:00",
+   "age_hours": 1.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 17 日消息，叠纸公司一名实习生在微博发文致歉，承认实习期间接触《恋与深空》未公开卡面图片及时间排期，并私下发送至微信群，相关截图随后进一步传播。该实习生表示，上述行为违反了保密协议。 同日，《恋与深空》官方发文回应称，经调查取证，已定位到一例泄密源头，相关泄密违规行为将由相关部门持续跟进处理。 IT之家注：卡面通常指游戏角色卡牌的立绘及配套视觉内容。其致歉内容涉及未公开卡面与排期信息的私下外传。 《恋与深空》官方表示，保留追究一切法律责任的权利，绝不姑息，并将继续追查各类泄密行为，维护广大玩家的游戏体验和自身合法权益。官方还强调，互联网并非法外之地，对各类泄密、造谣传谣行"
+  }
+ ]
+}

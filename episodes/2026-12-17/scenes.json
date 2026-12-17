@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-17",
+ "episode": "第38期",
+ "scenes": [
+  {
+   "type": "open",
+   "start": 0,
+   "end": 1
+  },
+  {
+   "type": "story",
+   "start": 2,
+   "end": 10,
+   "title": "黄仁勋瓜串:间谍与芯片",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+  },
+  {
+   "type": "story",
+   "start": 11,
+   "end": 16,
+   "title": "特斯拉悄悄退出汽车生意",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab"
+  },
+  {
+   "type": "story",
+   "start": 17,
+   "end": 19,
+   "title": "Vision Pro 成死产品",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
+  },
+  {
+   "type": "story",
+   "start": 20,
+   "end": 24,
+   "title": "前员工指控 AI 巨头掰弯安全",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+  },
+  {
+   "type": "story",
+   "start": 25,
+   "end": 25,
+   "title": "欧盟罚 TikTok 十九亿欧元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/726.htm"
+  },
+  {
+   "type": "outro",
+   "start": 26,
+   "end": 28
+  }
+ ]
+}
