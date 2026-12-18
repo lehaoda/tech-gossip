@@ -1,0 +1,282 @@
+{
+ "date": "2026-12-18",
+ "weekday": "星期五",
+ "window_hours": 24,
+ "fetched_at": "2026-12-18T13:31:09.917358+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found",
+  "Google News Tech: network: HTTPError: HTTP Error 429: Too Many Requests"
+ ],
+ "candidates": [
+  {
+   "title": "巨日禄创始人称字节在 AI 剧生态中“既当裁判又当运动员”，火山引擎回应称客户可自由切换模型、坚持开放合作",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/311.htm",
+   "published": "2026-12-18T12:47:06+00:00",
+   "age_hours": 0.7,
+   "score": 10.0,
+   "summary": "IT之家 12 月 18 日消息，AI 短剧工具巨日禄创始人杰夫今日在朋友圈发布长文《远离 Seedance 或许是唯一出路》，宣布将尽可能脱离字节跳动 Seed 系列视频模型， 并直指字节在 AI 剧生态中“既当裁判又当运动员” ，引发行业关注。 据第一财经，火山引擎相关负责人回应称：视频生成和大模型行业是充分竞争的市场， 任何客户都可以自由比较、自由切换模型 。字节跳动各项业务坚持开放合作，抖音、红果等内容平台对广大创作者和机构保持开放，对模型和工具的选择权始终在客户手中。Seedance 也会保持开放合作。 IT之家注意到，据智能涌现此前爆料， Seedance 客户包含多家头部互联网公"
+  },
+  {
+   "title": "消息称 iQOO 阔直板将定位旗舰，评估 18:9 微阔比例、7 英寸 2K 大屏",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/168.htm",
+   "published": "2026-12-18T08:53:17+00:00",
+   "age_hours": 4.6,
+   "score": 10.0,
+   "summary": "IT之家 12 月 18 日消息，博主 @数码闲聊站 今日曝光 iQOO 阔直板早期评估方案，新机采用 18:9 微阔比例、7 英寸大屏、2K 超高刷、Lipo 极窄四等边、旗舰定位。 结合博主此前爆料， 小米、vivo、OPPO、荣耀 等厂商都在规划阔直板手机。安卓阵营的阔直板手机中，OPPO 有望率先登场，荣耀紧随其后，剩下几家进度较缓慢。目前立项阶段有影像阔直板手机、中端阔直板手机、性能阔直板手机等。 此外， 京东方 / 华星 / 天马 / 维信诺 等面板厂商都在积极送测阔直板，安卓阵营的阔直板会在明年迎来集中爆发。 关于 iQOO 阔直板的更多消息，IT之家也会持续关注并带来跟进报道。"
+  },
+  {
+   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "published": "2026-12-18T02:01:55+00:00",
+   "age_hours": 11.5,
+   "score": 10.0,
+   "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastr"
+  },
+  {
+   "title": "华境汽车与宁德时代、时代电服将建设第三代巧克力换电站，首款车型 2027 年第二季度亮相",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/295.htm",
+   "published": "2026-12-18T11:40:10+00:00",
+   "age_hours": 1.8,
+   "score": 9.0,
+   "summary": "IT之家 12 月 18 日消息，华境 S 五座版 SUV 今晚上市，超级置换价 17.68 万元起。华境汽车方面透露，华境与宁德时代、时代电服达成全面换电战略合作，三方加快推进， 在华境专属体验中心全面建设第三代巧克力换电站 。 IT之家注意到，上汽通用五菱与宁德时代 12 月 1 日正式签署全面换电战略合作协议，华境汽车接入宁德时代巧克力换电生态， 首款巧克力换电车型将于 2027 年第二季度正式亮相 。 本次官宣华境换电车型，标志着华境成为搭载华为乾崑智驾、接入宁德时代智能换电生态的首批品牌。明年推出的换电版车型，将支持宁德时代巧克力换电的车电分离、电池无忧智能补能体验。华境官方则表示，"
+  },
+  {
+   "title": "上汽通用五菱：华境汽车获得独立造车资质",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/265.htm",
+   "published": "2026-12-18T11:24:19+00:00",
+   "age_hours": 2.1,
+   "score": 9.0,
+   "summary": "IT之家 12 月 18 日消息，上汽通用五菱今晚宣布， 华境汽车已经获得国家工信部颁发的独立造车资质 ，意味着品牌独立运营进入全新阶段。 华境原为宝骏旗下产品序列。上汽通用五菱方面 2026 年 1 月表示，华境系列后续将独立运营，与五菱红标、五菱银标、宝骏并行发展。 同时，华境与宁德时代、时代电服达成全面换电战略合作，三方加快推进， 在华境专属体验中心全面建设第三代巧克力换电站 。 据IT之家此前报道， 华境 S 五座版 SUV 今晚上市 ，全系标配华为乾崑科技和宁德时代电芯，官方指导价 18.68 万元起，超级置换价 17.68 万元起。 相关阅读： 《 甩掉“宝骏”前缀：上汽通用五菱确"
+  },
+  {
+   "title": "华境 S 五座版上市：全系标配华为乾崑科技和宁德时代电芯，超级置换价 17.68 万元起",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/264.htm",
+   "published": "2026-12-18T11:21:35+00:00",
+   "age_hours": 2.2,
+   "score": 9.0,
+   "summary": "IT之家 12 月 18 日消息，华境 S 五座版 SUV 上市，全系标配华为乾崑科技和宁德时代电芯，官方指导价 18.68 万元起，超级置换价 17.68 万元起，2026 年 12 月 31 日及之前下订再享 1,000 元抵 3,000 元购车金。 IT之家从官方介绍获悉，新车全系标配华为乾崑科技与宁德时代电芯，并提供后排一键纯平功能，放倒后可形成约两米的平整空间。 尺寸方面，华境 S 五座版车长 5235mm、车宽 1999mm、车高 1800mm， 轴距 3105mm 。五座版外观提供日照金山、沧海悬月等配色方案，其中日照金山采用金色车顶搭配黑色车身，沧海悬月采用银色车顶搭配蓝色车身"
+  },
+  {
+   "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
+   "published": "2026-12-17T19:36:49+00:00",
+   "age_hours": 17.9,
+   "score": 8.5,
+   "summary": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it."
+  },
+  {
+   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "published": "2026-12-18T13:00:03+00:00",
+   "age_hours": 0.5,
+   "score": 8.0,
+   "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post publi"
+  },
+  {
+   "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+   "published": "2026-12-18T12:00:00+00:00",
+   "age_hours": 1.5,
+   "score": 8.0,
+   "summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities. Turns out, I wasn't the only one wondering. Rivian is a relati"
+  },
+  {
+   "title": "新一代梅赛德斯-奔驰 S 级上市：Momenta R7 世界模型，101.60 万元起",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/309.htm",
+   "published": "2026-12-18T12:35:11+00:00",
+   "age_hours": 0.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 18 日消息，新一代梅赛德斯 - 奔驰 S 级轿车正式上市，共推出新一代 S 400 L 鎏金版与新一代 S 450 L 4MATIC 星铂版两款车型，厂商建议零售价分别为 101.60 万元 和 120.50 万元 。 IT之家注意到，新车采用发光设计的星徽立标，与标配发光格栅搭配，新增晨雾灰色、绿砾石银色及 MANUFAKTUR 黑色星空漆，车身加长 14 毫米 至 5304 毫米 。 座舱方面，新车标配由 14.4 英寸中央触控屏与 12.3 英寸前排乘客显示屏组成的超级屏，基于 MB.OS 架构打通智能座舱、辅助驾驶与车辆功能域，并支持 OTA 升级。依托豆包 AI"
+  },
+  {
+   "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+   "published": "2026-12-18T12:00:00+00:00",
+   "age_hours": 1.5,
+   "score": 7.5,
+   "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow."
+  },
+  {
+   "title": "清华博士后张凯羿借助 GPT-6.3 Astra 找到椭圆曲线离散对数经典算法，37 页 AI 生成论文引发关注",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/301.htm",
+   "published": "2026-12-18T11:56:00+00:00",
+   "age_hours": 1.6,
+   "score": 7.5,
+   "summary": "IT之家 12 月 18 日消息，清华大学博士后张凯羿于 12 月 16 日公开了一份 37 页预印本，称其在 OpenAI GPT-6.3 Astra 的辅助下，找到了一种求解椭圆曲线离散对数问题（ECDLP）的经典算法，整个过程没有依赖量子计算机。 这篇论文最受关注的并非公式本身，而是作者署名上方的一行标注：主要由 AI 生成。人类理解程度：无。 张凯羿表示，在该版本发布时，研究还没有任何一部分同时经过人类检查并被人类理解；但其中一个核心结论已有完整的 Lean 4 形式化证明。 这篇论文题为《Elliptic Curve Discrete Logarithms in L [1/2] Ti"
+  },
+  {
+   "title": "高通宣布全球裁员，消息称涉及部分中国区员工",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/262.htm",
+   "published": "2026-12-18T11:15:23+00:00",
+   "age_hours": 2.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 18 日消息，当地时间 12 月 18 日，高通（Qualcomm）通过向伦敦证券交易所提交的监管公告确认正在实施全球裁员，并预计裁减其 2025 年 12 月收购的英国芯片公司 Alphawave 约 5% 的员工（现隶属高通数据中心业务），但未披露集团整体裁员总人数。 IT之家注意到，今年 10 月，路透社曾曝光，高通首席执行官克里斯蒂亚诺 · 安蒙（Cristiano Amon）在一份内部备忘录中告知员工，公司将在年度员工评估后， 开展以绩效为重点的全球裁员 。安蒙表示，此举旨在建立更强的绩效文化，并解决公司持续未能达到预期的情况。 据第一财经消息， 此次人员调整也涉"
+  },
+  {
+   "title": "微软用 Rust 重写 Win11 系统监视器 Sysmon 15.3，Sysinternals 组件陆续迁移中",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/254.htm",
+   "published": "2026-12-18T10:42:18+00:00",
+   "age_hours": 2.8,
+   "score": 7.5,
+   "summary": "IT之家 12 月 18 日消息，据 Neowin 今日报道，微软正将旗下 Sysinternals 工具套件中的关键代码迁移至 Rust 语言，系统监控工具 Sysmon 成为首个完成迁移的组件。 微软 Azure CTO、副首席信息安全官及技术研究员 Mark Russinovich 在领英发文确认，该项目大量使用了智能体 AI 辅助开发，Sysmon 15.3 已采用 Rust 重新实现。IT之家注意到，微软于 12 月 15 日发布了最新的 Sysmon 15.3 更新。 微软文档显示，Sysmon 是一款高级主机监控工具，能够以 Windows 系统服务和设备驱动程序的形式运行，在系"
+  },
+  {
+   "title": "OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/217.htm",
+   "published": "2026-12-18T09:46:58+00:00",
+   "age_hours": 3.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 18 日消息，OpenAI 于 12 月 17 日发布 2026 年度《Public Benefit Impact Report》（公共利益影响力报告），这是其 2025 年资本重组后的首份年度公开影响力报告。OpenAI 表示， 计划此后每年发布该报告 ，公开其向使命推进的进展，包括仍需改进之处。 用户规模方面，OpenAI 称截至 2026 年 10 月，其产品周活跃用户超过 12 亿 ，覆盖 180 个国家和地区、近 150 种语言； 超过 90% 的周活用户使用免费方案；每周超过 3 亿用户提出健康相关问题。报告显示，个人 ChatGPT 套餐成年用户中，过半主要使"
+  },
+  {
+   "title": "应对 AI 需求增长：铠侠宣布收购东芝 SSD 菲律宾业务，消息称交易额超 300 亿日元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/190.htm",
+   "published": "2026-12-18T09:11:57+00:00",
+   "age_hours": 4.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 18 日消息，当地时间 12 月 18 日，铠侠宣布，为确保 SSD 产品稳定生产与供应，铠侠株式会社已签署协议，收购一家新设公司的全部股份。该公司将承接由东芝信息设备（菲律宾）公司（TIP）剥离出的 SSD 生产业务。 在完成必要程序后，铠侠计划于 2027 年 11 月完成股份收购，将该新设公司纳入铠侠的全资子公司。 官方并未披露收购金额，据日本经济新闻消息， 收购额超过 300 亿日元 （IT之家注：现汇率约合 12.46 亿元人民币） 。 据介绍，TIP 在存储产品制造技术与专业经验方面拥有 30 年的深厚积累，目前受铠侠委托，负责数据中心及企业级 SSD 产品的组"
+  },
+  {
+   "title": "OPPO A7 Ultra 手机 12 月 24 日发布：12000mAh 级大电池，现已开启预约",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/189.htm",
+   "published": "2026-12-18T09:11:38+00:00",
+   "age_hours": 4.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 18 日消息，OPPO A7 Ultra 确认将于 12 月 24 日发布，现已在各大平台开放预约。 京东 OPPO A7 Ultra 智能手机 0 元预约赢新机 新品上市 敬请期待 待发布 直达链接 这款新机主打万次超耐摔、万米也抗摔、万级大电池，参与预约的用户将获赠 2 年电池保。 这款新机入网型号为 PNC110，支持 80W 快充，额定电池容量 11640mAh，典型容量约 11900mAh，有望成为 OPPO 迄今电池容量最大的手机之一。外观方面，新机预计采用横向大矩阵摄像模组设计。 相关阅读： 《 消息称 OPPO A7 Ultra 新机预计 12 月前后发布，"
+  },
+  {
+   "title": "迄今最大小米金沙江电池：REDMI Note 18 Pro Max 手机官宣搭载 10080mAh 电池",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/172.htm",
+   "published": "2026-12-18T09:00:50+00:00",
+   "age_hours": 4.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 18 日消息，小米 REDMI 官方今日宣布，REDMI Note 18 Pro Max 电池升档， 搭载 10080mAh 迄今最大小米金沙江电池 。 据介绍，REDMI Note 18 Pro Max 手机支持 67W 有线充电，22.5W 有线反充；采用旗舰级高硅含量，支持 1600 次长循环“五年耐用”。 官方表示，2026.12.22 至 2027.1.3 首销期购机（REDMI Note 18 Pro 系列），免费送小金刚无忧服务包： 至高享五年免费换电池 2 次 四年内电池容量低于 80%，更换相同容量电池 1 次 第五年电池容量低于 80%，更换更大电池 1"
+  },
+  {
+   "title": "可在几乎任何应用中使用语音输入，Anthropic Claude 桌面端上线 Quick Write 功能",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/165.htm",
+   "published": "2026-12-18T08:47:49+00:00",
+   "age_hours": 4.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 18 日消息，当地时间 12 月 17 日，Anthropic 宣布在 Claude 桌面版应用中推出“快速撰写”（Quick Write）功能的测试版。 用户可以在电脑上的几乎任何应用或网站中使用该功能， 通过语音输入代替打字 ，或者让 Claude 撰写 / 编辑内容。 在 Mac、Windows 或 Linux 系统的 Claude 桌面版应用中开启“快速撰写”功能后，用户便可在其他应用中使用。只需点击想要输入内容的位置（例如撰写邮件或给同事发送消息），然后按住快捷键并开始说话即可。文本会直接出现在输入位置，无需再从 Claude 中复制粘贴。 Anthropic 表"
+  },
+  {
+   "title": "隐私红线再受考验：微软拟让 Copilot AI 查看用户上网足迹，默认关闭",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/157.htm",
+   "published": "2026-12-18T08:27:57+00:00",
+   "age_hours": 5.1,
+   "score": 7.5,
+   "summary": "IT之家 12 月 18 日消息，科技媒体 NeoWin 昨日（12 月 17 日）发布博文，报道称微软计划拓展 Microsoft 365 Copilot 的访问范围， 让其以可选方式，读取用户在 Edge 浏览器中的浏览历史记录。 IT之家援引官方 AI at Work 路线图介绍，微软指出通过开放该项目， Copilot 可以结合浏览数据，给出更具针对性、更个性化的回复。 用户可借此让 Copilot 回忆曾经访问过的网页，或找出最近看过的支持文章，以排查正在遇到的问题。 考虑到用户对隐私的顾虑，微软将该功能默认设为关闭。 需由管理员先在后台启用，之后，使用 Entra ID 账户登录 "
+  },
+  {
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "published": "2026-12-17T22:16:36+00:00",
+   "age_hours": 15.2,
+   "score": 7.5,
+   "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+  },
+  {
+   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+   "published": "2026-12-17T20:52:29+00:00",
+   "age_hours": 16.6,
+   "score": 7.5,
+   "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
+  },
+  {
+   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "published": "2026-12-17T19:55:41+00:00",
+   "age_hours": 17.6,
+   "score": 7.5,
+   "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+  },
+  {
+   "title": "Lovable now lets you vibe-code native iOS and Android apps",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+   "published": "2026-12-17T18:09:35+00:00",
+   "age_hours": 19.4,
+   "score": 7.5,
+   "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
+  },
+  {
+   "title": "Meta’s Muse wants to be the voice of your app",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "published": "2026-12-17T18:00:31+00:00",
+   "age_hours": 19.5,
+   "score": 7.5,
+   "summary": "The same model powering Muse's voice interactions is now available to developers."
+  },
+  {
+   "title": "Claude will now let you trigger tasks and write emails by voice",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "published": "2026-12-17T18:00:08+00:00",
+   "age_hours": 19.5,
+   "score": 7.5,
+   "summary": "Claude can also now live translate a conversation with another person"
+  },
+  {
+   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "published": "2026-12-17T17:42:57+00:00",
+   "age_hours": 19.8,
+   "score": 7.5,
+   "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China."
+  },
+  {
+   "title": "TP-Link changed its name to Arqorem in the US",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+   "published": "2026-12-18T11:55:56+00:00",
+   "age_hours": 1.6,
+   "score": 7.0,
+   "summary": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term commitment to the United States,\" alongside reaffirming existing commitments to invest $1 b"
+  },
+  {
+   "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+   "published": "2026-12-17T18:16:09+00:00",
+   "age_hours": 19.3,
+   "score": 7.0,
+   "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves."
+  },
+  {
+   "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+   "published": "2026-12-17T17:00:00+00:00",
+   "age_hours": 20.5,
+   "score": 7.0,
+   "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities."
+  }
+ ]
+}

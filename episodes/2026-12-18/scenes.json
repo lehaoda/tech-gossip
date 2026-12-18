@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-18",
+ "episode": "第39期",
+ "scenes": [
+  {
+   "type": "open",
+   "start": 0,
+   "end": 1
+  },
+  {
+   "type": "story",
+   "start": 2,
+   "end": 13,
+   "title": "英伟达芯片倒卖听证续集",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+  },
+  {
+   "type": "story",
+   "start": 14,
+   "end": 19,
+   "title": "字节既当裁判又当运动员",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/311.htm"
+  },
+  {
+   "type": "story",
+   "start": 20,
+   "end": 24,
+   "title": "Grok 自杀指导官司",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+  },
+  {
+   "type": "story",
+   "start": 25,
+   "end": 28,
+   "title": "多邻国 AI 优先遭退坑",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/"
+  },
+  {
+   "type": "story",
+   "start": 29,
+   "end": 31,
+   "title": "高通确认全球裁员",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/262.htm"
+  },
+  {
+   "type": "outro",
+   "start": 32,
+   "end": 37
+  }
+ ]
+}
