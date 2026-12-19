@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-19",
+ "episode": "第40期",
+ "scenes": [
+  {
+   "type": "open",
+   "start": 0,
+   "end": 1
+  },
+  {
+   "type": "story",
+   "start": 2,
+   "end": 13,
+   "title": "Anthropic 主动踩刹车",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+  },
+  {
+   "type": "story",
+   "start": 14,
+   "end": 23,
+   "title": "AI 把基准测试考崩了",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/589.htm"
+  },
+  {
+   "type": "story",
+   "start": 24,
+   "end": 28,
+   "title": "ChatGPT 长出眼睛耳朵",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+  },
+  {
+   "type": "story",
+   "start": 29,
+   "end": 31,
+   "title": "大厂快瓜三连",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/511.htm"
+  },
+  {
+   "type": "outro",
+   "start": 32,
+   "end": 34
+  }
+ ]
+}
