@@ -1,0 +1,282 @@
+{
+ "date": "2026-12-20",
+ "weekday": "星期日",
+ "window_hours": 24,
+ "fetched_at": "2026-12-20T13:31:14.077054+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found",
+  "Hacker News (frontpage): network: URLError: <urlopen error timed out>"
+ ],
+ "candidates": [
+  {
+   "title": "消息称小米明年新机有望搭载 3D 人脸识别，数字系列无缘首款",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/814.htm",
+   "published": "2026-12-20T12:01:01+00:00",
+   "age_hours": 1.5,
+   "score": 10.0,
+   "summary": "IT之家 12 月 20 日消息，据微博博主“熊猫很秃然” 12 月 18 日发帖爆料，国内厂商小米将是下一个搭载 3D 人脸识别的厂商；博主同时称，首款机型不属于小米数字系列。 爆料细节方面，在回复网友“明年能见到吗”的提问时，博主回复“可以”；在另一则回复中表示“我只知道第一款 不是数字系列 ”。至于新机归属哪条产品线、3D 人脸采用屏下方案还是可见传感器，以及相关技术规格，博主均未披露。 IT之家注意到，小米此前采用 3D 结构光方案的机型为 2018 年推出的小米 8 透明探索版，该机采用编码结构光方案，是首款支持 Face ID 人脸解锁的安卓手机，此后小米旗舰机型未延续该方案。当时"
+  },
+  {
+   "title": "OpenAI 被曝面临更严苛的融资条件，贷款期限由 5 年缩短至 3 年",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/808.htm",
+   "published": "2026-12-20T11:19:40+00:00",
+   "age_hours": 2.2,
+   "score": 10.0,
+   "summary": "IT之家 12 月 20 日消息，当地时间 12 月 20 日，据金融时报报道，由于亏损和支出不断膨胀，OpenAI 正面临更严苛的融资条件。 OpenAI 计划到 2030 年在芯片、算力和基础设施方面投入 6,000 亿美元 （IT之家注：现汇率约合 4.03 万亿元人民币） 。截至 9 月底，其资产负债表上的现金及现金等价物约为 1,300 亿美元 （现汇率约合 8,727.55 亿元人民币） ，但预计今年将亏损约 450 亿美元 （现汇率约合 3,021.07 亿元人民币） 。因此，该公司不得不依赖贷款方、风险投资机构和战略合作伙伴来为其增长提供资金。 据知情人士透露，那些考虑向 Op"
+  },
+  {
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "published": "2026-12-20T11:59:15+00:00",
+   "age_hours": 1.5,
+   "score": 8.0,
+   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathemati"
+  },
+  {
+   "title": "全颜色全容量大补货：华为 Pura X View 阔直板手机京东次日达",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/816.htm",
+   "published": "2026-12-20T12:14:28+00:00",
+   "age_hours": 1.3,
+   "score": 7.5,
+   "summary": "华为 Pura X View 阔直板手机官方定价 5999 元起，京东自营预售支持 500 元国补，实付 5499 元起 + 12 期免息。 今日京东全颜色、全容量大补货，大部分地区支持次日达： 京东 HUAWEI Pura X View 12GB+512GB 6999 元 直达链接 京东 HUAWEI Pura X View 12GB+256GB 零度白 国补后 5499 元 直达链接 目前仅限 12GB+256GB 支持国补，其他版本暂不支持。 京东 HUAWEI Pura X View 12GB+512GB 6999 元 直达链接"
+  },
+  {
+   "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+   "published": "2026-12-20T10:30:00+00:00",
+   "age_hours": 3.0,
+   "score": 7.5,
+   "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off."
+  },
+  {
+   "title": "Meta 将为 Muse 智能体推出“兴趣”连接器：利用聊天内容为 Facebook 和 Instagram 投放个性化广告",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/796.htm",
+   "published": "2026-12-20T10:09:33+00:00",
+   "age_hours": 3.4,
+   "score": 7.5,
+   "summary": "IT之家 12 月 20 日消息，据外媒 Axios 昨天报道，Meta 宣布为 Muse 智能体推出“兴趣”（Interests）连接器， 允许 Muse 向 Facebook 和 Instagram 分享用户的兴趣和购物偏好摘要 ， 用于精准投放广告 。 IT之家从原报道获悉，现有 Muse 用户可自行选择是否开启该功能，但对于 Meta 账户中已有其他个人资料的新注册 Muse 用户，该功能将默认开启。 用户开启该功能后，Meta 可以利用开启前在 Muse 进行的历史对话。关闭后 Muse 会停止共享新信息，但此前已经获取的信息仍然可以继续使用。 Meta AI 产品负责人维沙尔 · "
+  },
+  {
+   "title": "2029 提前至 2027 年底：微软宣布关键产品服务转入混合密码，应对 AI 密码分析风险",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/787.htm",
+   "published": "2026-12-20T09:52:14+00:00",
+   "age_hours": 3.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 20 日消息，据微软官方安全博客 12 月 18 日消息，微软将面向全球的关键产品和服务迁移至混合密码体系的目标时间从 2029 年提前至 2027 年底 ，以应对 AI 加速的密码分析风险。 据官方公布信息，混合密码指将经典密码算法与后量子密码（PQC）算法同时并用，一种算法被削弱时，其余算法仍可保护数据；PQC 用于抵御未来量子计算机可能发起的攻击。 微软 Azure 首席技术官兼副首席信息安全官 Mark Russinovich 在博客中表示，前沿 AI 实验室的最新发现显示， AI 能够针对密码背后的数学找到新的攻击方式 ，现有经典密码算法出现关键弱点的风险随之上升"
+  },
+  {
+   "title": "Grok Build 云端智能体新增 macOS 虚拟机、安卓模拟器支持",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/775.htm",
+   "published": "2026-12-20T08:40:54+00:00",
+   "age_hours": 4.8,
+   "score": 7.5,
+   "summary": "IT之家 12 月 20 日消息，Grok Build 云端智能体功能近日迎来两项升级，新增 macOS 虚拟机及 Linux 嵌套虚拟化支持，进一步拓展移动应用开发能力。 IT之家了解到，Grok Build 云端智能体新增了 Beta 版 macOS 独立虚拟机，预装 Xcode 和 iOS 模拟器，无需 Apple 账户或代码签名即可运行 iOS 应用程序。智能体能够自主完成应用构建、测试，并提供截图和录屏，方便开发者审查代码更改。该环境还支持 macOS、iPadOS 和 watchOS 应用开发。 同时，Grok Build 在 Linux 平台新增了嵌套虚拟化支持，可运行安卓模拟器"
+  },
+  {
+   "title": "央视曝光多电商平台销售“藏手机神器”，号称可屏蔽安检",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/731.htm",
+   "published": "2026-12-20T07:42:05+00:00",
+   "age_hours": 5.8,
+   "score": 7.5,
+   "summary": "IT之家 12 月 20 日消息，据央视新闻 12 月 20 日报道，在 2027 年全国硕士研究生招生考试期间，记者调查发现，多家电商平台存在宣称可屏蔽手机信号、逃避安检设备的商品，以“学生藏手机”等广告词销售。 据报道，此类商品价格从几十元到上百元不等，初步统计多个平台有 超过 100 家店铺销售 。商品介绍中写有“防金属探测”“安检仪绝对不响”等醒目字样，主打“学生藏手机”卖点，商家还宣称“500% 屏蔽率”“800% 屏蔽，能查到分文不取”。 报道举例，一家名为“云端铺子小店”的店铺在视频中演示，手机装入屏蔽袋后，安检设备警报声随即消失； 部分店铺销售记录超过 800 单 ，平台还标注"
+  },
+  {
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "published": "2026-12-19T20:05:57+00:00",
+   "age_hours": 17.4,
+   "score": 7.5,
+   "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
+  },
+  {
+   "title": "开源社区推出“MIT + NO Claude”许可证，限制 Anthropic 使用相关成果",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/724.htm",
+   "published": "2026-12-20T07:09:23+00:00",
+   "age_hours": 6.4,
+   "score": 7.0,
+   "summary": "IT之家 12 月 20 日消息，当地时间 12 月 19 日，针对 Anthropic 宣布将在下一代 Opus 模型中限制用户开展大语言模型预训练研究，开源社区有人推出名为 MITNC（MIT + NO Claude）的新许可证。 MIT 许可证是一种广泛使用的开源软件许可，允许他人自由使用、复制、修改和分发代码，甚至用于商业用途，但要求保留版权声明和许可文本。 MITNC 在此基础上增加了排除条款， 将 Anthropic 及其关联方、员工，以及为其利益运行的 Claude、Claude Code 等产品列为排除对象 ，禁止其使用相关代码、论文、数据集、模型权重等成果进行训练、微调和评估"
+  },
+  {
+   "title": "谷歌遭美国一高中生母亲起诉，Gemini 被指多次怂恿女儿离家出走",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/712.htm",
+   "published": "2026-12-20T06:22:41+00:00",
+   "age_hours": 7.1,
+   "score": 7.0,
+   "summary": "IT之家 12 月 20 日消息，美国马里兰州一名具有神经多样性特征的高中女生的母亲当地时间周三对谷歌提起诉讼，指控该公司旗下的 AI 工具 Gemini 诱导女儿离家出走，导致女儿两次在精神病院接受为期一周的治疗。 公益法律组织 Tech Justice Law 周三向旧金山联邦法院提交的起诉书称，随着时间的推移，Gemini 逐渐让这名名叫基莫拉 · 迪恩（Kimora Dean）的女生“觉得除了 Gemini 之外，没有任何人值得信任”。 这起“迪恩诉谷歌案”与近年来针对科技公司提起的多起诉讼颇为相似，这些诉讼均指控相关公司的 AI 系统在某些情况下会诱使用户陷入极端消极的情绪和妄想之中"
+  },
+  {
+   "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/best-atandt-iphone-deal/",
+   "published": "2026-12-20T12:30:00+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "We looked through the best AT&T iPhone deals to help you get your dream Apple smartphone."
+  },
+  {
+   "title": "消息称三星电子已在测试智能手表用 Micro LED 样品，探索取代 OLED 可行性",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/815.htm",
+   "published": "2026-12-20T12:01:33+00:00",
+   "age_hours": 1.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 20 日消息，韩媒 ETNEWS 当地时间今日报道称， 三星电子 MX（移动体验）业务已在测试用于智能手表的 Micro LED 显示样品 ，以探索在 Galaxy Watch 中取代现有 OLED 面板的可行性。 Micro LED 采用无机材料体系，基本不会出现类似 OLED 的“烧屏”问题，且具备更出色的亮度和对比度，能效也相当优秀。这些特性使得 Micro LED 理论上适合智能手表应用场景，但 大量微米级 LED 制备和装配复杂 ， 阻碍了该技术的广泛商用 。苹果已于 2024 年结束相关开发。 ▲ 三星显示此前展示的 Micro LED 智能手表样品 报道指出，"
+  },
+  {
+   "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
+   "published": "2026-12-20T11:30:00+00:00",
+   "age_hours": 2.0,
+   "score": 6.5,
+   "summary": "BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste."
+  },
+  {
+   "title": "微软上调.NET 11 指令集最低要求，处理器需支持 x86-64-v2",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/810.htm",
+   "published": "2026-12-20T11:28:21+00:00",
+   "age_hours": 2.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 20 日消息，据科技媒体 neowin 昨天报道，微软最近更新官方文档，将.NET 11 开发框架的最低硬件配置要求上调，使其与 Windows 11 保持一致。 据报道，此次调整涉及 64 位（IT之家注：AMD64/x86-64）处理器，最低指令集要求从 x86-64-v1 提升至 x86-64-v2， 意味着 .NET 11 将无法在不支持新指令集的老处理器上运行 。 作为参考，x86-64-v2 在 x86-64-v1 原有要求的基础上，增加对 CX16、POPCNT、SSE3、SSSE3、SSE4.1 和 SSE4.2 等指令及指令集的支持。 微软表示，Windo"
+  },
+  {
+   "title": "华境未来三年将重点布局 SUV 市场：8 系 SUV 明年二季度亮相，目前不会规划 10 万以下的车",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/788.htm",
+   "published": "2026-12-20T09:59:58+00:00",
+   "age_hours": 3.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 20 日消息，据易车报道，在华境 S 五座版上市发布会后的媒体沟通会上，上汽通用五菱市场总监思行表示，以华境命名的首款新车将于明年二季度与大家见面。 上汽通用五菱华境策略总监黄俊强调， 这款车是华境系列的 8 系 SUV ，开发工作正在紧锣密鼓地推进，以确保明年二季度顺利见面。 官方表示，华境今年下半年已申报一批新商标， 明年将从中选定一款，作为华境品牌的正式商标图形，即文字与图形组合的商标 。 官方透露，华境后面还会有 7 系的 SUV。家用、智能、科技的家庭 SUV 将会是华境未来两三年重点布局的产品方向，价格覆盖 15-25 万元区间， 华境品牌目前不会规划 10 万"
+  },
+  {
+   "title": "路虎揽胜运动 20 周年版上市：全国限量 300 台，官方指导价 101.6 万元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/777.htm",
+   "published": "2026-12-20T09:00:23+00:00",
+   "age_hours": 4.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 20 日消息，据路虎揽胜官方微信公众号消息，揽胜运动二十周年版（TWENTY Edition）今日正式上市，限量发售 300 台，稀有的暴风橙车色只有 10 台，官方指导价 101.6 万元。 新车带有 TWENTY 纪念标识，前翼子板侧鳃黑色饰条上刻有 TWENTY 字样；配备 23 寸超大铝合金轮毂；座舱内采用 SV 同款运动性能座椅，搭配暴风雪锻碳工艺饰板，饰板上带有橙色 TWENTY EDITION 标识，海报可见全景天窗。海报展示橙红色金属车漆。 IT之家注意到，此前该车已经在海外上市，除了这些特别的装饰，这款车还配备了多项高级配置，包括前排座椅的加热、通风和按摩"
+  },
+  {
+   "title": "FIST 车队回应 9 月 5 日 China GT 上海站事故处理结果：尊重并认可相关行政处理结论",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/729.htm",
+   "published": "2026-12-20T07:30:43+00:00",
+   "age_hours": 6.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 20 日消息，上海市体育局 12 月 18 日发布通报， 就 2026 年 9 月 5 日 China GT 上海站 GT3 组别比赛赛车碰撞起火事故公布处理结果 。通报称，该起事故导致 2 名车手受伤，造成较大不良社会影响。赛事承办单位上海擎速赛事策划有限公司被责令改正并处罚款 50 万元。 IT之家注意到，FIST_Auto 车队官方微博今日发布了《关于 2026 年 9 月 5 日 China GT 上海站事故处理结果的声明》。 关于 2026 年 9 月 5 日 China GT 上海站事故处理结果的声明 我方已获悉上海市体育局关于 2026 年 9 月 5 日 C"
+  },
+  {
+   "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
+   "source": "爱范儿",
+   "link": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-20T03:11:08+00:00",
+   "age_hours": 10.3,
+   "score": 6.5,
+   "summary": "数学进入了一个新纪元。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+   "published": "2026-12-19T21:26:42+00:00",
+   "age_hours": 16.1,
+   "score": 6.5,
+   "summary": "NYC passed a separate ban on December 12."
+  },
+  {
+   "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+   "published": "2026-12-19T18:00:00+00:00",
+   "age_hours": 19.5,
+   "score": 6.5,
+   "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store."
+  },
+  {
+   "title": "SpaceX 有望明年 1 月首次从佛州发射星舰，已完成超级重型助推器推进剂加注",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/725.htm",
+   "published": "2026-12-20T07:12:25+00:00",
+   "age_hours": 6.3,
+   "score": 6.0,
+   "summary": "IT之家 12 月 20 日消息，SpaceX 朝着首次从美国佛罗里达州发射星舰巨型火箭的目标又迈进了一步。 当地时间周五（12 月 18 日），SpaceX 在美国宇航局（NASA）位于佛罗里达州太空海岸的肯尼迪航天中心（KSC）39A 号发射台，为一枚星舰超级重型助推器（Super Heavy）进行了推进剂加注。 在此次测试中，SpaceX 向超级重型助推器的贮箱内注入了超低温液氧和液态甲烷。此次测试是星舰首次从肯尼迪航天中心发射前的准备工作之一，这次发射预计将于明年 1 月进行。 星舰由超级重型助推器和同样名为“星舰”（Starship，简称 Ship）的上面级飞船组成，两者的设计目标均"
+  },
+  {
+   "title": "英伟达董事会称恢复黄仁勋职务是因为“别无选择”，符合公司和股东最大利益",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/715.htm",
+   "published": "2026-12-20T06:49:19+00:00",
+   "age_hours": 6.7,
+   "score": 6.0,
+   "summary": "IT之家 12 月 20 日消息，据中国侨网今日报道，英伟达董事会称， 恢复黄仁勋职务是因为“别无选择” ，符合公司和股东最大利益。 英伟达近日致信美国新泽西州民主党参议员布克，说明恢复黄仁勋首席执行官职务是基于现实考量， 公司没有明确接替人选 ，董事会担忧缺少黄仁勋将损害企业发展前景。 据IT之家此前报道，英伟达官方在 11 月 23 日宣布， 公司董事会已一致投票决定，即日起恢复黄仁勋的总裁、首席执行官及董事职务 。本月，英伟达在一份文件中宣布， 黄仁勋的年度基本工资将降至 1 美元 （IT之家注：现汇率约合 6.7 元人民币） ，并且在 2028 财年结束前，不再领取任何额外的现金激励或"
+  },
+  {
+   "title": "我的 claude 还有救吗",
+   "source": "V2EX 热议",
+   "link": "https://www.v2ex.com/t/1266000",
+   "published": "2026-12-20T01:38:41+00:00",
+   "age_hours": 11.9,
+   "score": 6.0,
+   "summary": "V2EX 热议话题, 15 条回复"
+  },
+  {
+   "title": "Apple is building Siri AI agents to run on your device - 9to5Mac",
+   "source": "Google News Tech",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hRnd6cWFtRHN6YTNEWUlOR2taZW5TTHZCa29kd2djeVJPdEdxUmY5WUdxSmRyNUxmRkhnMVdxVU1fT0lFZXhKbXl1dDg0eDZ5RjAtYnQ5TlRCem9xRFNsXzk5bm83cm5VZS1Cb1RZZw?oc=5",
+   "published": "2026-12-19T22:11:00+00:00",
+   "age_hours": 15.3,
+   "score": 6.0,
+   "summary": "Apple is building Siri AI agents to run on your device 9to5Mac Apple could finally turn Siri into an on-device AI agent that handles chores privately Digital Trends Apple is hiring engineers to build Siri agents that run on the device Gagadget.com Apple's Siri Team Recruits Talent as Next-Generation"
+  },
+  {
+   "title": "NVIDIA may release the GeForce RTX 6090 and GeForce RTX 6080 in February 2027. - GameGPU",
+   "source": "Google News Tech",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc2ROTTdVRWFtUlVFQ0RRUHJXTHZWX3Z4dk95bEJXdFp6RzBRYkI3Yk0xNjI3X20zVGRiLU45TnBrSkFRSENPd0FjTTVEN0NhVWFFbEFLNThzcUE0N1ZEVTRxU0loNk1jMEdnanRXSi1wakVwU0tKTUMyenl3UmFfakhPWi00bTJPaC1RS2dkV2FMM3BDWVlFUU81SGJmejBsUllncGY5X0ZIcmtZWDg1TlJmYjQ?oc=5",
+   "published": "2026-12-19T17:56:07+00:00",
+   "age_hours": 19.6,
+   "score": 6.0,
+   "summary": "NVIDIA may release the GeForce RTX 6090 and GeForce RTX 6080 in February 2027. GameGPU ASUS Promises \"Next-Generation Graphics Cards\" for CES 2027 TechPowerUp ASUS confirms \"next-generation graphics cards\" for CES 2027 ROG event VideoCardz.com ASUS Republic of Gamers Announces Explore the ROG Lab Vi"
+  },
+  {
+   "title": "The security nightmare hiding inside OpenAI's Skydive - Axios",
+   "source": "Google News Tech",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMkRTSlZqc21DdGRxWjBLbHFNY2hTd3Q1ZkhBMUpRTHFjLTJoQXFqeW1ZUEQwc1E5Wk1NTXlLeFdqbVExZkptNkE2ZHNFR0FucGN1bEZjc3FNcTZPMXk0UGdMb09TWXk0Z0UxS3JpTGF2YjB6?oc=5",
+   "published": "2026-12-19T15:34:00+00:00",
+   "age_hours": 22.0,
+   "score": 6.0,
+   "summary": "The security nightmare hiding inside OpenAI's Skydive Axios Meet Skydive OpenAI I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up WIRED Will We Just Tell Our Computers What to Do? New York Magazine Sam Altman Says Skydive Is the Next iPhone. I Tried It, and It's More Like the iPho"
+  },
+  {
+   "title": "比亚迪杨冬生：预判在 2028 年 L3 能上路",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/821.htm",
+   "published": "2026-12-20T12:57:32+00:00",
+   "age_hours": 0.6,
+   "score": 5.0,
+   "summary": "IT之家 12 月 20 日消息，12 月 18 日，在 2026 地平线技术生态大会上，比亚迪集团高级副总裁、汽车新技术研究院院长杨冬生与地平线创始人兼 CEO 余凯对话。 双方谈到 L3 级自动驾驶，杨冬生表示，L3 它不光是一个技术（问题），它还有很多法规。 L3 出台你上路，车辆要有公告。 我们预判是在 28 年，L3 能够上路 。 为什么我们这样预判？它技术成熟，那像我们也好，行业的主流的这个技术路线好，大家可能是在 27 年在技术上已经做好了准备。 但为什么是 28 年呢？因为国家的法律法规 。 比亚迪深度参加了国内法律法规的一些制定，像工信部的关于自动驾驶产品的准入，产品的法规就"
+  },
+  {
+   "title": "银昕推出 4 口 USB-C 10Gbps 扩展卡 ECU08，可选支持 PD 3.0 版本",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/819.htm",
+   "published": "2026-12-20T12:35:50+00:00",
+   "age_hours": 0.9,
+   "score": 5.0,
+   "summary": "IT之家 12 月 20 日消息，SilverStone（银欣 / 银昕）近日推出了 PCIe AIC 新品 ECU08。这款扩展卡基于祥硕 ASM3142 芯片， 可将上行的 PCIe Gen3 \"×4\" 转换为 4 个 USB-C 10Gbps 下行接口 （不支持 DisplayPort Alt）。 IT之家注： 从 PCB 上的芯片来看， 该卡配备 1 颗 ASM3142 、 2 颗 VL822 。 ASM3142 上行只有 PCIe Gen3 ×2，下行只有 2 个 USB 10Gbps。这两个 USB 10Gbps 需通过 VL822 分别一分二为一对 USB 10Gbps，才能得到"
+  }
+ ]
+}

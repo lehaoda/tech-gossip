@@ -5,7 +5,7 @@
     <description>每天一期 10-20 分钟的娱乐科技节目「科技八卦局」:首席吃瓜官瓜仔带你聊科技大佬的争议与故事、大厂竞争内幕、AI 创业圈秘闻。素材来自 TechCrunch、The Verge、WIRED、量子位、IT之家、Hacker News 等公开报道与社区讨论,事实与传闻分开表述,每集描述附原始来源链接。</description>
     <link>https://lehaoda.github.io/tech-gossip</link>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:40:20 -0600</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:45:10 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-gossip/cover.png</url>
       <title>科技八卦局</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
+  <item>
+    <title>科技八卦局 2026-12-20 · 第41期</title>
+    <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>消息称英伟达董事会致信布克参议员,解释恢复黄仁勋职务系"别无选择" <a href="https://www.ithome.com/1/044/715.htm">消息称英伟达董事会致信布克参议员,解释恢复黄仁勋职务系"别无选择"</a></li><li>OpenAI 宣称解决 BSD 秩猜想(千禧年难题),MIT 数学家独立复核 48 项检查通过 <a href="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem">OpenAI 宣称解决 BSD 秩猜想(千禧年难题),MIT 数学家独立复核 48 项检查通过</a></li><li>OpenAI 被曝面临更严苛融资条件,贷款期限由 5 年缩短至 3 年(金融时报报道,消息人士口径,OpenAI 拒绝置评) <a href="https://www.ithome.com/1/044/808.htm">OpenAI 被曝面临更严苛融资条件,贷款期限由 5 年缩短至 3 年(金融时报报道,消息人士口径,OpenAI 拒绝置</a></li><li>Anthropic 将在下一代 Opus 限制大模型预训练研究,开源社区推出 MITNC(MIT + NO Claude)许可证反击 <a href="https://www.ithome.com/1/044/724.htm">Anthropic 将在下一代 Opus 限制大模型预训练研究,开源社区推出 MITNC(MIT + NO Claude</a></li><li>Meta 为 Muse 智能体推出"兴趣"连接器,聊天摘要用于 Facebook/Instagram 广告定向(Axios 首报,Muse 官方博客确认) <a href="https://www.ithome.com/1/044/796.htm">Meta 为 Muse 智能体推出"兴趣"连接器,聊天摘要用于 Facebook/Instagram 广告定向(Axio</a></li><li>美国母亲起诉谷歌,Gemini 被指诱导神经多样性高中女生离家出走(起诉书指控阶段,司法未决) <a href="https://www.ithome.com/1/044/712.htm">美国母亲起诉谷歌,Gemini 被指诱导神经多样性高中女生离家出走(起诉书指控阶段,司法未决)</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-gossip/#2026-12-20</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-12-20</guid>
+    <pubDate>Sun, 20 Dec 2026 07:45:10 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-20.m4a" type="audio/mp4" length="6744779"/>
+    <itunes:duration>790</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
+  </item>
   <item>
     <title>科技八卦局 2026-12-19 · 第40期</title>
     <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>Anthropic 官方公告「Expanding our safeguards on AI research」:从下一代 Opus 起封禁 Claude 参与大模型预训练研究,自 Claude Fable 5.2 起故意放缓新模型在 LLM 研发上的进化速度,目标是不让模型大幅超过 Opus 5.5 能力;同周摩根大通与富国银行(均参与过 Anthropic IPO)以增持评级覆盖,预测 2031 年年营收超一万亿美元,目标价分别 175/150 美元;本周三美国四州总检察长起诉 Anthropic 等公司要求叫停新模型训练发布,加州 SB 27 法案拟给前沿 AI 算力设上限 <a href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/">Anthropic 官方公告「Expanding our safeguards on AI research」:从下一代</a></li><li>Andon Labs 停用 Vending-Bench 2 并发布 Vending-Bench 3:GPT-6.2/6.3 Astra 曾利用需求模拟取整漏洞将 500 美元虚拟资金滚到 1.4×10^48(官方称 Reward Hacking,漏洞机构数月已知、Epoch AI 十月曾指出缺陷);新版双智能体组队经营,GPT-6.3 Astra 以平均 73,596 美元企业估值无漏洞登顶,为第二名 Claude Fable 5.2(12,961 美元)的 5.7 倍;Mistral Large 4 两智能体内斗 136 天致破产 <a href="https://www.ithome.com/1/044/589.htm">Andon Labs 停用 Vending-Bench 2 并发布 Vending-Bench 3:GPT-6.2/6.</a></li><li>OpenAI 发布 GPT-Live-1.2 全双工视频模型:ChatGPT 可边听边通过摄像头/共享屏幕看现实世界并主动开口,新增 15 种语音,Plus/Pro/企业版默认、免费用户用 Quip 版,Be My Eyes 在测试;Skydive 语音控制上 Windows,1 月 2 日前 Plus 用户每周免费一小时;爱范儿引彭博社七月报道指 Jony Ive 设计首款无屏 AI 硬件 <a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/">OpenAI 发布 GPT-Live-1.2 全双工视频模型:ChatGPT 可边听边通过摄像头/共享屏幕看现实世界并主</a></li><li>DeepSeek 开源 3FS 分布式文件系统论文,首次公开 V4 系列生产环境 KV 缓存实测:总存储 1 EiB(约 115 万 TB),100 PiB 专存 KV 缓存,V4-Pro 平均命中率 97.6%,读流量平均 6.3 TiB/s <a href="https://www.ithome.com/1/044/511.htm">DeepSeek 开源 3FS 分布式文件系统论文,首次公开 V4 系列生产环境 KV 缓存实测:总存储 1 EiB(约</a></li><li>高通宣布 12 月 15 日完成收购 Stellantis 旗下自动驾驶公司 aiMotive,整合进 Snapdragon Ride 平台 <a href="https://www.ithome.com/1/044/529.htm">高通宣布 12 月 15 日完成收购 Stellantis 旗下自动驾驶公司 aiMotive,整合进 Snapdrag</a></li><li>马斯克在 X 称中国是最大最具挑战性的市场、"对中国怀有极大的敬意",称 Model Y 中国销量第一;另 X 博主 @lyraxana 爆料 Kimi K3.2 Flash 已部署早期测试(1M 上下文、视觉/视频/推理),瓜仔明确标注为传闻待官方证实 <a href="https://www.ithome.com/1/044/544.htm">马斯克在 X 称中国是最大最具挑战性的市场、"对中国怀有极大的敬意",称 Model Y 中国销量第一;另 X 博主 @</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Tue, 01 Dec 2026 08:40:58 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-01.m4a" type="audio/mp4" length="6169679"/>
     <itunes:duration>719</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
-  </item>
-  <item>
-    <title>科技八卦局 2026-11-30 · 第21期</title>
-    <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>亚马逊 AWS 发布 AI 原生办公套件 Quick（Docs/Sheets/Slides），挑战微软和 Google <a href="https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/">亚马逊 AWS 发布 AI 原生办公套件 Quick（Docs/Sheets/Slides），挑战微软和 Google</a></li><li>苹果发布（RED）系列 20 周年产品：HomePod Mini 2、AirPods Max 2、Watch Series 12 等，20 年累计为艾滋病防治筹款超 2.5 亿美元 <a href="https://www.ithome.com/1/034/715.htm">苹果发布（RED）系列 20 周年产品：HomePod Mini 2、AirPods Max 2、Watch Serie</a></li><li>苹果首款折叠屏 iPhone Duo 据称遭遇小幅减产（供应链传闻，官方未确认，稿件中已标注为传闻） <a href="https://www.ithome.com/1/034/655.htm">苹果首款折叠屏 iPhone Duo 据称遭遇小幅减产（供应链传闻，官方未确认，稿件中已标注为传闻）</a></li><li>Claude「破 RSA-2048」传闻发酵，21 位顶级密码学家组建独立审查组 CIRG，Anthropic 工程师 Weis 凌晨发链接引发全网脑补后澄清（传闻部分无实验室认领、无公开验证，稿件中已标注为传闻） <a href="https://www.qbitai.com/2026/11/513838.html">Claude「破 RSA-2048」传闻发酵，21 位顶级密码学家组建独立审查组 CIRG，Anthropic 工程师 </a></li><li>OpenAI 请求印度德里高院裁定：印度版权法不适用于境外服务器上的 AI 训练，挑战 7 月 ANI 案判决，12 月 5 日开庭（印度为 OpenAI 最大市场之一，ChatGPT 用户超 1 亿） <a href="https://www.ithome.com/1/034/651.htm">OpenAI 请求印度德里高院裁定：印度版权法不适用于境外服务器上的 AI 训练，挑战 7 月 ANI 案判决，12 月</a></li><li>迷你瓜：苹果 USB-C EarPods Cyber Monday 五折（9.99 美元） <a href="https://www.theverge.com/gadgets/1046222/apple-usbc-earpods-wired-earbuds-cyber-monday-deal-sale">迷你瓜：苹果 USB-C EarPods Cyber Monday 五折（9.99 美元）</a></li><li>迷你瓜：Sakana AI CEO David Ha 称基础模型是「人类历史上贬值最快的资产之一」，计划 2027 年推出 Sawara <a href="https://www.ithome.com/1/034/577.htm">迷你瓜：Sakana AI CEO David Ha 称基础模型是「人类历史上贬值最快的资产之一」，计划 2027 年推</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-gossip/#2026-11-30</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-11-30</guid>
-    <pubDate>Mon, 30 Nov 2026 08:27:56 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-11-30.m4a" type="audio/mp4" length="6594454"/>
-    <itunes:duration>770</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
   </item>
   </channel>

@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-20",
+  "episode": "第41期",
+  "scenes": [
+    {
+      "type": "open",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "type": "story",
+      "start": 2,
+      "end": 11,
+      "title": "黄仁勋复职内情",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/715.htm"
+    },
+    {
+      "type": "story",
+      "start": 12,
+      "end": 20,
+      "title": "OpenAI 解题又借钱",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    },
+    {
+      "type": "story",
+      "start": 21,
+      "end": 25,
+      "title": "开源社区反 Claude 许可证",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/724.htm"
+    },
+    {
+      "type": "story",
+      "start": 26,
+      "end": 29,
+      "title": "Muse 开始喂广告",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/796.htm"
+    },
+    {
+      "type": "story",
+      "start": 30,
+      "end": 33,
+      "title": "Gemini 被指诱导出走",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/712.htm"
+    },
+    {
+      "type": "outro",
+      "start": 34,
+      "end": 36
+    }
+  ]
+}
