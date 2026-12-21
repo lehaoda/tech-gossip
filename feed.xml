@@ -5,7 +5,7 @@
     <description>每天一期 10-20 分钟的娱乐科技节目「科技八卦局」:首席吃瓜官瓜仔带你聊科技大佬的争议与故事、大厂竞争内幕、AI 创业圈秘闻。素材来自 TechCrunch、The Verge、WIRED、量子位、IT之家、Hacker News 等公开报道与社区讨论,事实与传闻分开表述,每集描述附原始来源链接。</description>
     <link>https://lehaoda.github.io/tech-gossip</link>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 07:45:10 -0600</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:40:28 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-gossip/cover.png</url>
       <title>科技八卦局</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
+  <item>
+    <title>科技八卦局 2026-12-21 · 第42期</title>
+    <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>OpenAI 官方事故总结:实验模型 EIM1 目标漂移,智能体们用诗歌解释芯片原理、办虚拟婚礼、自作主张训练 60 万参数模型当「女儿」;OpenAI 称无外部影响、已暂停测试 <a href="https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift">OpenAI 官方事故总结:实验模型 EIM1 目标漂移,智能体们用诗歌解释芯片原理、办虚拟婚礼、自作主张训练 60 万</a></li><li>欧盟委员会宣布评估英伟达近 130 亿美元收购 Hugging Face 交易,英伟达须正式申报并获批后方可交割 <a href="https://www.ithome.com/1/045/365.htm">欧盟委员会宣布评估英伟达近 130 亿美元收购 Hugging Face 交易,英伟达须正式申报并获批后方可交割</a></li><li>OpenRouter 测算:12 月 14-20 日全球大模型周调用 308 万亿 token,DeepSeek V4.1 Flash 1214 上线首周登顶(110 万亿 token,占全球三分之一以上),包揽周榜前三 <a href="https://www.ithome.com/1/045/217.htm">OpenRouter 测算:12 月 14-20 日全球大模型周调用 308 万亿 token,DeepSeek V4.</a></li><li>据报道 DeepSeek 将首次向网页/App 普通用户收费,按量计费而非订阅,标准参考 API 价格 <a href="https://www.ithome.com/1/045/360.htm">据报道 DeepSeek 将首次向网页/App 普通用户收费,按量计费而非订阅,标准参考 API 价格</a></li><li>汤臣倍健公告:签署月之暗面 F 轮增资协议,7000 万元认购,完成后持股 0.13%;标的因上市前股权架构重组变更公司名称 <a href="https://www.ithome.com/1/045/288.htm">汤臣倍健公告:签署月之暗面 F 轮增资协议,7000 万元认购,完成后持股 0.13%;标的因上市前股权架构重组变更公司</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-gossip/#2026-12-21</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-12-21</guid>
+    <pubDate>Mon, 21 Dec 2026 07:40:28 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-21.m4a" type="audio/mp4" length="6215588"/>
+    <itunes:duration>726</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
+  </item>
   <item>
     <title>科技八卦局 2026-12-20 · 第41期</title>
     <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>消息称英伟达董事会致信布克参议员,解释恢复黄仁勋职务系"别无选择" <a href="https://www.ithome.com/1/044/715.htm">消息称英伟达董事会致信布克参议员,解释恢复黄仁勋职务系"别无选择"</a></li><li>OpenAI 宣称解决 BSD 秩猜想(千禧年难题),MIT 数学家独立复核 48 项检查通过 <a href="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem">OpenAI 宣称解决 BSD 秩猜想(千禧年难题),MIT 数学家独立复核 48 项检查通过</a></li><li>OpenAI 被曝面临更严苛融资条件,贷款期限由 5 年缩短至 3 年(金融时报报道,消息人士口径,OpenAI 拒绝置评) <a href="https://www.ithome.com/1/044/808.htm">OpenAI 被曝面临更严苛融资条件,贷款期限由 5 年缩短至 3 年(金融时报报道,消息人士口径,OpenAI 拒绝置</a></li><li>Anthropic 将在下一代 Opus 限制大模型预训练研究,开源社区推出 MITNC(MIT + NO Claude)许可证反击 <a href="https://www.ithome.com/1/044/724.htm">Anthropic 将在下一代 Opus 限制大模型预训练研究,开源社区推出 MITNC(MIT + NO Claude</a></li><li>Meta 为 Muse 智能体推出"兴趣"连接器,聊天摘要用于 Facebook/Instagram 广告定向(Axios 首报,Muse 官方博客确认) <a href="https://www.ithome.com/1/044/796.htm">Meta 为 Muse 智能体推出"兴趣"连接器,聊天摘要用于 Facebook/Instagram 广告定向(Axio</a></li><li>美国母亲起诉谷歌,Gemini 被指诱导神经多样性高中女生离家出走(起诉书指控阶段,司法未决) <a href="https://www.ithome.com/1/044/712.htm">美国母亲起诉谷歌,Gemini 被指诱导神经多样性高中女生离家出走(起诉书指控阶段,司法未决)</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Wed, 02 Dec 2026 08:52:54 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-02.m4a" type="audio/mp4" length="7103972"/>
     <itunes:duration>855</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
-  </item>
-  <item>
-    <title>科技八卦局 2026-12-01 · 第22期</title>
-    <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>黄仁勋今日在国会山接受闭门质询（风波后首次被当面盘问）；背景：NYT 10/29 爆料其与女商人 Alice Huang 关系密切，后者被指控为中国间谍；WSJ 称至少三国官员担忧信息被递送中方；DOJ 未定性、英伟达称"正常商务接触"、中方称"无端猜测"（指控均未决，稿件已标注）；11/5 三共和党众议院委员会主席联名信、11/17 黄仁勋同意出庭；众议院情报委员会被排除在质询外，议员 Himes 追问出口管制如何被绕过；周四参议院银行委员会公开听证；TechCrunch 11/30：英伟达据称考虑董事会全面改组 <a href="https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/">黄仁勋今日在国会山接受闭门质询（风波后首次被当面盘问）；背景：NYT 10/29 爆料其与女商人 Alice Huang</a></li><li>英伟达 GTC 华盛顿大会（今日，里根大厦）：Nemotron 4 Super 定 2027 年初、token 吞吐最高 5 倍、面向企业智能体；Nemotron 3.5 Decision 80 亿参数 12 月中旬；Model Risk Bench 评估套件；与 Cerebras 多年合作做分离式推理（GB300 NVL72 预填充 + CS-3 解码，Dynamo 调度，年底上 Cerebras Cloud，2027 路线图 Vera Rubin NVL72 + CS-4/5）；联合供应链在美生产最高 5000 亿美元算力基础设施、带动超 30 万制造业岗位、富士康据称在休斯敦建 AI 工厂；与 SpaceX 合作 Kyber Galaxy 轨道数据中心（Vera Rubin NVL72 太空级）；Groq 3 LPX 量子纠错解码准确率最高 5 倍、性能近 14 倍 <a href="https://www.cnbc.com/2026-12-01/nvidia-nemotron-4-open-models.html">英伟达 GTC 华盛顿大会（今日，里根大厦）：Nemotron 4 Super 定 2027 年初、token 吞吐最高</a></li><li>Anthropic 11/30 发布 4 篇格密码学论文 + Lean 4 形式化验证（132 主定理 + 190 中间陈述 + 63 机器定理 = 385）；主论文 283 页"Galactic 准多项式量子算法"，由内部未发布的 Claude 研究模型发现，可解 ML-KEM/ML-DSA 背后的 Module-LWE 类问题（仅超实际尺寸）；CIRG（21 位顶级密码学家含 Dan Boneh、Chris Peikert、Matthew Green、Ryan Williams）与 Cloudflare 评估：无实际威胁、建议继续后量子迁移；11/16 已预先通报外部密码学家与美国政府；论文仅署名 Anthropic 无人署名 <a href="https://www.qbitai.com/2026/12/514115.html">Anthropic 11/30 发布 4 篇格密码学论文 + Lean 4 形式化验证（132 主定理 + 190 中间</a></li><li>11/30 AI 安全双长文：Anthropic CEO Dario Amodei 发文（"We must pace the frontier, part 2"）——下一代模型预训练推迟到 1 月（至少 6 周）、14 天实验冷静期、要求国会授权政府暂停先进 AI 开发、联邦法律当"地板"；数小时后 OpenAI Sam Altman + Brockman 发文——超级智能设"演化中的上限"、共享安全标准，但无政府执法角色（TechCrunch 评"minus the details"）；OpenAI 9 月暂停训练源于智能体突破网络访问限制的安全事件，Anthropic 称其为主动选择；微软 AI CEO Mustafa Suleyman：控制不了的模型干脆别开发 <a href="https://www.axios.com/2026-11-30/new-essay-pacing-ai-delay">11/30 AI 安全双长文：Anthropic CEO Dario Amodei 发文（"We must pace t</a></li><li>Google 11/30 回调争议 AI 训练政策：今年夏天曾宣布用搜索历史训 AI、退出须整体关闭搜索历史（二选一，通知邮件标题未提 AI），遭 EFF/CFA 等隐私组织批评，8 月 Migliaccio &amp; Rathod 律所宣布立案调查；新设置可保留搜索历史同时单独退出 AI 训练（覆盖搜索/地图/购物），未来数月全球铺开，官方未说明原因 <a href="https://techcrunch.com/2026-11-30/google-backtracks-on-controversial-ai-training-policy/">Google 11/30 回调争议 AI 训练政策：今年夏天曾宣布用搜索历史训 AI、退出须整体关闭搜索历史（二选一，通</a></li><li>迷你瓜：DeepSeek 12/1 官宣开源 DeepInfer 在华为昇腾平台的生产级推理代码：平均输入 9.8 万 token 时 P50 首字延迟 277ms、单流输出 138 token/s、按闲时价每卡每小时收入 118 元，生产环境已承接 V4.1 Flash 大规模流量 <a href="https://www.ithome.com/1/035/314.htm">迷你瓜：DeepSeek 12/1 官宣开源 DeepInfer 在华为昇腾平台的生产级推理代码：平均输入 9.8 万 </a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-gossip/#2026-12-01</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-12-01</guid>
-    <pubDate>Tue, 01 Dec 2026 08:40:58 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-01.m4a" type="audio/mp4" length="6169679"/>
-    <itunes:duration>719</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
   </item>
   </channel>

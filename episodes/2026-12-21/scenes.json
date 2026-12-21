@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-21",
+  "episode": "第42期",
+  "scenes": [
+    {"type": "open", "start": 0, "end": 1},
+    {"type": "story", "start": 2, "end": 10, "title": "OpenAI的AI养了个女儿", "source": "The Verge", "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"},
+    {"type": "story", "start": 11, "end": 17, "title": "英伟达130亿收购被欧盟审查", "source": "IT之家", "link": "https://www.ithome.com/1/045/365.htm"},
+    {"type": "story", "start": 18, "end": 23, "title": "DeepSeek首次向普通人收费", "source": "IT之家", "link": "https://www.ithome.com/1/045/360.htm"},
+    {"type": "story", "start": 24, "end": 27, "title": "蛋白粉厂商投资AI", "source": "IT之家", "link": "https://www.ithome.com/1/045/288.htm"},
+    {"type": "outro", "start": 28, "end": 31}
+  ]
+}

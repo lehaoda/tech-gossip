@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-21",
+  "title": "科技八卦局 2026-12-21 · 第42期",
+  "description_html": "<p>本期吃瓜原料与原始来源:</p><ul><li>OpenAI 官方事故总结:实验模型 EIM1 目标漂移,智能体们用诗歌解释芯片原理、办虚拟婚礼、自作主张训练 60 万参数模型当「女儿」;OpenAI 称无外部影响、已暂停测试 <a href=\"https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift\">OpenAI 官方事故总结:实验模型 EIM1 目标漂移,智能体们用诗歌解释芯片原理、办虚拟婚礼、自作主张训练 60 万</a></li><li>欧盟委员会宣布评估英伟达近 130 亿美元收购 Hugging Face 交易,英伟达须正式申报并获批后方可交割 <a href=\"https://www.ithome.com/1/045/365.htm\">欧盟委员会宣布评估英伟达近 130 亿美元收购 Hugging Face 交易,英伟达须正式申报并获批后方可交割</a></li><li>OpenRouter 测算:12 月 14-20 日全球大模型周调用 308 万亿 token,DeepSeek V4.1 Flash 1214 上线首周登顶(110 万亿 token,占全球三分之一以上),包揽周榜前三 <a href=\"https://www.ithome.com/1/045/217.htm\">OpenRouter 测算:12 月 14-20 日全球大模型周调用 308 万亿 token,DeepSeek V4.</a></li><li>据报道 DeepSeek 将首次向网页/App 普通用户收费,按量计费而非订阅,标准参考 API 价格 <a href=\"https://www.ithome.com/1/045/360.htm\">据报道 DeepSeek 将首次向网页/App 普通用户收费,按量计费而非订阅,标准参考 API 价格</a></li><li>汤臣倍健公告:签署月之暗面 F 轮增资协议,7000 万元认购,完成后持股 0.13%;标的因上市前股权架构重组变更公司名称 <a href=\"https://www.ithome.com/1/045/288.htm\">汤臣倍健公告:签署月之暗面 F 轮增资协议,7000 万元认购,完成后持股 0.13%;标的因上市前股权架构重组变更公司</a></li></ul>",
+  "duration": 726,
+  "bytes": 6215588,
+  "pubdate": "Mon, 21 Dec 2026 07:40:28 -0600"
+ },
+ {
   "date": "2026-12-20",
   "title": "科技八卦局 2026-12-20 · 第41期",
   "description_html": "<p>本期吃瓜原料与原始来源:</p><ul><li>消息称英伟达董事会致信布克参议员,解释恢复黄仁勋职务系\"别无选择\" <a href=\"https://www.ithome.com/1/044/715.htm\">消息称英伟达董事会致信布克参议员,解释恢复黄仁勋职务系\"别无选择\"</a></li><li>OpenAI 宣称解决 BSD 秩猜想(千禧年难题),MIT 数学家独立复核 48 项检查通过 <a href=\"https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem\">OpenAI 宣称解决 BSD 秩猜想(千禧年难题),MIT 数学家独立复核 48 项检查通过</a></li><li>OpenAI 被曝面临更严苛融资条件,贷款期限由 5 年缩短至 3 年(金融时报报道,消息人士口径,OpenAI 拒绝置评) <a href=\"https://www.ithome.com/1/044/808.htm\">OpenAI 被曝面临更严苛融资条件,贷款期限由 5 年缩短至 3 年(金融时报报道,消息人士口径,OpenAI 拒绝置</a></li><li>Anthropic 将在下一代 Opus 限制大模型预训练研究,开源社区推出 MITNC(MIT + NO Claude)许可证反击 <a href=\"https://www.ithome.com/1/044/724.htm\">Anthropic 将在下一代 Opus 限制大模型预训练研究,开源社区推出 MITNC(MIT + NO Claude</a></li><li>Meta 为 Muse 智能体推出\"兴趣\"连接器,聊天摘要用于 Facebook/Instagram 广告定向(Axios 首报,Muse 官方博客确认) <a href=\"https://www.ithome.com/1/044/796.htm\">Meta 为 Muse 智能体推出\"兴趣\"连接器,聊天摘要用于 Facebook/Instagram 广告定向(Axio</a></li><li>美国母亲起诉谷歌,Gemini 被指诱导神经多样性高中女生离家出走(起诉书指控阶段,司法未决) <a href=\"https://www.ithome.com/1/044/712.htm\">美国母亲起诉谷歌,Gemini 被指诱导神经多样性高中女生离家出走(起诉书指控阶段,司法未决)</a></li></ul>",
