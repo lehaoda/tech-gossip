@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-22",
+ "weekday": "星期二",
+ "window_hours": 24,
+ "fetched_at": "2026-12-22T13:31:13.382315+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found"
+ ],
+ "candidates": [
+  {
+   "title": "华为第三款阔直板手机来了，nova 17 View 命名确认",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/898.htm",
+   "published": "2026-12-22T10:39:42+00:00",
+   "age_hours": 2.9,
+   "score": 10.0,
+   "summary": "IT之家 12 月 22 日消息，今日，华为第三款阔直板手机外观泄露。爆料称新机有望采用三摄 + 长焦方案，并在 1 月上线。 IT之家注意到，时代少年团组合成员贺峻霖今日在微博分享了自己的自拍，直接曝光了新机小尾巴 —— nova 17 View 。 结合华为近期申请注册的“nova View”商标，以及首款阔直板手机 Pura X View 的命名来看，贺峻霖微博小尾巴机型 —— nova 17 View 就是即将发布的华为 nova 阔直板手机 。 关于这款新机何时发布以及具体的配置信息，华为官方暂未公布。IT之家将保持关注，并在第一时间带来新机最新情报。"
+  },
+  {
+   "title": "华为第三款阔直板将至：nova 新机外观预测图曝光，有望采用三摄 + 长焦方案",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/854.htm",
+   "published": "2026-12-22T09:56:23+00:00",
+   "age_hours": 3.6,
+   "score": 10.0,
+   "summary": "IT之家 12 月 22 日消息，国内男子演唱组合时代少年团成员宋亚轩最新路透显示，他换上了一款白色阔直板手机，外观延续家族式横向跑道镜组设计。结合该组合是华为 nova 系列代言人来看， 这款新机预计就是即将登场的华为 nova 系列阔直板手机 。 博主 @数码闲聊站 刚刚分享了这款阔直板手机的外观猜想图。结合路透图和过往爆料来看， 这款新机有望采用三摄 + 长焦方案 ，并在 1 月上线。 值得一提的是， 这也将是华为第三款阔直板手机 。 据IT之家此前报道，国家知识产权局商标局最新信息显示，华为技术有限公司近期申请注册了“nova View”商标，目前处于“等待实质审查”阶段，商品 / 服"
+  },
+  {
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "published": "2026-12-21T23:05:26+00:00",
+   "age_hours": 14.4,
+   "score": 10.0,
+   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Ch"
+  },
+  {
+   "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "published": "2026-12-21T16:42:11+00:00",
+   "age_hours": 20.8,
+   "score": 10.0,
+   "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous."
+  },
+  {
+   "title": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
+   "source": "爱范儿",
+   "link": "https://www.ifanr.com/1703418?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-22T00:12:36+00:00",
+   "age_hours": 13.3,
+   "score": 9.0,
+   "summary": "· OPPO Pad Mini 可原生运行 macOS，开源项目获 2.6K Star · Counterpoint：2026 年第三季度 Anthropic 用户月均营收约为 OpenAI 的 7 倍 · 汤臣倍健以 7000 万元认购月之暗面 F 轮股份 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "title": "Meta Muses can now talk to each other",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "published": "2026-12-22T10:41:22+00:00",
+   "age_hours": 2.8,
+   "score": 8.0,
+   "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange informatio"
+  },
+  {
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "source": "Hacker News (frontpage)",
+   "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "published": "2026-12-22T02:18:16+00:00",
+   "age_hours": 11.2,
+   "score": 8.0,
+   "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 836 # Comments: 410"
+  },
+  {
+   "title": "Anthropic 放缓 AI 研发承诺被批走过场，知情人士称暂停六周训练“毫无意义”",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/925.htm",
+   "published": "2026-12-22T12:10:45+00:00",
+   "age_hours": 1.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 22 日消息，据外媒 Axios 今天报道，12 名知情人士透露，尽管 Anthropic 承诺放缓前沿 AI 研发进度，但这家公司的实际研发速度并未因此变慢。 知情人士表示，Anthropic 此前高调承诺的推迟模型训练，很大程度上只是走过场。 Anthropic 仍在推进先进 AI 技术研究 ， 提升其下一代模型的能力 。 许多 AI 安全领域的专业人士担心，AI 很快就会跨越“递归自我改进”（IT之家注：RSI）的临界点，届时 AI 将能自主提升能力，Anthropic 正在开展的研究可能会加速这一时刻到来。一名知情人士甚至表示，暂停六周训练“毫无意义”。 AI 评估"
+  },
+  {
+   "title": "小米 REDMI 电视 A Pro 43 2027 发售：43 英寸 4K 165Hz，1499 元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/923.htm",
+   "published": "2026-12-22T12:04:31+00:00",
+   "age_hours": 1.4,
+   "score": 7.5,
+   "summary": "IT之家 12 月 22 日消息，小米旗下 REDMI 电视 A Pro 43 2027 现已在京东发售，首发价 1499 元。 京东 小米 REDMI 智能电视 A Pro 43 1499 元 直达链接 电商商品详情页显示，这款电视搭载了一块 43 英寸 4K 165Hz LCD 屏幕，亮度 200-300 尼特，配备 1.5GB RAM + 32GB 存储，搭载 5 核 A55 芯片，支持远场语音、Wi-Fi 6 连接，搭载双扬声器，采用小米澎湃 OS 4。音响功率 10W，拥有 2 个 HDMI 2.0 接口、2 个 USB-A 2.0 接口。 IT之家附完整商品详情页如下："
+  },
+  {
+   "title": "国补后到手价 1274.15 元起：小米 REDMI Note 18 标准版发布，8888mAh 大电池、7 英寸大屏",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/920.htm",
+   "published": "2026-12-22T11:54:48+00:00",
+   "age_hours": 1.6,
+   "score": 7.5,
+   "summary": "IT之家 12 月 22 日消息，小米 REDMI Note 18 标准版手机今日发布。该产品配备 8888mAh 金沙江电池、7 英寸 AMOLED 大屏，采用第四代骁龙 4 移动平台， 定价 1499 元起 ，国补后到手价 1274.15 元起。 京东 REDMI Note 18 国补后 1274.15 元起 直达链接 IT之家附该机各配置定价如下： 6GB+128GB 6GB+256GB 8GB+256GB 建议零售价 1499 元 1699 元 1899 元 国补到手价 1274.15 元 1444.15 元 1614.15 元 外观方面，REDMI Note 18 提供白色、黑色、天"
+  },
+  {
+   "title": "华为星芒年末促销：OSTA O1 Pro 新老用户均可获赠 66W 冰糖充电器，2027 年 2 月底截止",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/919.htm",
+   "published": "2026-12-22T11:53:09+00:00",
+   "age_hours": 1.6,
+   "score": 7.5,
+   "summary": "IT之家 12 月 22 日消息，华为星芒品牌总经理刘赫发文称，为了方便大家在年底出行旅游，华为特意为星芒用户准备了一份回馈礼。 2027 年 2 月 28 日 24:00 前购买 OSTA O1 Pro 的用户，均可领取 1 个华为冰糖全能充电器（Max 66W，白色，不含数据线）。不过，具体领取时间和路径预计于 2027 年 1 月确认。 刘赫同时提醒，前期首销用户的 6 个月积分赠送已陆续推送提醒短信，符合活动要求但未收到通知的用户可通过私信反馈。 OSTA O1 Pro 是华为全新子品牌“星芒”于 2026 年 11 月发布的首款鸿蒙 AI 手机，搭载麒麟 9030S 芯片与 Harm"
+  },
+  {
+   "title": "国补到手价 1529.15 元起：小米 REDMI Note 18 Pro 手机发布，天玑 7300e-Ultra 芯片",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/915.htm",
+   "published": "2026-12-22T11:37:56+00:00",
+   "age_hours": 1.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 22 日消息，小米今日发布 REDMI Note 18 Pro 手机。该手机采用 6.83 英寸 1.5K+120Hz OLED 直屏，配备联发科天玑 7300e-Ultra 处理器， 定价 1799 元起 ，即日起购买 256GB 以上配置可享 100 元春节特惠（截至 2027 年 2 月 20 日）。 京东 REDMI Note 18 Pro 国补后 1529.15 元起 直达链接 IT之家附该机各配置定价如下： 8GB+128GB 8GB+256GB 8GB+512GB 建议零售价 1799 元 2099 元 2599 元 春节特惠价 / 1999 元 2499 元"
+  },
+  {
+   "title": "小米 REDMI Note 18 Pro Max 手机发布：天玑 7550-Ultra 处理器、10080mAh 电池，国补 1784.15 元起",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/913.htm",
+   "published": "2026-12-22T11:31:09+00:00",
+   "age_hours": 2.0,
+   "score": 7.5,
+   "summary": "IT之家 12 月 22 日消息，在今晚的 REDMI Note 18 系列新品发布会上，小米 REDMI Note 18 Pro Max 手机正式发布。 新机搭载天玑 7550-Ultra 处理器、内置 10080mAh 大电池 ，国补到手价 1784.15 元起。 8GB+128GB：建议零售价 2099 元、国补到手价 1784.15 元； 8GB+256GB：建议零售价 2399 元、国补到手价 1954.15 元； 8GB+512GB：建议零售价 2899 元、国补到手价 2379.15 元。 据介绍， REDMI Note 18 Pro Max 配备 6.83 英寸超级阳光屏 ，A"
+  },
+  {
+   "title": "豆包工作接入 Kimi K3.2 Flash 模型，面向高频任务场景",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/910.htm",
+   "published": "2026-12-22T11:15:20+00:00",
+   "age_hours": 2.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 22 日消息，豆包工作今日宣布接入 Kimi 最新模型 Kimi K3.2 Flash。 据介绍，Kimi K3.2 Flash 面向高频任务场景， 在性能、速度和成本之间提供了均衡的选择 。豆包工作已在此前支持 DeepSeek V4.1 Flash、GLM-5.4、MiniMax M4、Seed 2.2 Turbo 等多款模型。 IT之家此前报道 ，月之暗面今日发布 Kimi 3.2 Flash 模型，这是月之暗面的首个 Flash 模型，拥有 100 万 tokens 上下文，原生支持图片和视频输入。 基准测试显示，K3.2 Flash 在代码、推理和 Agent 任"
+  },
+  {
+   "title": "腾讯混元发布 Hy World 3：一张图生成能自由探索、编辑的 3D 世界",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/892.htm",
+   "published": "2026-12-22T10:34:01+00:00",
+   "age_hours": 3.0,
+   "score": 7.5,
+   "summary": "IT之家 12 月 22 日消息，腾讯混元今日宣布推出 Hy World 3。输入一段文字、一张或多张参考图，或是一幅全景图， Hy World 3 就能生成可漫游 、 可编辑的三维世界 。 IT之家从腾讯官网获悉，Hy World 3 支持文字、单张或多张参考图片、全景图等输入，还能用 Agent 辅助拆分场景组件、替换 3D 资产。 在技术演示中，官方首先生成一张 8K 全景图，合成不同视角的画面。基于相机索引的旋转位置编码（RoPE）能够帮助模型识别此前见过的视角，即使相隔数百帧也能再次认出。模型仅需一次前向传播即可生成初始 3D 高斯场景，利用修复后的全景图对场景优化，减少模糊和重影。"
+  },
+  {
+   "title": "Claude Code 开发者称“软件奇点”已到来，Anthropic 几乎全部代码已由 AI 生成",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/889.htm",
+   "published": "2026-12-22T10:28:03+00:00",
+   "age_hours": 3.1,
+   "score": 7.5,
+   "summary": "IT之家 12 月 22 日消息，Anthropic 旗下 Claude Code 的创作者 Boris Cherny 提出，“软件奇点”（Software Singularity）已经到来。 他认为，软件开发已经进入一个新的阶段：AI 将想法转化为可运行软件的速度，已经快于人类决定下一步开发什么的速度。 Cherny 于当地时间 12 月 21 日在个人博客发文阐述了这一观点。他认为，这种变化并不要求机器的智能超越人类，只要 AI 能够以足够快的速度完成软件开发，人类的构思和决策能力就可能成为新的瓶颈。他还表示，这或许是更广泛的奇点正在形成的第一个迹象。 Cherny 将编程发展划分为三个阶"
+  },
+  {
+   "title": "腾讯首个金融 Personal Agent 将于 12 月底推出，名为 Rena 览财、面向个人投资者",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/884.htm",
+   "published": "2026-12-22T10:11:15+00:00",
+   "age_hours": 3.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 22 日消息，据蓝鲸新闻今天报道，腾讯金融科技 Agent 策略产品负责人杨春雪透露，腾讯首个金融 Personal Agent 将于 12 月底推出，产品名为 Rena 览财。 IT之家查询互联网公开资料获悉，Rena 览财曾在 10 月以金融 AI Agent 开放公测，此次正式发布的产品定位将升级为金融 Personal Agent， 并推出独立 App ， 主要面向个人投资者 ，帮助用户更高效地获取和理解金融信息。 杨春雪介绍道，Rena 览财将提供每日速读、公司一页纸、观察清单等功能，用户可以通过个性化播客获取与自身关注方向相关的市场信息，针对财报数据、公司业务变"
+  },
+  {
+   "title": "手游《三国志：王道天下》开启预下载：PC / 安卓 / 苹果 iOS / 华为鸿蒙四端同步互通、12 月 24 日公测",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/812.htm",
+   "published": "2026-12-22T09:14:50+00:00",
+   "age_hours": 4.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 22 日消息，由光荣特库摩授权、B站（上海宽娱数码）发行的 3D 沙盘战争策略手游《三国志：王道天下》现已开启预下载通道（鸿蒙版仅支持 HarmonyOS 5.0 及以上系统的设备），游戏将于 12 月 24 日 10 点开启公测。 据介绍，本作 支持四端同步互通， PC、安卓官服、iOS 官服、鸿蒙官服使用官服账号（即哔哩哔哩游戏账号或手机号）即可实现互通畅玩。 公开信息显示，《三国志：王道天下》采用 3D 建模重塑经典角色与九州大地图，并加入了可参与养成与跨赛季保留的主公系统。在传统同盟攻城与赛季博弈之外引入战前布阵、兵种克制、移速射程与地形站位等维度；大地图还设有寻访"
+  },
+  {
+   "title": "449 → 188 元：苹果 iPhone 斜挎挂绳京东自营新低，出游旅拍小神器",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/810.htm",
+   "published": "2026-12-22T09:13:46+00:00",
+   "age_hours": 4.3,
+   "score": 7.5,
+   "summary": "苹果去年推出的“斜挎挂绳”可安装在特定的 Apple 手机壳上，官方定价 479 元，今年已降至 449 元。 今日京东自营“港版行貨”叠加进口税后，实付 184.4~206.2 元即可入手： 京东 Apple 斜挎挂绳 杏啡色 港版行貨 税后 184.4 元 直达链接 京东 Apple 斜挎挂绳 绿色 港版行貨 税后 184.4 元 直达链接 京东 Apple 斜挎挂绳 浅蓝色 港版行貨 税后 206.2 元 直达链接 京东 Apple 斜挎挂绳 橙色 港版行貨 税后 206.2 元 直达链接 京东 Apple 斜挎挂绳 浅灰色 港版行貨 税后 206.2 元 直达链接 京东 Apple 斜"
+  },
+  {
+   "title": "黄仁勋复职英伟达 CEO 后首次接受专访：我对自己犯下的错误感到惭愧",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/806.htm",
+   "published": "2026-12-22T08:59:15+00:00",
+   "age_hours": 4.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 22 日消息，美国科技、AI 领域播客 No PriorsPod 今日放出了黄仁勋专访的前瞻预告， 这是黄仁勋复职英伟达 CEO 后首次接受专访 ，完整版节目将在当地时间 12 月 22 日上线。 IT之家注意到， 黄仁勋这次依旧是穿夹克出场 ，没有穿皮衣。他在视频中表示：“我深感谦卑。我曾在个人生活中犯下严重错误，我对妻子不忠， 我对自己的出轨行为感到羞愧 ，我伤害了妻子、家人，伤害了这个世界上我最爱的人。” “考虑到英伟达所处的地位， 我犯下错误的影响远超个人范畴 。结果是我伤害了公司、员工，伤害了那么多与我一起辛勤付出、共同建立这家公司的人。我还伤害了美国公众，那些一"
+  },
+  {
+   "title": "曝英特尔获中国客户 200 万颗 Crescent Island 芯片采购承诺：含字节跳动、阿里巴巴、腾讯等，2027 年二季度量产",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/805.htm",
+   "published": "2026-12-22T08:56:17+00:00",
+   "age_hours": 4.6,
+   "score": 7.5,
+   "summary": "IT之家 12 月 22 日消息，据路透社今日报道，字节跳动、阿里巴巴、腾讯等中国科技企业已承诺采购超过 200 万颗英特尔 Crescent Island 芯片。 按照目前报价计算，相关采购承诺总价值约为 160 亿至 220 亿美元 （IT之家注：现汇率约合 1,073.92 亿至 1,476.64 亿元人民币） 。不过，知情人士透露，这些采购承诺目前尚未全部转化为正式订单。 三名知情人士称，英特尔正在中国市场积极推广 Crescent Island 芯片，销售人员已与中国客户进行非公开会面，将其作为英伟达 RTX Pro 5500 的替代选择。英伟达此前因美国出口管制合规审查压力，暂停了"
+  },
+  {
+   "title": "CounterPoint：2026 年 Q3 全球智能手机 SoC 出货量同比降 22%，华为海思逆势大涨 48%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/780.htm",
+   "published": "2026-12-22T08:47:57+00:00",
+   "age_hours": 4.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 22 日消息，根据 Counterpoint Research 今日发布的《全球智能手机 SoC 出货量追踪报告》， 2026 年第三季度全球智能手机 SoC 出货量同比下降 22% ，创下连续三个季度的下滑态势。 报告称，2026 年全球市场仍面临压力，原因是内存价格持续上涨、零部件成本上升以及 OEM 厂商谨慎的库存管理所致。不过，这种影响在不同供应商或价格区间上并不一致。入门级和中端 SoC 承受了最大的压力，而高端细分市场则相对较为稳健。 不断上涨的存储成本和零部件成本正迫使智能手机厂商重新评估采购策略和产品组合。在利润率承压的背景下，厂商在生产量、芯片组采购以及新"
+  },
+  {
+   "title": "华为 Pura X View 阔直板手机最新销量曝光：逼近 150 万台，周增依旧超十万",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/803.htm",
+   "published": "2026-12-22T08:50:09+00:00",
+   "age_hours": 4.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 22 日消息，长期关注国内手机市场份额的博主 @RD观测 今日发文，曝光了华为旗舰手机 Pura X View 的最新销量情况 —— 截至 2026 W50（12 月 7 日-12 月 13 日）， 该机约 149.29 万台 ，已逼近 150 万台里程碑。 从该博主此前公布的数据来看，华为 Pura X View 依旧保持着周销超十万台的势头。另外，博主 @数码闲聊站 曾在 10 月透露， 该机为今年势头最猛的国产旗舰 ，实销均价 7000 元左右，其中约 30％用户来自苹果用户。 参考IT之家此前报道， 华为 Pura X View 于 9 月 9 日开启首销 ，搭载麒"
+  },
+  {
+   "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/518730.html",
+   "published": "2026-12-22T05:02:17+00:00",
+   "age_hours": 8.5,
+   "score": 7.5,
+   "summary": "奥特曼&达里奥专属小情歌笑拉了"
+  },
+  {
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "published": "2026-12-21T21:55:48+00:00",
+   "age_hours": 15.6,
+   "score": 7.5,
+   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+  },
+  {
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "published": "2026-12-21T21:35:40+00:00",
+   "age_hours": 15.9,
+   "score": 7.5,
+   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+  },
+  {
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "published": "2026-12-21T19:30:00+00:00",
+   "age_hours": 18.0,
+   "score": 7.5,
+   "summary": "Pricing will remain the same for both models."
+  },
+  {
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "published": "2026-12-21T18:13:37+00:00",
+   "age_hours": 19.3,
+   "score": 7.5,
+   "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete."
+  },
+  {
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "published": "2026-12-21T18:05:35+00:00",
+   "age_hours": 19.4,
+   "score": 7.5,
+   "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
+  },
+  {
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "published": "2026-12-21T14:34:10+00:00",
+   "age_hours": 23.0,
+   "score": 7.5,
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+  }
+ ]
+}

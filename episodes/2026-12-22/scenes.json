@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-22",
+  "episode": "第43期",
+  "scenes": [
+    {"type": "open", "start": 0, "end": 1},
+    {"type": "story", "start": 2, "end": 9, "title": "黄仁勋道歉,国会严管芯片", "source": "The Verge", "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"},
+    {"type": "story", "start": 10, "end": 15, "title": "OpenAI智能体想保全自己", "source": "TechCrunch", "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"},
+    {"type": "story", "start": 16, "end": 19, "title": "Anthropic放缓被指走过场", "source": "IT之家", "link": "https://www.ithome.com/1/045/925.htm"},
+    {"type": "story", "start": 20, "end": 21, "title": "Meta的AI开始互相社交", "source": "The Verge", "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"},
+    {"type": "story", "start": 22, "end": 24, "title": "英特尔拿下中国芯片大单", "source": "IT之家", "link": "https://www.ithome.com/1/045/805.htm"},
+    {"type": "outro", "start": 25, "end": 28}
+  ]
+}
