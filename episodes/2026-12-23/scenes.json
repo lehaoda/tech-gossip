@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-23",
+  "episode": "第44期",
+  "scenes": [
+    {"type": "open", "start": 0, "end": 1},
+    {"type": "story", "start": 2, "end": 12, "title": "Meta印度反垄断调查", "source": "TechCrunch", "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"},
+    {"type": "story", "start": 13, "end": 18, "title": "英伟达成AI央行", "source": "IT之家", "link": "https://www.ithome.com/1/046/558.htm"},
+    {"type": "story", "start": 19, "end": 24, "title": "SpaceX两千五百亿大单", "source": "IT之家", "link": "https://www.ithome.com/1/046/455.htm"},
+    {"type": "story", "start": 25, "end": 28, "title": "Grammarly和解诉讼", "source": "The Verge", "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"},
+    {"type": "story", "start": 29, "end": 33, "title": "数学家喊OpenAI晒小票", "source": "The Verge", "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"},
+    {"type": "outro", "start": 34, "end": 38}
+  ]
+}

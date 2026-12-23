@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-23",
+ "weekday": "星期三",
+ "window_hours": 24,
+ "fetched_at": "2026-12-23T13:30:38.187971+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found"
+ ],
+ "candidates": [
+  {
+   "title": "英伟达今年投资至少 700 亿美元：被称“AI 央行”，参与 148 轮融资",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/558.htm",
+   "published": "2026-12-23T12:09:08+00:00",
+   "age_hours": 1.4,
+   "score": 10.0,
+   "summary": "IT之家 12 月 23 日消息，据 CNBC 报道，英伟达在 2026 年大幅强化了其投资策略，不仅为人工智能基础设施项目提供财务担保，还在 2026 年投入了至少 700 亿美元 （IT之家注：现汇率约合 4,698.68 亿元人民币） ，主要投向处于 AI 热潮中的企业。这一系列举措巩固了英伟达作为行业芯片供应商及核心融资引擎的地位， 使其获得了“AI 央行”的称号 。 Dealroom 数据显示，2026 年英伟达参与了 148 轮企业融资，较 2025 年的 97 轮大幅增长。根据英伟达 12 月 9 日提交的文件（Form 10-Q），在 2027 财年前九个月（2026 年 1 "
+  },
+  {
+   "title": "Meta 遭印度反垄断调查：涉嫌屏蔽竞争对手 AI 智能体，WhatsApp 在当地拥有超 5 亿用户",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/365.htm",
+   "published": "2026-12-23T08:38:28+00:00",
+   "age_hours": 4.9,
+   "score": 10.0,
+   "summary": "IT之家 12 月 23 日消息，据路透社 12 月 22 日报道，印度竞争委员会（CCI）正审查 Meta 涉嫌滥用市场支配地位一事，争议焦点是该公司禁止第三方 AI 智能体通过 WhatsApp 向用户提供服务。 印度非营利组织 Together We Fight Society 于 12 月 19 日向 CCI 提交了一份机密文件，指控 Meta 利用 WhatsApp 的市场优势限制竞争，并申请监管机构在调查期间发布临时命令，解除对第三方 AI 智能体的封禁。 这场争议涉及 WhatsApp 这一重要用户入口。个人 AI 智能体与传统聊天机器人不同，能够代表用户执行任务，例如购物、预订"
+  },
+  {
+   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "published": "2026-12-22T13:33:18+00:00",
+   "age_hours": 24.0,
+   "score": 10.0,
+   "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
+  },
+  {
+   "title": "The year wearables got creepy",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
+   "published": "2026-12-23T13:00:00+00:00",
+   "age_hours": 0.5,
+   "score": 9.5,
+   "summary": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when The New York Times reported that Meta was mulling adding facial recognition to i"
+  },
+  {
+   "title": "Tell HN: Claude Is Stopping My Everything",
+   "source": "Hacker News (frontpage)",
+   "link": "https://news.ycombinator.com/item?id=51019938",
+   "published": "2026-12-23T08:07:08+00:00",
+   "age_hours": 5.4,
+   "score": 9.5,
+   "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier. I have a protocol that I've developed. I have a board that I've developed. Claude will no long"
+  },
+  {
+   "title": "Meta is glasslighting me on smart glasses privacy",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+   "published": "2026-12-23T12:30:00+00:00",
+   "age_hours": 1.0,
+   "score": 8.0,
+   "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hid"
+  },
+  {
+   "title": "华为提醒随行 WiFi 5 eSIM 用户：中国移动物联卡实名认证入口今日 21:40 起关闭，未实名卡将无法激活",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/570.htm",
+   "published": "2026-12-23T13:16:56+00:00",
+   "age_hours": 0.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 23 日消息，华为智慧生活官方账户今晚发文，如正在使用华为随行 WiFi 5 eSIM，如下紧急通知，请重点阅读。 接中国移动临时通知， 中国移动物联卡实名认证入口于 2026 年 12 月 23 日 21:40 起关闭，未实名卡将无法激活使用 。 一、以下情况不受影响，仍可正常使用 已完成内置中国移动物联网卡实名认证的用户，可正常使用。 内置中国联通物联卡暂不受此政策影响。 二、未完成内置中国移动物联网卡实名认证的用户，请于 2026 年 12 月 23 日 21:40 前按以下步骤尽快处理 进入微信搜索小程序《中移物联卡实名登记》，点击“立即办理”。 输入手机号，获取验"
+  },
+  {
+   "title": "荣耀阔折叠手机将至，音乐 App 发布新版本提前完成适配优化",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/564.htm",
+   "published": "2026-12-23T12:46:04+00:00",
+   "age_hours": 0.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 23 日消息，今年 11 月，荣耀阔折叠手机已正式官宣， 并计划 2027 年 3 月亮相 。荣耀 CEO 李健透露该机“完全没有什么折痕”。荣耀产品线总裁方飞则表示，真机已经有了。 目前荣耀音乐 App 已发布 3.11.30 版本升级， 提前完成了针对阔折叠手机的适配优化 。这意味着，荣耀自家的应用已启动针对新屏幕比例的适配，待新机正式发布时，第一方应用会有更好的显示效果。 IT之家已在第一时间提取了该版本荣耀音乐的安装包，并在其他品牌的阔折叠手机上进行了实测。结果显示， App 内的播放、搜索、歌单等页面均已完成新比例的适配 。 最新爆料显示，荣耀的这款阔折叠手机将搭"
+  },
+  {
+   "title": "为苹果芯片 Mac 适配 Linux：开源项目 Aurora Silicon 测试版发布，支持 M1-M6",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/553.htm",
+   "published": "2026-12-23T11:49:24+00:00",
+   "age_hours": 1.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 23 日消息，据外媒 Phoronix 昨天报道，为 Apple Silicon Mac 移植 Linux 的项目 Aurora Silicon 现已迎来 Beta 测试版本， 可为 M1-M6 芯片的苹果 Mac 计算机带来 Linux 原生支持 。 作为参考，Linux 内核主线仅对苹果 M1、M2 芯片提供较为完善的支持，开源社区较为知名的项目 Asahi Linux 适配到 M3，而 Aurora Silicon 在 AI 编程的帮助下，已初步实现 M5、M6 的支持。 该项目采用自行开发的 Vulkan 和 OpenGL 图形驱动，支持运行 x86 架构应用程序，"
+  },
+  {
+   "title": "前理想“智驾一号位”郎咸朋已加盟？新石器回应：不予置评",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/464.htm",
+   "published": "2026-12-23T10:44:03+00:00",
+   "age_hours": 2.8,
+   "score": 7.5,
+   "summary": "IT之家 12 月 23 日消息，今日有传闻称，前理想汽车自动驾驶高级副总裁、被称为理想汽车“智驾一号位”的郎咸朋已在本月入职 L4 级无人配送头部企业新石器，获合伙人级别待遇。 据《上海证券报》报道，新石器内部人士表示， 对此“不予置评” 。 IT之家查询互联网公开资料获悉，郎咸朋本科毕业于沈阳化工学院，2010 年获得沈阳自动化所博士学位，后曾在方正集团和百度任职。2018 年 1 月作为智能驾驶部门首位员工加入理想汽车，主导搭建从 0 到 1 的智能驾驶自研体系。 在 2024 年智能汽车科技大会上，郎咸朋系统阐述了理想汽车自动驾驶的三阶段技术路线（有图 / 轻图 → 无图 NOA → "
+  },
+  {
+   "title": "SpaceX 计划 2027 年采购约 2500 亿美元英伟达芯片，占后者预期销售额约三分之一",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/455.htm",
+   "published": "2026-12-23T10:17:10+00:00",
+   "age_hours": 3.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 23 日消息，据《纽约时报》今日报道，SpaceX 计划 2027 年采购价值约 2,500 亿美元 （IT之家注：现汇率约合 1.68 万亿元人民币） 的英伟达 AI 芯片。 知情人士称，这笔采购规模约相当于英伟达预计的 7,000 亿美元 （现汇率约合 4.7 万亿元人民币） 年度销售额的三分之一，显示 SpaceX 对英伟达 AI 芯片的依赖程度。 《纽约时报》指出，SpaceX 的人工智能业务高度依赖英伟达芯片，这些芯片主要用于建设和扩充 AI 数据中心。据知情人士透露，该公司旗下 AI 部门近期更名为 SpaceX Super Intelligence，其数据中心"
+  },
+  {
+   "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
+   "published": "2026-12-23T10:00:00+00:00",
+   "age_hours": 3.5,
+   "score": 7.5,
+   "summary": "The latest smart glasses from the two tech giants can now host their competing AI agents. I wore both glasses in a head-to-head test. My results were mixed."
+  },
+  {
+   "title": "飞利浦 27M4N8800 显示器上市：26.5\" UHD 165Hz QD-OLED，4443 元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/401.htm",
+   "published": "2026-12-23T09:22:43+00:00",
+   "age_hours": 4.1,
+   "score": 7.5,
+   "summary": "IT之家 12 月 23 日消息，Philips（飞利浦）现已在电商平台销售 Evnia 27M4N8800 显示器。其基于 26.5\" QD-OLED Penta Tandem 面板，支持 UHD (3840×2160) 165Hz，标价 4,443 元。 27M4N8800 获得 VESA DisplayHDR True Black 400 认证， HDR 峰值亮度 1000nit ；表面为抗刮擦 Black AGLR 雾面涂层；搭载人体位移和环境光变化四重自适应系统，支持 AI 战术视界显示优化功能。 该显示器 SDR (APL 100%) 亮度 250nits、HDR (APL 10%"
+  },
+  {
+   "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/518946.html",
+   "published": "2026-12-23T04:53:46+00:00",
+   "age_hours": 8.6,
+   "score": 7.5,
+   "summary": "虚拟细胞研发的新药正式进入人体试验阶段。"
+  },
+  {
+   "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/518900.html",
+   "published": "2026-12-23T00:07:51+00:00",
+   "age_hours": 13.4,
+   "score": 7.5,
+   "summary": "“已经一年没手写代码了”"
+  },
+  {
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "published": "2026-12-22T22:54:35+00:00",
+   "age_hours": 14.6,
+   "score": 7.5,
+   "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging"
+  },
+  {
+   "title": "Mathematicians challenge OpenAI to show its receipts",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "published": "2026-12-22T19:43:10+00:00",
+   "age_hours": 17.8,
+   "score": 7.5,
+   "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their d"
+  },
+  {
+   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "published": "2026-12-22T15:45:15+00:00",
+   "age_hours": 21.8,
+   "score": 7.5,
+   "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
+  },
+  {
+   "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+   "published": "2026-12-23T12:00:55+00:00",
+   "age_hours": 1.5,
+   "score": 7.0,
+   "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands."
+  },
+  {
+   "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+   "published": "2026-12-22T18:00:43+00:00",
+   "age_hours": 19.5,
+   "score": 7.0,
+   "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws."
+  },
+  {
+   "title": "百公里 7.62 度电：华为智擎官宣 HUAWEI DriveONE 拿下吉尼斯世界纪录",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/566.htm",
+   "published": "2026-12-23T13:04:14+00:00",
+   "age_hours": 0.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 23 日消息，华为电动技术有限公司官方账号“华为智擎”今日宣布： 百公里 7.62 度电，HUAWEI DriveONE 拿下吉尼斯世界纪录 。 据介绍，在 11 月 12 日，华为数字能源技术有限公司获吉尼斯世界纪录官方认证， 创下“驾驶量产纯电轿车行驶珠三角城市群能耗最低”纪录 。 挑战由 HUAWEI DriveONE 团队驾驶埃安 Ray7 完成。全程遵循吉尼斯官方规则，沿珠三角环线依次途经深圳、中山、珠海、江门、佛山、肇庆、广州、惠州、东莞九城， 累计行驶 552.72 公里，桩端百公里能耗低至 7.62 千瓦时 。 IT之家查询获悉，华为智擎 DriveONE "
+  },
+  {
+   "title": "首批吉利银河 E5 登陆加拿大，6.1% 关税配额窗口下的首款车型",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/565.htm",
+   "published": "2026-12-23T12:50:37+00:00",
+   "age_hours": 0.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 23 日消息，吉利汽车加拿大公司于当地时间 12 月 22 日宣布，首批加拿大版 2027 款吉利银河 E5 已抵达温哥华港，预计今年年底前将有超过 1000 辆新车运抵加拿大。 吉利加拿大公司总裁兼 CEO 吴宏伟（Bryan Wu）表示，这一投放速度与规模体现了公司对加拿大市场的长期投入，当前工作重心是建立本地合作伙伴关系并为 2027 年商业上市做准备。 加拿大版银河 E5 的具体规格、定价和配置等级尚未公布，吉利方面表示将在 2027 年第一季度临近开售时披露。 参考吉利在澳大利亚市场销售的同一车型（当地命名为 EX5），新车预计将搭载 68.4 kWh 磷酸铁锂电"
+  },
+  {
+   "title": "TCL C12M SQD-Mini LED 电视发售：65 英寸 14999 元，98 英寸 31999 元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/561.htm",
+   "published": "2026-12-23T12:26:30+00:00",
+   "age_hours": 1.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 23 日消息，TCL C12M SQD-Mini LED 旗舰典藏版电视已于京东开售，上市价 14999 元起。IT之家汇总如下： 65 英寸：14999 元（2040 个万象分区 Ⅱ、绚彩 XDR 5500nits） 75 英寸：19999 元（2800 个万象分区 Ⅱ、绚彩 XDR 6500nits） 85 英寸：25999 元（3520 个万象分区 Ⅱ、绚彩 XDR 6500nits） 98 英寸：31999 元（4680 个万象分区 Ⅱ、绚彩 XDR 6500nits） 115 英寸版本将于 CES 2027 首发 京东 TCL 电视 98C12M 98 英寸 SQ"
+  },
+  {
+   "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users - CNBC",
+   "source": "Google News Tech",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWjJiT2V0U1NYYjIxdmgzejZnRndVLW9Ha3BRQnI2TW44cTdJM1N3WnhsbjI0YnVFWUJyeFY1eEpiRHNjclgxY2dkR0pjOFdBTkNmWmZUNmpaUF9yQmZld2JDSnlPTFN5NDYwejBvSmVXUzhqcUJvWHFsamYwdktydkhLYUNNOXfSAYwBQVVfeXFMTm9zRzZhWTBTUUNEZm43WHhzLWd5Z2o1Uy1CVmtrTHRnT1Z3ajRFVUxCNnhJWjkwVEMwYVJoRm1qd3VLUFlvOGs4VVdIV1ppZFNJYUJkQ0xFY0d0RHFSZHdYOXNaNHpjbFhBZVlTLUFCRVpEMVNYYXQtcW1OOHp4NmZnRUlHM1hIN01mYTY?oc=5",
+   "published": "2026-12-23T12:00:01+00:00",
+   "age_hours": 1.5,
+   "score": 6.5,
+   "summary": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users CNBC The workers who swear by talking out loud to AI agents — all day long Business Insider Are voice notes the fix for AI workslop? ZDNET OpenAI, Anthropic and Meta are racing to let users control AI with their voices Quartz How"
+  },
+  {
+   "title": "消息称京东拟 20-30 亿元注资追觅：部分可转债、部分可能是货款",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/552.htm",
+   "published": "2026-12-23T11:42:37+00:00",
+   "age_hours": 1.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 23 日消息，京东集团 22 日发布声明称，决定向追觅科技注资，帮助其缓解阶段性资金压力、恢复经营连续性。 晚点 LatePost 今日发文，从接近交易的人士处获悉， 京东预计按约 50 亿元投前估值，投资 20-30 亿元 。20-30 亿元相当于追觅 2025 年时一个多月的营收额。 京东给追觅的 TS（投资意向书）已签 ，整体尽职调查也已完成。双方还在商谈后续具体投资金额、估值和持股比例，投资形式可能一部分是可转债，一部分是折价采购库存商品。 据悉， 京东预计在 12 月 31 日前以可转债形式先给追觅提供一笔钱 ，帮助它争取恢复生产和备货的时间。 目前，京东已经折价"
+  },
+  {
+   "title": "联想拯救者预告轻量化电竞鼠标系列：Z7 FLX 专为小手打造，Y7 FLX 契合中手握持",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/549.htm",
+   "published": "2026-12-23T11:26:58+00:00",
+   "age_hours": 2.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 23 日消息，联想拯救者今天在微博发文，预告即将上市的轻量化电竞鼠标系列。 据介绍，该系列鼠标包含 Z7 FLX、Y7 FLX 等型号，前者专为小手打造，后者契合中大手握持。 参数方面，该系列鼠标搭载 Nordic 54LM20 旗舰主控，可实现双 8000Hz 回报率，号称“真满血”。支持三模连接，适配游戏、办公等场景。 截至目前，拯救者暂未公布该系列鼠标的更多信息，IT之家将持续关注，第一时间带来最新消息。"
+  },
+  {
+   "title": "捷豹路虎请求遭驳回：荷兰法院认定比亚迪钛 7 图片不构成侵权，此前海牙禁令已基本覆盖其诉求",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/463.htm",
+   "published": "2026-12-23T10:39:50+00:00",
+   "age_hours": 2.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 23 日消息，荷兰鹿特丹地方法院今日发布公告，宣布已于当地时间 12 月 22 日驳回捷豹路虎（JLR）针对比亚迪及其欧洲多家子公司提起的版权侵权及不正当竞争诉讼。 鹿特丹法院认为，海牙地区法院此前已基于外观设计权发布禁令，禁止比亚迪方程豹钛 7（Ti7）在欧盟范围内进口、生产、销售，该禁令已基本能够实现 JLR 此次诉讼希望达到的效果。 在版权侵权问题上，法院初步认定， 比亚迪在 Instagram 和 YouTube 账号上发布的钛 7 图片不构成对 JLR 版权的侵犯。 裁决指出，图片主要呈现的是钛 7 的前脸，而两款车的前脸设计存在明显差异，尤其是头灯：路虎卫士采用"
+  },
+  {
+   "title": "华为 WATCH 5 / ULTIMATE DESIGN 星钻绽放款开启 HarmonyOS 7 公测版升级尝鲜招募",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/375.htm",
+   "published": "2026-12-23T09:02:53+00:00",
+   "age_hours": 4.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 23 日消息，华为官方今日发布公告，宣布 HUAWEI WATCH 5 / ULTIMATE DESIGN 星钻绽放款开启 HarmonyOS 7 公测版升级尝鲜招募。 参考IT之家此前报道，华为 WATCH 5 系列智能手表在花粉 Beta 期间，已推送两个大版本，更新内容如下： HarmonyOS 7.0.0.107 SP18 1. 系统界面全面焕新，表盘与多任务列表等融入灵动光影，为您呈现更精致、流畅的交互体验 2. 新增 HarmonyOS 7 光穹表盘，柔和流光漫过盘面，光影层次细腻通透，将静谧和灵动凝于腕间 3. 健康三叶草升级为健康生活应用，新增饮食维度，在华"
+  },
+  {
+   "title": "2027 款郑州日产锋坦 Frontier Pro PHEV 皮卡明年 1 月 1 日上市，预售 21.49 万元起",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/370.htm",
+   "published": "2026-12-23T08:53:24+00:00",
+   "age_hours": 4.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 23 日消息，据汽车之家消息，2027 款郑州日产锋坦 Frontier Pro PHEV 皮卡将于 1 月 1 日上市。 据IT之家此前报道，12 月 1 日， 这款皮卡已开启预售 ，新车主要针对座舱和动力系统进行升级，换装 15.6 英寸中控屏并搭载 2.0T 插混系统， 预售价为 21.49 万元起 。 2027 款锋坦 Frontier Pro PHEV 采用日产 V-Motion 家族设计语言，车尾配备宽幅贯穿尾灯，中央设置 NISSAN 标识，尾门支持电动缓降开启。货斗支持加装重载拓展平台，可配套安装车顶帐篷、侧边帐篷、脱困板、自行车支架等附件，适配物资运载需求"
+  },
+  {
+   "title": "我国已选拔培养 49 名中国航天员、2 名巴基斯坦航天员",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/368.htm",
+   "published": "2026-12-23T08:47:21+00:00",
+   "age_hours": 4.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 23 日消息，国务院新闻办公室今日举行中外记者见面会。航天员张志远、黎家盈、穆罕默德 · 齐尚 · 阿里返回地球后首次公开亮相。 三位航天员和有关航天领域专家代表围绕“同圆飞天梦、携手叩苍穹”与中外记者见面交流。 中国航天员科研训练中心研究员、首席专家，中国载人航天工程航天员系统副总设计师吴大蔚在会上介绍称，经过 30 多年发展，我国已经选拔培养了 49 名中国航天员和 2 名巴基斯坦航天员。 据中国载人航天工程办公室此前公布的信息，首批 2 名巴基斯坦籍预备航天员分别为穆罕默德 · 齐尚 · 阿里（Muhammad Zeeshan Ali）和胡拉姆 · 达乌德（Khurr"
+  }
+ ]
+}
