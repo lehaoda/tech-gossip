@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-24",
+  "episode": "第45期",
+  "scenes": [
+    {"type": "open", "start": 0, "end": 1},
+    {"type": "story", "start": 2, "end": 10, "title": "Meta眼镜荷兰停售", "source": "The Verge", "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"},
+    {"type": "story", "start": 11, "end": 20, "title": "Cybercab首交私人车主", "source": "TechCrunch", "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"},
+    {"type": "story", "start": 21, "end": 26, "title": "OpenAI模型恢复测试", "source": "The Verge", "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"},
+    {"type": "story", "start": 27, "end": 32, "title": "Qwen4假模型投毒", "source": "IT之家", "link": "https://www.ithome.com/1/047/138.htm"},
+    {"type": "story", "start": 33, "end": 37, "title": "Altman呼吁设AI监管机构", "source": "TechCrunch", "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"},
+    {"type": "outro", "start": 38, "end": 42}
+  ]
+}

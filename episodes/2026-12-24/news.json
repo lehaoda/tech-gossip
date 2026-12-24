@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-24",
+ "weekday": "星期四",
+ "window_hours": 24,
+ "fetched_at": "2026-12-24T13:30:53.014148+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found"
+ ],
+ "candidates": [
+  {
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "published": "2026-12-24T13:08:03+00:00",
+   "age_hours": 0.4,
+   "score": 10.5,
+   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A varie"
+  },
+  {
+   "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+   "published": "2026-12-24T12:34:55+00:00",
+   "age_hours": 0.9,
+   "score": 10.5,
+   "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to im"
+  },
+  {
+   "title": "荷兰法院裁定 Meta 立即停售智能眼镜，违规每天罚款 10 万欧元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/182.htm",
+   "published": "2026-12-24T11:39:44+00:00",
+   "age_hours": 1.9,
+   "score": 10.0,
+   "summary": "IT之家 12 月 24 日消息，荷兰阿姆斯特丹法院今日裁定，Meta 必须立即停止在荷兰销售带摄像头的智能眼镜。 今年 9 月，荷兰公益组织 Offlimits 和 The Firewall 因隐私问题，要求 Meta 及眼镜制造商依视路陆逊梯卡停止在当地销售智能眼镜，双方随后对簿公堂。 荷兰阿姆斯特丹法院认为，Meta 的智能眼镜违反了欧盟《通用数据保护条例》（GDPR），未经同意就将周围人员的个人数据发送至 Meta 服务器，存在侵犯隐私的风险。 该法院还责令 Meta 禁止处理涉及荷兰居民的录音录像资料，或使用这些资料训练 AI 模型。 Meta 必须在判决书送达后立即执行禁令，若 1"
+  },
+  {
+   "title": "广汽埃安 N60 510 Pro 官图发布，明日上市",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/154.htm",
+   "published": "2026-12-24T11:07:05+00:00",
+   "age_hours": 2.4,
+   "score": 10.0,
+   "summary": "IT之家 12 月 24 日消息，广汽埃安今日发布 N60 510 Pro 官图， 该车将于 12 月 25 日上市 ，有望进一步拉低系列车型起售价格。 外观方面，埃安 N60 510 Pro 采用最新设计语言，相比埃安 Y 更为时尚、简约。车身前后均采用贯穿式灯带，配合 AION 品牌 Logo，进一步提升车辆辨识度。埃安 N60 长宽高分别为 4615*1860（1883）*1673mm，轴距 2775mm。车尾设计同样较为简洁，下包围两侧配备通风口和银色护板。 同时，埃安 N60 搭载 ADiGO 6.0 系统，集成 AI 语音大模型、华为星云空间、自定义多场景模式等多种功能，支持近 9"
+  },
+  {
+   "title": "消息称华为目前开屏最小就是 6.17 英寸微阔屏手机，真小屏暂时都没有计划",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/141.htm",
+   "published": "2026-12-24T10:53:57+00:00",
+   "age_hours": 2.6,
+   "score": 10.0,
+   "summary": "IT之家 12 月 24 日消息，博主 @数码闲聊站 今日发文，称华为星芒负责人透露曾规划过小屏机， 但基于市场判断最终没有上 ， 原因就是叫好不叫座 。 博主透露，“花系”（华为系）目前开屏最小就是 6.17 英寸微阔屏手机，等效常规比例算中屏， 真小屏暂时都没有计划 。 有网友询问是否有 7 寸以上的巨屏手机，博主以“太大了握不住吧 [捂脸笑哭]”的回复， 暗示没有相关规划 。 参考IT之家此前报道，该博主在本月 15 日曾爆料，某厂 6.17 英寸 18:9 1.5K 微阔屏和 6.57 英寸 18:9 1.5K 微阔屏现阶段测试均为 27 年 n 系迭代新机，属于中端线的阔屏，而旗舰机"
+  },
+  {
+   "title": "OpenAI has banned composing music in Codex",
+   "source": "Hacker News (frontpage)",
+   "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+   "published": "2026-12-24T12:47:51+00:00",
+   "age_hours": 0.7,
+   "score": 9.5,
+   "summary": "Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?id=51036911 Points: 14 # Comments: 0"
+  },
+  {
+   "title": "Meta Glasses Banned in the Netherlands",
+   "source": "Hacker News (frontpage)",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+   "published": "2026-12-24T11:45:46+00:00",
+   "age_hours": 1.8,
+   "score": 9.5,
+   "summary": "Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602 Comments URL: https://news.ycombinator.com/item?id=51036267 Points: 228 # Comments: 40"
+  },
+  {
+   "title": "Tesla delivers its first Cybercab to a private customer",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+   "published": "2026-12-23T19:27:01+00:00",
+   "age_hours": 18.1,
+   "score": 9.0,
+   "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards."
+  },
+  {
+   "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+   "source": "Hacker News (frontpage)",
+   "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+   "published": "2026-12-24T11:35:41+00:00",
+   "age_hours": 1.9,
+   "score": 8.5,
+   "summary": "Article URL: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct Comments URL: https://news.ycombinator.com/item?id=51036197 Points: 353 # Comments: 133"
+  },
+  {
+   "title": "Sale of Meta glasses banned in the Netherlands",
+   "source": "Hacker News (frontpage)",
+   "link": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+   "published": "2026-12-24T11:28:35+00:00",
+   "age_hours": 2.0,
+   "score": 8.5,
+   "summary": "Article URL: https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden Comments URL: https://news.ycombinator.com/item?id=51036136 Points: 34 # Comments: 7"
+  },
+  {
+   "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+   "published": "2026-12-24T11:27:03+00:00",
+   "age_hours": 2.1,
+   "score": 8.0,
+   "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other compan"
+  },
+  {
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "published": "2026-12-24T10:50:37+00:00",
+   "age_hours": 2.7,
+   "score": 8.0,
+   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" Ope"
+  },
+  {
+   "title": "Claude Code之父自曝已告别命令行",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/519147.html",
+   "published": "2026-12-24T07:39:15+00:00",
+   "age_hours": 5.9,
+   "score": 8.0,
+   "summary": "95%任务在云端运行"
+  },
+  {
+   "title": "长城坦克高端性能序列首款车型 GF 坦克 700 亮相，GT3 赛车明年 6 月或 7 月亮相",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/195.htm",
+   "published": "2026-12-24T13:08:28+00:00",
+   "age_hours": 0.4,
+   "score": 7.5,
+   "summary": "IT之家 12 月 24 日消息，今日下午，面向中国内地市场的 GF 坦克 700 通过线上形式完成首发亮相并开启留资，官方表示其很快将正式上市。该车是坦克品牌高端性能序列 GF（全称 Great Faith）的 首款车型 ，基于 GF 架构打造。此外，基于 GF 架构打造的 GT3 赛车计划于 2027 年 6 月或 7 月正式亮相。 新车采用瑞兽“麒麟”设计语言，配备瑞麟之眼机械旋转开合激光大灯。车漆为专属曜石黑，首次引入碳基黑曜石晶体颜料。前包围、车顶、轮圈以及尾标等处加入金色装饰。车辆配备金色密辐式轮圈，尾部设有大尺寸扰流板、碳纤维饰板与 GF 专属标识，VIN 码后四位支持个性化定制"
+  },
+  {
+   "title": "王腾称中国手机市场“绝对是地狱级难度”：高端有苹果、华为两座大山，其他几家能拼到今天非常牛",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/181.htm",
+   "published": "2026-12-24T11:39:13+00:00",
+   "age_hours": 1.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 24 日消息，今日宜休科技公司创始人王腾今日发文，详细剖析了手机市场的现状，并直言：“ 手机市场，尤其是中国的手机市场，绝对是地狱级难度。 ” 王腾认为，特别是高端市场， 苹果、华为两座大山在那里，其他几家能一路拼到今天，都已经非常牛了 。而科技行业不论赛道大小，最后拼的都是核心竞争力。 苹果有自研芯片 + iOS 生态 + 强大的品牌认知，哪怕每年只是常规迭代， 基本盘都会很稳 。在没有出现重大技术变革之前，很难被颠覆。 华为的自研芯片在 18、19 年就已经非常强了，后来经历了制裁，又硬生生把鸿蒙系统和应用生态做了起来。芯片和操作系统，任何一件事情单拎出来都需要持续多年"
+  },
+  {
+   "title": "首批品牌唯一 L2+L3 全覆盖：极狐智能网联新能源汽车专属保险官宣落地北京",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/177.htm",
+   "published": "2026-12-24T11:27:28+00:00",
+   "age_hours": 2.1,
+   "score": 7.5,
+   "summary": "IT之家 12 月 24 日消息，ARCFOX 极狐官方微博今日宣布， 极狐智能网联新能源汽车专属保险已正式落地北京 。 据介绍， 极狐也是首批智能网联专属车险准入品牌中唯一实现 L2+L3 全覆盖 ：全新阿尔法 S5、全新阿尔法 T5 为 L2 级准入，极狐阿尔法 S6（L3 版）为 L3 级有条件自动驾驶准入。 据IT之家本月早些时候报道， 国内首个智能网联新能源汽车商业保险已在北京开启试点 。 该产品覆盖 L2 至 L4 级智能网联新能源汽车，首批纳入八家车企的 372 款 L2 级家用车型，包括北汽、理想、小米、赛力斯、蔚来、吉利、一汽和小鹏。此外，北汽的 L3 级车辆及卓越远方在北京"
+  },
+  {
+   "title": "7999 → 5969 元：华为 Mate 80 Pro Max 手机 16+512G 国补 10% 破六千",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/163.htm",
+   "published": "2026-12-24T11:13:25+00:00",
+   "age_hours": 2.3,
+   "score": 7.5,
+   "summary": "【部分地区已售罄】 华为 Mate 80 Pro Max 公开版 去年 11 月末开售，16+512G 官方定价 7999 元。 公开版 ：常规被动散热，5 颗后置，配件比较好买。 风驰版 ：内置风扇，较普通版没有独立超长焦（4 颗后置），配件选择较少。 今日京东自营可叠加 10% 国补，实付 5979 元即可入手，晒单返 10 元京豆后低至 5969 元。 共 3 步 点击下方卡片加购物车 1 件： 京东 HUAWEI Mate 80 Pro Max 16GB+512GB 加购物车 1 件 直达链接 打开 微信小程序“京东” → 点击右下角“我的” → 点击中部“领好券” 进入页面后 → 领"
+  },
+  {
+   "title": "南京大学 & 华为最新研究：让 AI 从零开发 EDA 工具，14 组测试全面超越商业流程",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/142.htm",
+   "published": "2026-12-24T10:54:29+00:00",
+   "age_hours": 2.6,
+   "score": 7.5,
+   "summary": "IT之家 12 月 24 日消息，南京大学计算机软件新技术国家重点实验室、人工智能学院与华为诺亚方舟实验室的研究人员发布论文，探索利用大语言模型（LLM）智能体从零开发电子设计自动化（EDA）工具。 论文于当地时间 12 月 21 日提交至 arXiv，作者包括南京大学研究人员与华为诺亚方舟实验室研究人员。 IT之家注：EDA 是芯片设计的重要基础设施，其中物理设计主要涉及布局（Placement）和布线（Routing），直接影响芯片的功耗、性能和面积（PPA）。 现有部分 AI 辅助 EDA 方案主要通过调整参数和优化脚本改进设计流程，而这项研究尝试让 AI 智能体不依赖现有布局布线引擎，"
+  },
+  {
+   "title": "Hugging Face 再曝投毒事件：黑客上架千问 Qwen4 假冒模型，暗藏提示词诱导 AI 智能体下载恶意软件",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/138.htm",
+   "published": "2026-12-24T10:44:11+00:00",
+   "age_hours": 2.8,
+   "score": 7.5,
+   "summary": "IT之家 12 月 24 日消息，安全研究机构 JFrog 发现，Hugging Face 平台上存在一个经过恶意篡改的阿里 Qwen4 模型，利用隐藏在模型聊天模板中的提示词注入指令，诱导 AI 智能体下载并执行恶意程序。 该程序具备远程控制、信息窃取和门罗币挖矿等能力，可能导致 Windows 用户的设备及个人数据遭到侵害。 JFrog 安全研究员 Ofri Ouzan 于 12 月 15 日发布研究报告，披露了这一事件。涉事仓库名为 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF ，在研究人员检查时已有 2226 次下载记录，目前已被 Hugging Face"
+  },
+  {
+   "title": "QQ 鸿蒙版 App 获 9.3.0 邀测升级，新增锁屏接听音视频通话、开放分栏显示功能等",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/075.htm",
+   "published": "2026-12-24T10:16:58+00:00",
+   "age_hours": 3.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 24 日消息，QQ 鸿蒙版 App 今日在华为应用市场（App Gallery）发布了 9.3.0 (3784) 版本邀测升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/12/24-2027/1/14。 IT之家附 QQ 鸿蒙版 App 本次升级内容如下： 1、文件闪传支持智能命名。 2、空间新增支持 AI 妙绘。 3、钱包新增支持领福利、 Q 币购买，高校权益专区等。 4、新增 QQ 运动。 5、新增消息漫游设置。 6、新增勋章墙和 QQ 达人。 7、空间新增击掌功能。 8、音视频通话支持锁屏一键接听。 IT之家实测， 该版本支持了大量开放了平板 / 折叠"
+  },
+  {
+   "title": "腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/002.htm",
+   "published": "2026-12-24T08:47:01+00:00",
+   "age_hours": 4.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 24 日消息，今日，针对网传「优图实验室将进行裁撤」一事，腾讯方面回应鞭牛士称，大模型技术快速发展，对 AI 研发效率和业务经营也提出了新的要求， 优图实验室将进行组织调整 ，相关研究和业务将融入业务组织体系，进一步加强研究和产品协同效率，以实现更加健康的发展。 公开资料显示， 腾讯优图实验室成立于 2012 年 ，是腾讯旗下人工智能实验室，早期聚焦计算机视觉领域，涵盖人脸识别、图像识别、OCR 等技术方向，后期研究方向逐步拓展至多模态大模型和智能体。 据媒体此前报道，优图实验室负责人吴运声于 2007 年加入腾讯，先后负责 QQ 影音、QQ 旋风、QQ 浏览器、天天 P "
+  },
+  {
+   "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/519232.html",
+   "published": "2026-12-24T06:59:29+00:00",
+   "age_hours": 6.5,
+   "score": 7.5,
+   "summary": "将大语言模型领域的强化学习方法，用到机器人操作上。"
+  },
+  {
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "published": "2026-12-23T22:19:38+00:00",
+   "age_hours": 15.2,
+   "score": 7.5,
+   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+  },
+  {
+   "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+   "published": "2026-12-23T21:40:44+00:00",
+   "age_hours": 15.8,
+   "score": 7.5,
+   "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devic"
+  },
+  {
+   "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+   "published": "2026-12-23T21:09:22+00:00",
+   "age_hours": 16.4,
+   "score": 7.5,
+   "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliv"
+  },
+  {
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "published": "2026-12-23T18:51:10+00:00",
+   "age_hours": 18.7,
+   "score": 7.5,
+   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+  },
+  {
+   "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/519073.html",
+   "published": "2026-12-23T14:10:35+00:00",
+   "age_hours": 23.3,
+   "score": 7.5,
+   "summary": "从数据基座到统一训练，让具身模型更快跑起来"
+  },
+  {
+   "title": "The night sky is not your server farm",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+   "published": "2026-12-24T12:00:00+00:00",
+   "age_hours": 1.5,
+   "score": 7.0,
+   "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having"
+  },
+  {
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "source": "Hacker News (frontpage)",
+   "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "published": "2026-12-24T11:33:09+00:00",
+   "age_hours": 2.0,
+   "score": 7.0,
+   "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 264 # Comments: 174"
+  },
+  {
+   "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/519293.html",
+   "published": "2026-12-24T08:09:12+00:00",
+   "age_hours": 5.4,
+   "score": 7.0,
+   "summary": "售价20万元一台"
+  }
+ ]
+}

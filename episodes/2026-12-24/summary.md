@@ -1,0 +1,5 @@
+荷兰法院裁定 Meta 立即停售智能眼镜 | The Verge / IT之家 | https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands ; https://www.ithome.com/1/047/182.htm (阿姆斯特丹法院, GDPR, 1月18日起每日10万欧元罚款上限1000万, 交叉核实: The Verge+IT之家+荷兰法院官网)
+特斯拉 Cybercab 首次交付私人车主 | TechCrunch / The Verge | https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/ ; https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet (Matt Holm, MKBHD 赌约, NHTSA 调查中, 交叉核实: TechCrunch+The Verge+量子位)
+OpenAI 恢复测试 EIM-1 模型 | The Verge | https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident (员工擅改测试环境致模型部分联网, OpenAI 定性内部安全事件, 恢复测试)
+Hugging Face 曝 Qwen4 假冒模型投毒事件 | IT之家 | https://www.ithome.com/1/047/138.htm (JFrog 研究, 聊天模板提示词注入, OpenCode 为明确目标, 仓库已禁用)
+Sam Altman 呼吁成立联邦 AI 监管机构 | TechCrunch | https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/ (X 帖文, 仅盯最具能力实验室, 其他大佬未回应)

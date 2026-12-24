@@ -5,7 +5,7 @@
     <description>每天一期 10-20 分钟的娱乐科技节目「科技八卦局」:首席吃瓜官瓜仔带你聊科技大佬的争议与故事、大厂竞争内幕、AI 创业圈秘闻。素材来自 TechCrunch、The Verge、WIRED、量子位、IT之家、Hacker News 等公开报道与社区讨论,事实与传闻分开表述,每集描述附原始来源链接。</description>
     <link>https://lehaoda.github.io/tech-gossip</link>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:40:14 -0600</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:38:21 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-gossip/cover.png</url>
       <title>科技八卦局</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
+  <item>
+    <title>科技八卦局 2026-12-24 · 第45期</title>
+    <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>荷兰法院裁定 Meta 立即停售智能眼镜 <a href="https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands">荷兰法院裁定 Meta 立即停售智能眼镜</a></li><li>特斯拉 Cybercab 首次交付私人车主 <a href="https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/">特斯拉 Cybercab 首次交付私人车主</a></li><li>OpenAI 恢复测试 EIM-1 模型 <a href="https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident">OpenAI 恢复测试 EIM-1 模型</a></li><li>Hugging Face 曝 Qwen4 假冒模型投毒事件 <a href="https://www.ithome.com/1/047/138.htm">Hugging Face 曝 Qwen4 假冒模型投毒事件</a></li><li>Sam Altman 呼吁成立联邦 AI 监管机构 <a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/">Sam Altman 呼吁成立联邦 AI 监管机构</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-gossip/#2026-12-24</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-12-24</guid>
+    <pubDate>Thu, 24 Dec 2026 07:38:21 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-24.m4a" type="audio/mp4" length="6430482"/>
+    <itunes:duration>754</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
+  </item>
   <item>
     <title>科技八卦局 2026-12-23 · 第44期</title>
     <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>Meta 遭印度反垄断投诉:被指封锁第三方 AI 智能体、给自家助手 Muse 让路 <a href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/">Meta 遭印度反垄断投诉:被指封锁第三方 AI 智能体、给自家助手 Muse 让路</a></li><li>英伟达今年投资至少 700 亿美元,参与 148 轮融资,被称为「AI 央行」 <a href="https://www.ithome.com/1/046/558.htm">英伟达今年投资至少 700 亿美元,参与 148 轮融资,被称为「AI 央行」</a></li><li>SpaceX 预计 2027 年采购约 2500 亿美元英伟达芯片,约占其预期销售额三分之一(媒体报道,非官方公告,无约束力合同) <a href="https://www.ithome.com/1/046/455.htm">SpaceX 预计 2027 年采购约 2500 亿美元英伟达芯片,约占其预期销售额三分之一(媒体报道,非官方公告,无约</a></li><li>Grammarly 母公司 Superhuman 就 AI「Expert Review」功能作家诉讼达成和解,支付 300-350 万美元 <a href="https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement">Grammarly 母公司 Superhuman 就 AI「Expert Review」功能作家诉讼达成和解,支付 30</a></li><li>数学家要求 OpenAI「晒出凭证」,邀请 Altman 来讲千禧年成果被拒 <a href="https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize">数学家要求 OpenAI「晒出凭证」,邀请 Altman 来讲千禧年成果被拒</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Sat, 05 Dec 2026 08:17:31 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-05.m4a" type="audio/mp4" length="6357242"/>
     <itunes:duration>745</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
-  </item>
-  <item>
-    <title>科技八卦局 2026-12-04 · 第25期</title>
-    <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>黄仁勋参议院银行委员会公开听证:承认婚外情、否认知悉 Alice Huang 间谍身份、Warren 称其「明确对国会撒谎」并讨论移交司法部 <a href="https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/">黄仁勋参议院银行委员会公开听证:承认婚外情、否认知悉 Alice Huang 间谍身份、Warren 称其「明确对国会撒</a></li><li>特斯拉「TAD 辅助驾驶」6.4 万元中国大陆分批推送、官网首屏中国实测视频、EAP 入口下架、L2 级、限 HW4.0 <a href="https://www.ithome.com/1/037/158.htm">特斯拉「TAD 辅助驾驶」6.4 万元中国大陆分批推送、官网首屏中国实测视频、EAP 入口下架、L2 级、限 HW4.0</a></li><li>特斯拉奥斯汀股东大会:Cybercab「难以启齿的事」、SpaceX 3.7 万亿合并不讨论、股东连任 Denholm <a href="https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence">特斯拉奥斯汀股东大会:Cybercab「难以启齿的事」、SpaceX 3.7 万亿合并不讨论、股东连任 Denholm</a></li><li>OpenAI 恢复 Grok Build 全系 GPT-6(Astra/Sol)+ 对抗性蒸馏技术文档、Ultra 订阅调 GPT 需 API 额外付费 <a href="https://www.qbitai.com/2026/12/515018.html">OpenAI 恢复 Grok Build 全系 GPT-6(Astra/Sol)+ 对抗性蒸馏技术文档、Ultra 订阅</a></li><li>AI 儿童玩具「灭绝」:亚马逊下架六品牌、纽约五年暂停令、加州四年禁令、PIRG 测试、剑桥研究、厂商转向老年人群 <a href="https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/">AI 儿童玩具「灭绝」:亚马逊下架六品牌、纽约五年暂停令、加州四年禁令、PIRG 测试、剑桥研究、厂商转向老年人群</a></li><li>Waymo 员工持股出售:估值 1400 亿美元、拟筹 5 亿、黑石/红杉谈牵头、11 月加州禁高速 <a href="https://www.ithome.com/1/037/128.htm">Waymo 员工持股出售:估值 1400 亿美元、拟筹 5 亿、黑石/红杉谈牵头、11 月加州禁高速</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-gossip/#2026-12-04</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-12-04</guid>
-    <pubDate>Fri, 04 Dec 2026 08:39:42 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-04.m4a" type="audio/mp4" length="6610160"/>
-    <itunes:duration>785</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
   </item>
   </channel>
