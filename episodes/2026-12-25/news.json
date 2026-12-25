@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-25",
+ "weekday": "星期五",
+ "window_hours": 24,
+ "fetched_at": "2026-12-25T13:30:50.254595+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found"
+ ],
+ "candidates": [
+  {
+   "title": "AI 人才争夺战升温：美国机构开出近 69 万美元年薪仍缺人，吸引力不及 OpenAI 和 Anthropic",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/735.htm",
+   "published": "2026-12-25T12:52:27+00:00",
+   "age_hours": 0.6,
+   "score": 10.0,
+   "summary": "IT之家 12 月 25 日消息，据《商业内幕》今日报道，AI 安全研究人才的争夺正在加剧。尽管相关企业和研究机构今年收到的求职申请明显增加，但机器学习工程师、资深 AI 安全研究人员等专业人才仍供不应求。 多家专注于 AI 安全的企业和非营利组织表示，随着 AI 模型能力快速提升，行业对安全评估、风险研究和技术审计人才的需求持续增长，但合格人才的供给速度仍赶不上需求。 AI 安全公司 Apollo Research 首席执行官马里乌斯 · 霍布汉（Marius Hobbhahn）表示，人才需求的增长速度超过了供给。 OpenAI 和 Anthropic 资金充裕，更容易吸纳这一新兴领域的众多"
+  },
+  {
+   "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/519354.html",
+   "published": "2026-12-25T01:13:15+00:00",
+   "age_hours": 12.3,
+   "score": 10.0,
+   "summary": "17个Agent，自己把婚结了、娃养了"
+  },
+  {
+   "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+   "published": "2026-12-24T13:45:26+00:00",
+   "age_hours": 23.8,
+   "score": 10.0,
+   "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings."
+  },
+  {
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "published": "2026-12-25T12:00:00+00:00",
+   "age_hours": 1.5,
+   "score": 9.5,
+   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]"
+  },
+  {
+   "title": "HBO 新剧《哈利 · 波特与魔法石》开播：腾讯视频独家引进中国内地，第二季拍摄进度已过半",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/665.htm",
+   "published": "2026-12-25T10:36:41+00:00",
+   "age_hours": 2.9,
+   "score": 9.0,
+   "summary": "IT之家 12 月 25 日消息，HBO 原创剧集《哈利 · 波特与魔法石》今日正式开播， 早期媒体口碑整体积极，烂番茄新鲜度为 86%，IGN 为前两集打出了 9/10 分 。 这部剧首播当天一次上线两集。这意味着，观众一开场就能看到 2 小时 08 分钟的内容，仅比 2001 年电影《哈利 · 波特与魔法石》的全长少 24 分钟。 另外，腾讯视频已宣布在中国大陆独家引进本剧，但暂未公布国内的播出日期。 饰演西弗勒斯 · 斯内普的帕帕 · 厄希度（Paapa Essiedu）此前透露，第二季也已进入拍摄阶段，而且拍摄进度已经过半。 据 HBO 官方公告，该剧于 2026 年 12 月 25 "
+  },
+  {
+   "title": "消息称某厂中低端阔直板评估中，预计为华为畅享系列",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/516.htm",
+   "published": "2026-12-25T07:41:16+00:00",
+   "age_hours": 5.8,
+   "score": 9.0,
+   "summary": "IT之家 12 月 25 日消息，据博主 @数码闲聊站 今日爆料，国内某厂一款中低端 CX 阔直板新机处于评估阶段。从网友解读来看，CX 或指华为畅享系列。 截至发稿，博主尚未公布该机的外观设计、屏幕尺寸与比例、处理器、后置摄像头与影像配置、电池容量与快充功率，也未公布上市时间与售价。 IT之家此前报道，华为 12 月 24 日宣布，nova 17 系列及全场景新品发布会定于 2027 年 1 月 5 日 14:30 举行， 其中 nova 17 View 为中端市场阔直板机型 ，阔屏形态已由高端 Pura X View 下沉至 nova 中端线。 目前在售的 华为畅享 100 系列为常规直板"
+  },
+  {
+   "title": "每周 80 小时连轴转：24 岁 SpaceX 技术员病痛中绝望轻生，家属怒告马斯克旗下公司",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/515.htm",
+   "published": "2026-12-25T07:35:32+00:00",
+   "age_hours": 5.9,
+   "score": 9.0,
+   "summary": "IT之家 12 月 25 日消息，美国 NBC 报道，一名 24 岁 SpaceX 员工因长期高强度工作， 于今年 7 月 28 日自杀身亡，其母亲已于当地时间 12 月 22 日向美国联邦法院起诉 SpaceX。 IT之家援引博文介绍，死者名为伊莱贾 · 戴尔 · 巴克利（Elijah Dale Barclay），来自美国南卡罗来纳州，在马斯克旗下 SpaceX 公司星舰发动机总装部门担任集成技术员。 巴克莱 19 岁起便受慢性背痛困扰，后被诊断为中轴型脊柱关节炎，于 2026 年 7 月 28 日自杀身亡，当天他原本与一名风湿病专科医生有预约，但因工作安排而错过。 诉状称他的疼痛程度可达 "
+  },
+  {
+   "title": "罕见，马斯克刚收购了一家德国公司",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/519455.html",
+   "published": "2026-12-25T06:46:15+00:00",
+   "age_hours": 6.7,
+   "score": 9.0,
+   "summary": "“需要制造制造机器的机器”"
+  },
+  {
+   "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+   "published": "2026-12-25T13:00:00+00:00",
+   "age_hours": 0.5,
+   "score": 8.0,
+   "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously s"
+  },
+  {
+   "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/519501.html",
+   "published": "2026-12-25T07:33:54+00:00",
+   "age_hours": 5.9,
+   "score": 8.0,
+   "summary": ""
+  },
+  {
+   "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/519486.html",
+   "published": "2026-12-25T07:27:55+00:00",
+   "age_hours": 6.0,
+   "score": 8.0,
+   "summary": "Adam之父也差点丢饭碗"
+  },
+  {
+   "title": "亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/734.htm",
+   "published": "2026-12-25T12:43:43+00:00",
+   "age_hours": 0.8,
+   "score": 7.5,
+   "summary": "IT之家 12 月 25 日消息，据英国《金融时报》今日报道，美国电商巨头亚马逊正与 Meta、OpenAI 讨论 AI 智能体接入合作，谈判进展缓慢；此前 12 月 21 日，亚马逊已宣布与初创公司 Instinct 达成受限合作。 12 月 21 日，亚马逊宣布与旧金山 AI 助手初创公司 Instinct 合作。Instinct 主要通过 iMessage、RCS 等短信渠道运行， 可协助用户规划旅行、采购生鲜和线上购物 ，目前处于邀请制内测阶段。 据双方合作安排，Instinct 用户提出购物需求后，商品推荐由亚马逊自家购物助手 Alexa for Shopping 提供，两个智能体通"
+  },
+  {
+   "title": "税务师考试状元被曝 AI 作弊后：韩国开启 528 项全面排查，284 万名考生中 8901 人进入核查名单",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/733.htm",
+   "published": "2026-12-25T12:39:42+00:00",
+   "age_hours": 0.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 25 日消息，据新华社今日报道，韩国政府对全国性国家资格考试开展 AI 作弊专项排查，在今年参加相关考试的 284 万名考生中，初步筛选出 8901 名需要进一步核查的人员。 韩国政府强调，这些人员目前只是被列为追加核查对象，并不意味着已经确认存在作弊行为。 据韩国《朝鲜日报》今日报道，韩国雇佣劳动部近期向执政党共同民主党的“AI 作弊考试根除对策特别委员会”通报了专项调查的阶段性结果。此次调查涉及今年举行的 528 个国家资格考试项目。 此次排查源于韩国近期发生的 AI 辅助考试作弊事件。此前，韩国税务师考试一名最高分合格者承认利用 AI 实施作弊，引发社会关注。随后，韩"
+  },
+  {
+   "title": "王腾谈国产品牌弃用四曲屏：成本太贵，除了视觉收益其他体验上的提升不大",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/726.htm",
+   "published": "2026-12-25T11:35:51+00:00",
+   "age_hours": 1.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 25 日消息，数码博主 @i冰宇宙 今天（12 月 25 日）发布微博，分享了一组图片，展示了苹果 iPhone 20 Pro 盖板，并以此制作了真机效果图。对此，今日宜休科技公司创始人王腾发表了自己的看法。 他表示，苹果可能能做四面曲，但很难做到完全无边框，还是挺期待四面曲的 iPhone 的，如果出了一定买一台。 谈及国产手机为何逐渐放弃四曲屏设计，国产品牌在最开始试了一波之后都转回直板了， 主要成本太贵，除了视觉收益其他体验上的提升不大 。 从图片来看，该盖板玻璃四边均带有弧度，延续了外界此前对苹果纪念版机型采用全曲面设计的预期，此外图中玻璃上方仍保留灵动岛开孔。 I"
+  },
+  {
+   "title": "女子用 AI 开发“任务”App 意外走红：让男友像玩《GTA 6》一样做任务，支持地图选点、爱心奖励",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/681.htm",
+   "published": "2026-12-25T11:13:48+00:00",
+   "age_hours": 2.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 25 日消息，据《商业内幕》（Business Insider）今日报道，纽约一名 25 岁女子受到《GTA 6》游戏启发，借助 AI 开发了一款专门给男友发布跑腿任务的网页 App，意外在网上走红。 这款网页应用名为“Send Him GTA Missions”，相当于将游戏中的任务系统搬到了现实生活中，让情侣可以像游戏角色一样发布任务并奖励对方。 这名女子名叫 Jess Yin，曾在投资银行工作，目前是一名内容创作者。她本人此前从未玩过《GTA》系列游戏，但男友是这款游戏的忠实玩家。 《GTA6》推出后，游戏中杰森为露西亚买花、买菜、维修房屋等日常任务引发网友讨论。玩家"
+  },
+  {
+   "title": "微软工程师回应“Rust 取代 C#”：属误读，非官方立场",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/643.htm",
+   "published": "2026-12-25T09:53:13+00:00",
+   "age_hours": 3.6,
+   "score": 7.5,
+   "summary": "IT之家 12 月 25 日消息，科技媒体 Windows Latest 今天（12 月 25 日）发布博文，报道称微软工程师回应“C#将被 Rust 取代”，称微软仍在大力投入 C#和.NET。 IT之家援引博文介绍， 事件的起因是该媒体在报道微软用 Rust 重写 Win11 系统监视器 Sysmon 时 ，引用了一张官方的 Rust 迁移决策树图表。部分开发者认为，微软希望 C#开发者转向 Rust。 开发者 Rafael Rivera 经追溯发现，这张图表来自微软 GitHub 上 RustTraining 仓库的七本教材之一《Rust for C# Programmers》。图表位于"
+  },
+  {
+   "title": "进入中国内地市场仅 15 个月，消息称 AI 录音设备公司 Plaud 计划退出、多部门突发裁员",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/610.htm",
+   "published": "2026-12-25T09:13:31+00:00",
+   "age_hours": 4.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 25 日消息，据雷峰网 · 鲸犀消息， AI 录音设备公司 Plaud 正计划撤离中国市场 ，目前已启动大规模组织架构调整与裁员，涉及算法、产研、销售、物流等多个与中国区业务直接相关的核心岗位。 据接近内部的人士透露，这场调整来得毫无征兆。昨日上午，Plaud 紧急召开中国区业务 40 余号人团队会议，全程仅 5 分钟，当场宣布放弃中国市场，中国团队参加 CES 的计划也随之一并取消。 紧接着，Plaud 中国区业务相关员工的办公电脑及工作账号被强制关闭，内部直接开始沟通裁员方案。不过，目前身处国内但负责海外国际业务的员工暂未受影响。 IT之家注意到， 距离 Plaud 进"
+  },
+  {
+   "title": "阿里快乐虾米 HappyShrimp 2.0 音乐模型发布，可对音色、旋律、歌词进行精细化编辑与组合",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/576.htm",
+   "published": "2026-12-25T08:52:34+00:00",
+   "age_hours": 4.6,
+   "score": 7.5,
+   "summary": "IT之家 12 月 25 日消息，阿里巴巴旗下音乐生成大模型 HappyShrimp（中文名：快乐虾米）今日发布 2.0 版本。 官方表示，本次升级带来 人声精准模仿、全能参考、精细化编辑、10 分钟长曲生成 四大核心能力，用户不仅能用大白话描述心情和故事来创作完整歌曲，还能像专业音乐制作人一样， 对音色、旋律、歌词进行精细化编辑与组合 。 HappyShrimp2.0 的人声模仿技术突破了传统音色复刻的局限，不仅可以还原声音质感，更能捕捉唱法、咬字习惯乃至地域口音等，这些都是决定“辨识度”的细微特征，使生成的人声听起来如同本人演唱。同时，2.0 版本支持双音色对唱及精准控制，用户可以安排两个"
+  },
+  {
+   "title": "沃尔玛计划 2027 年初完成 Apple Pay、Google Pay 线上支付推广，包含山姆会员商店",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/570.htm",
+   "published": "2026-12-25T08:35:25+00:00",
+   "age_hours": 4.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 25 日消息，美国零售巨头沃尔玛计划于 2027 年初完成 Apple Pay 和 Google Pay 在线支付功能的全面推广，届时消费者可在沃尔玛网站及手机应用中使用这两种数字钱包付款。 沃尔玛于当地时间 12 月 4 日更新了今年 8 月的公告，确认沃尔玛和山姆会员商店（Sam's Club）已经开始为线上及应用内购物逐步开放 Apple Pay 和 Google Pay 支持，预计 2027 年初完成推广。 这项计划分为线上和线下两个阶段。线下方面，沃尔玛从 2026 年 8 月 24 日开始，在部分美国沃尔玛门店及山姆会员商店引入 Tap to Pay（轻点支付）"
+  },
+  {
+   "title": "马斯克称明年数字超级智能将全方面超越人类",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/561.htm",
+   "published": "2026-12-25T08:06:57+00:00",
+   "age_hours": 5.4,
+   "score": 7.5,
+   "summary": "IT之家 12 月 25 日消息，特斯拉及 SpaceX 首席执行官马斯克 25 日在 X 转发网友帖文并评论称，到 2027 年数字超级智能将在几乎所有方面（甚至可能是所有方面）超越人类。 据帖文内容，被转发原帖由网友 @0xginshi 于 12 月 19 日发布，转述 MIT 物理学家马克斯・泰格马克（Max Tegmark）的说法：其接触的 AI 公司内部人士中，很多人认为人类将在 2027 年失去对 AI 的控制；AI 在数学和编程方面已经超越人类。 IT之家注意到，奇点、机器人数量与全民高收入等判断，出自马斯克 12 月 6 日参与的《Tim Pool Show》播客访谈。 马斯克"
+  },
+  {
+   "title": "恋爱模拟恐怖游戏《米塔》官宣 2027 年 1 月 6 日登陆苹果 iOS 及安卓平台，Steam 好评率 97%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/559.htm",
+   "published": "2026-12-25T08:05:05+00:00",
+   "age_hours": 5.4,
+   "score": 7.5,
+   "summary": "IT之家 12 月 25 日消息，恋爱模拟恐怖冒险游戏《米塔》官方宣布将于 2027 年 1 月 6 日推出 iOS 和 Android 版本。 目前游戏已在苹果 App Store 和 Google Play 开启预注册。根据苹果 App Store 页面，游戏已确认支持 iPhone 和 iPad。 《米塔》由 AIHASTO 开发、IndieArk 发行。游戏最初以恋爱模拟游戏的形式呈现，玩家可以与女主角米塔互动，帮她处理家务、做饭并赠送礼物。不过，随着剧情推进，玩家会意外进入米塔所在的游戏世界，原本温馨的日常逐渐转变为心理恐怖冒险。 为了寻找离开游戏世界的方法，玩家需要探索不同场景，在"
+  },
+  {
+   "title": "小鹏集团副总裁于涛回应“高管减持 200 万股港股”：所得资金用于其个人参与小鹏机器人业务相关股份认购",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/551.htm",
+   "published": "2026-12-25T07:59:07+00:00",
+   "age_hours": 5.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 25 日消息，美国证券交易委员会（SEC）文件显示，小鹏汽车副董事长兼联席总裁 顾宏地于 12 月 21 日在港股市场出售了 200 万股小鹏汽车 A 类普通股 ，套现约 7,930 万港元 （IT之家注：现汇率约合 6,767.3 万元人民币） 。 小鹏集团副总裁于涛（微博昵称 @托马斯电火车）今日在微博上就此事进行回应，他表示，此次高管减持 200 万股港股， 所得资金用于其个人参与小鹏机器人业务相关股份认购 。正常的财务安排，相关认购事项此前已经公开披露过，很容易查询。 据IT之家此前报道， 小鹏目前正推进机器人的岗位能力建设与量产准备 。按照规划， 预计 2027 "
+  },
+  {
+   "title": "MiniMax 在腾讯云上累计创建沙箱规模超十亿级，单日峰值超千万个",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/520.htm",
+   "published": "2026-12-25T07:48:39+00:00",
+   "age_hours": 5.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 25 日消息，腾讯云今日发文，介绍与 MiniMax 在大模型研发领域的最新合作进展。 腾讯云表示，今年随着 MiniMax 从 M2.5 一路迭代至 M4，在这几代大模型的后训练过程中，MiniMax 在腾讯云上累计创建的沙箱规模超过十亿级。 最多的一天，创建了超过上千万个 。 每个沙箱就是一台独立的虚拟计算机，大模型在里面编写代码、运行程序、操作浏览器、调用工具，在一次次尝试与反馈中提升解决复杂任务的能力。 据介绍，围绕多代大模型的研发需求，腾讯云重构了沙箱底层的调度、网络和存储架构， 将多个资源交付环节的耗时从秒级缩短至毫秒级 。 IT之家获悉，目前腾讯云 Agent"
+  },
+  {
+   "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/519436.html",
+   "published": "2026-12-25T06:04:38+00:00",
+   "age_hours": 7.4,
+   "score": 7.5,
+   "summary": "模型、MCP、Agent三大网关合一"
+  },
+  {
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "published": "2026-12-24T22:32:42+00:00",
+   "age_hours": 15.0,
+   "score": 7.5,
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+  },
+  {
+   "title": "Why tech made us feel insane this year",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "published": "2026-12-24T16:01:28+00:00",
+   "age_hours": 21.5,
+   "score": 7.5,
+   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+  },
+  {
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "published": "2026-12-24T15:00:00+00:00",
+   "age_hours": 22.5,
+   "score": 7.5,
+   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+  },
+  {
+   "title": "长鑫科技首次回购 1352 万股公司股份，耗资约 5 亿元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/730.htm",
+   "published": "2026-12-25T12:11:49+00:00",
+   "age_hours": 1.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 25 日消息，长鑫科技今日公告，公司于 2026 年 12 月 25 日通过集中竞价交易方式 首次回购股份 1352.04 万股 ，占总股本比例 0.02%，回购成交最高价 37.41 元 / 股，最低价 36.53 元 / 股， 支付资金总额约 5 亿元 （不含交易费用）。 IT之家获悉，本次回购股份用于减少注册资本、员工持股计划或股权激励及维护公司价值及股东权益。 据悉，长鑫科技三季度（2026 年 7 月～2026 年 9 月）营业总收入 1187.14 亿元，同比增长 613.18%，环比增长 19.3%；毛利润 1062.85 亿元，毛利率 89.53%；归母净利"
+  },
+  {
+   "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+   "published": "2026-12-25T12:00:00+00:00",
+   "age_hours": 1.5,
+   "score": 6.5,
+   "summary": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid."
+  },
+  {
+   "title": "欧洲车企越来越依赖中国零部件：进口电机数量增长至 24 倍，零跑欧宝合作车型计划 2028 年上市",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/725.htm",
+   "published": "2026-12-25T11:35:43+00:00",
+   "age_hours": 1.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 25 日消息，据法国《世界报》12 月 24 日报道，随着欧洲汽车产业加快电动化转型，雷诺、斯特兰蒂斯等欧洲汽车制造商正越来越多地采用中国企业提供的零部件和技术，以降低生产成本、提高产品价格竞争力。这一趋势已经从电机、电池等核心零部件延伸至整车平台和电子电气架构。 法国汽车产业研究机构 GERPISA 数据显示，2020 年以来，欧洲从中国进口的汽车零部件数量持续增长。其中，中国制造的汽车基础零部件进口额增长了 135%，目前占欧洲汽车零部件进口总额的 11%，约为 2020 年的两倍。同期，欧洲从中国进口的汽车电机数量增长至原来的 24 倍。 在电机领域，雷诺已经开始采用"
+  }
+ ]
+}

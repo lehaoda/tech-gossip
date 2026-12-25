@@ -1,0 +1,5 @@
+SpaceX 技术员诉讼案:24 岁员工高压工作后去世,母亲起诉 | NBC News / IT之家 | https://www.ithome.com/1/047/515.htm ; https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169 (NBC 首发, Bloomberg Law/纽约邮报跟进; 诉状称每周约 80 小时、合理便利申请被拒, 7 月 28 日错过复诊当天去世, 12 月 22 日得州南区联邦法院起诉, SpaceX 未回应)
+特斯拉获准收购德国机床厂 EMAG 部分资产 | 量子位 / 德国联邦卡特尔局 | https://www.qbitai.com/2026/12/519455.html ; https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_23_2026_Tesla_EMAG.html (卡特尔局 12 月 23 日官方新闻稿确认, 不到一个月放行, 含高精度机床/知识产权/人员, Optimus 零部件原用 EMAG 设备; EMAG 2024 净亏损 4200 万欧元)
+AI 安全人才争夺战:METR 开价 68.7 万美元年薪仍缺人 | Business Insider / IT之家 | https://www.ithome.com/1/047/735.htm ; https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12 (METR 官方招聘页区间 $402,048-$687,759 佐证; Apollo Research CEO 称需求增长快于供给)
+卡帕西被 Teknium 点名,Anthropic 被曝限制员工参与开放 AI 研究 | 量子位 | https://www.qbitai.com/2026/12/519486.html (Teknium X 爆料; Kingma 险遭解雇一说未获本人或 Anthropic 证实, 稿件中已标注为传闻; Anthropic 限制外部预训练研究为官方公告)
+韩国启动 528 项国家资格考试 AI 作弊排查,8901 人进入核查名单 | 新华社 / IT之家 | https://www.ithome.com/1/047/733.htm (朝鲜日报/中央日报/韩联社多源; 8901 人仅为追加核查对象, 不等于确认作弊)

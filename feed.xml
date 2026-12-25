@@ -5,7 +5,7 @@
     <description>每天一期 10-20 分钟的娱乐科技节目「科技八卦局」:首席吃瓜官瓜仔带你聊科技大佬的争议与故事、大厂竞争内幕、AI 创业圈秘闻。素材来自 TechCrunch、The Verge、WIRED、量子位、IT之家、Hacker News 等公开报道与社区讨论,事实与传闻分开表述,每集描述附原始来源链接。</description>
     <link>https://lehaoda.github.io/tech-gossip</link>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:38:21 -0600</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:41:45 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-gossip/cover.png</url>
       <title>科技八卦局</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
+  <item>
+    <title>科技八卦局 2026-12-25 · 第46期</title>
+    <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>SpaceX 技术员诉讼案:24 岁员工高压工作后去世,母亲起诉 <a href="https://www.ithome.com/1/047/515.htm">SpaceX 技术员诉讼案:24 岁员工高压工作后去世,母亲起诉</a></li><li>特斯拉获准收购德国机床厂 EMAG 部分资产 <a href="https://www.qbitai.com/2026/12/519455.html">特斯拉获准收购德国机床厂 EMAG 部分资产</a></li><li>AI 安全人才争夺战:METR 开价 68.7 万美元年薪仍缺人 <a href="https://www.ithome.com/1/047/735.htm">AI 安全人才争夺战:METR 开价 68.7 万美元年薪仍缺人</a></li><li>卡帕西被 Teknium 点名,Anthropic 被曝限制员工参与开放 AI 研究 <a href="https://www.qbitai.com/2026/12/519486.html">卡帕西被 Teknium 点名,Anthropic 被曝限制员工参与开放 AI 研究</a></li><li>韩国启动 528 项国家资格考试 AI 作弊排查,8901 人进入核查名单 <a href="https://www.ithome.com/1/047/733.htm">韩国启动 528 项国家资格考试 AI 作弊排查,8901 人进入核查名单</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-gossip/#2026-12-25</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-12-25</guid>
+    <pubDate>Fri, 25 Dec 2026 07:41:45 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-25.m4a" type="audio/mp4" length="6369355"/>
+    <itunes:duration>736</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
+  </item>
   <item>
     <title>科技八卦局 2026-12-24 · 第45期</title>
     <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>荷兰法院裁定 Meta 立即停售智能眼镜 <a href="https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands">荷兰法院裁定 Meta 立即停售智能眼镜</a></li><li>特斯拉 Cybercab 首次交付私人车主 <a href="https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/">特斯拉 Cybercab 首次交付私人车主</a></li><li>OpenAI 恢复测试 EIM-1 模型 <a href="https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident">OpenAI 恢复测试 EIM-1 模型</a></li><li>Hugging Face 曝 Qwen4 假冒模型投毒事件 <a href="https://www.ithome.com/1/047/138.htm">Hugging Face 曝 Qwen4 假冒模型投毒事件</a></li><li>Sam Altman 呼吁成立联邦 AI 监管机构 <a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/">Sam Altman 呼吁成立联邦 AI 监管机构</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Sun, 06 Dec 2026 08:46:07 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-06.m4a" type="audio/mp4" length="6291503"/>
     <itunes:duration>732</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
-  </item>
-  <item>
-    <title>科技八卦局 2026-12-05 · 第26期</title>
-    <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>英伟达 SEC 延迟披露文件「自爆」+ 黄仁勋听证后续 + 特朗普变脸 <a href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/">英伟达 SEC 延迟披露文件「自爆」+ 黄仁勋听证后续 + 特朗普变脸</a></li><li>盖茨炮轰马斯克:USAID「零死亡」是「可怕的谎言」 <a href="https://www.ithome.com/1/037/485.htm">盖茨炮轰马斯克:USAID「零死亡」是「可怕的谎言」</a></li><li>OpenAI 宣称证伪四维光滑庞加莱猜想(六篇论文 465 页,待独立验证) <a href="https://www.qbitai.com/2026/12/515507.html">OpenAI 宣称证伪四维光滑庞加莱猜想(六篇论文 465 页,待独立验证)</a></li><li>Anthropic 自曝:Claude 训练算力低于 10^26 FLOPs,loss 曲线公开 <a href="https://www.ithome.com/1/037/448.htm">Anthropic 自曝:Claude 训练算力低于 10^26 FLOPs,loss 曲线公开</a></li><li>乔治·霍兹承认 AI 编程超过自己(190 天前曾断言「智能体不会编程」) <a href="https://www.ithome.com/1/037/528.htm">乔治·霍兹承认 AI 编程超过自己(190 天前曾断言「智能体不会编程」)</a></li><li>点评段引用:英国国王查尔斯三世白金汉宫招待会,谷歌 DeepMind/英伟达/OpenAI/Anthropic/微软/亚马逊联合发布 AI 原则 <a href="https://www.ithome.com/1/037/449.htm">点评段引用:英国国王查尔斯三世白金汉宫招待会,谷歌 DeepMind/英伟达/OpenAI/Anthropic/微软/亚</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-gossip/#2026-12-05</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-12-05</guid>
-    <pubDate>Sat, 05 Dec 2026 08:17:31 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-05.m4a" type="audio/mp4" length="6357242"/>
-    <itunes:duration>745</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
   </item>
   </channel>
