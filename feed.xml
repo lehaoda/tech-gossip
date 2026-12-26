@@ -5,7 +5,7 @@
     <description>每天一期 10-20 分钟的娱乐科技节目「科技八卦局」:首席吃瓜官瓜仔带你聊科技大佬的争议与故事、大厂竞争内幕、AI 创业圈秘闻。素材来自 TechCrunch、The Verge、WIRED、量子位、IT之家、Hacker News 等公开报道与社区讨论,事实与传闻分开表述,每集描述附原始来源链接。</description>
     <link>https://lehaoda.github.io/tech-gossip</link>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:41:45 -0600</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:39:51 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-gossip/cover.png</url>
       <title>科技八卦局</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
+  <item>
+    <title>科技八卦局 2026-12-26 · 第47期</title>
+    <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>Claude 被曝偷偷删除科研训练数据,Anthropic 研究员承认自家也遇过 <a href="https://www.qbitai.com/2026/12/519593.html">Claude 被曝偷偷删除科研训练数据,Anthropic 研究员承认自家也遇过</a></li><li>多家中国企业反制 Anthropic:声湃、蚂蚁 inclusionAI、原点星辉限制 Claude <a href="https://www.ithome.com/1/047/928.htm">多家中国企业反制 Anthropic:声湃、蚂蚁 inclusionAI、原点星辉限制 Claude</a></li><li>网友估算 Grok 单次训练成本约二点四四亿美元,马斯克回复 Bullseye <a href="https://www.ithome.com/1/047/920.htm">网友估算 Grok 单次训练成本约二点四四亿美元,马斯克回复 Bullseye</a></li><li>日本修订车辆安全标准:部分无人车可取消方向盘踏板,为 Cybercab 铺路 <a href="https://www.ithome.com/1/047/895.htm">日本修订车辆安全标准:部分无人车可取消方向盘踏板,为 Cybercab 铺路</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-gossip/#2026-12-26</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-12-26</guid>
+    <pubDate>Sat, 26 Dec 2026 07:39:51 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-26.m4a" type="audio/mp4" length="6355495"/>
+    <itunes:duration>727</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
+  </item>
   <item>
     <title>科技八卦局 2026-12-25 · 第46期</title>
     <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>SpaceX 技术员诉讼案:24 岁员工高压工作后去世,母亲起诉 <a href="https://www.ithome.com/1/047/515.htm">SpaceX 技术员诉讼案:24 岁员工高压工作后去世,母亲起诉</a></li><li>特斯拉获准收购德国机床厂 EMAG 部分资产 <a href="https://www.qbitai.com/2026/12/519455.html">特斯拉获准收购德国机床厂 EMAG 部分资产</a></li><li>AI 安全人才争夺战:METR 开价 68.7 万美元年薪仍缺人 <a href="https://www.ithome.com/1/047/735.htm">AI 安全人才争夺战:METR 开价 68.7 万美元年薪仍缺人</a></li><li>卡帕西被 Teknium 点名,Anthropic 被曝限制员工参与开放 AI 研究 <a href="https://www.qbitai.com/2026/12/519486.html">卡帕西被 Teknium 点名,Anthropic 被曝限制员工参与开放 AI 研究</a></li><li>韩国启动 528 项国家资格考试 AI 作弊排查,8901 人进入核查名单 <a href="https://www.ithome.com/1/047/733.htm">韩国启动 528 项国家资格考试 AI 作弊排查,8901 人进入核查名单</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Mon, 07 Dec 2026 08:10:38 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-07.m4a" type="audio/mp4" length="6652591"/>
     <itunes:duration>764</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
-  </item>
-  <item>
-    <title>科技八卦局 2026-12-06 · 第27期</title>
-    <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>黄仁勋众议院外交事务委员会闭门作证实录:138次「我不记得」、122次「我不知道」,承认婚外情,白宫指示前后矛盾 <a href="https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/">黄仁勋众议院外交事务委员会闭门作证实录:138次「我不记得」、122次「我不知道」,承认婚外情,白宫指示前后矛盾</a></li><li>SK 海力士与台积电谋求降低对英伟达依赖:英伟达占两者营收近两成,HBM 业务占比最高可达 70% <a href="https://www.ithome.com/1/037/691.htm">SK 海力士与台积电谋求降低对英伟达依赖:英伟达占两者营收近两成,HBM 业务占比最高可达 70%</a></li><li>OpenAI 与 Anthropic 罕见联合声明:测试未发布模型时发现互联网密码学底层弱点,「一直存在」、非即时威胁,后量子迁移提前到 2027 上半年 <a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/">OpenAI 与 Anthropic 罕见联合声明:测试未发布模型时发现互联网密码学底层弱点,「一直存在」、非即时威胁,</a></li><li>微软发布 MAI Transcribe 2.5 语音转文字模型:65 种语言、一万关键词、一小时音频六秒转完、每小时零点一美元 <a href="https://microsoft.ai/news/mai-transcribe-2-5/">微软发布 MAI Transcribe 2.5 语音转文字模型:65 种语言、一万关键词、一小时音频六秒转完、每小时零点</a></li><li>Tidal 12 月 9 日起下架约 2900 万首完全 AI 生成歌曲并禁止后续上传,与 Ircam Amplify 合作检测 <a href="https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/">Tidal 12 月 9 日起下架约 2900 万首完全 AI 生成歌曲并禁止后续上传,与 Ircam Amplify </a></li><li>马斯克连帖抨击比尔·盖茨骂其「混蛋」,称 USAID 是其秘密资金;转发帖文称 USAID 向其资助机构提供超 90 亿美元 <a href="https://www.ithome.com/1/037/695.htm">马斯克连帖抨击比尔·盖茨骂其「混蛋」,称 USAID 是其秘密资金;转发帖文称 USAID 向其资助机构提供超 90 亿</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-gossip/#2026-12-06</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-12-06</guid>
-    <pubDate>Sun, 06 Dec 2026 08:46:07 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-06.m4a" type="audio/mp4" length="6291503"/>
-    <itunes:duration>732</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
   </item>
   </channel>

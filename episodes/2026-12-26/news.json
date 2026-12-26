@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-26",
+ "weekday": "星期六",
+ "window_hours": 24,
+ "fetched_at": "2026-12-26T13:30:47.889517+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found"
+ ],
+ "candidates": [
+  {
+   "title": "华为 nova 17 系列部分规格曝光，超能版搭载万级巨容量电池",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/939.htm",
+   "published": "2026-12-26T09:54:56+00:00",
+   "age_hours": 3.6,
+   "score": 10.0,
+   "summary": "IT之家 12 月 26 日消息，博主 @数码闲聊站 今日曝光华为 nova 17 系列新机的部分规格，包括 nova 17 超能版、nova 17 阔直板、nova 17 标准版。 其中，nova 17 超能版中端线搭载 10000mAh+ 巨容量电池，芯片是麒麟 8020；阔直板是天马 OLED (PXV 和星芒也是) 显示屏，搭载 7000mAh 电池 + 麒麟 9015s 芯片；标准版麒麟 9 系芯片 + 超 7000mAh 电池，采用方圆大矩阵 Deco 设计。 据其此前爆料，华为 nova 17 阔直板搭载 6.39 英寸 LTPS 16:9.5 阔屏，后置三摄红枫影像，提供黑、白"
+  },
+  {
+   "title": "多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/928.htm",
+   "published": "2026-12-26T09:02:29+00:00",
+   "age_hours": 4.5,
+   "score": 10.0,
+   "summary": "IT之家 12 月 26 日消息，近日，围绕美国人工智能公司 Anthropic 旗下 Claude 的数据获取和模型使用政策，中国科技行业出现一波限制措施。 中国播客基础设施平台声湃（WavPub）、蚂蚁集团旗下 AI 团队 inclusionAI，以及国内 AI 企业原点星辉（StartLux）先后采取行动，分别从内容访问、开源模型授权等方面限制 Anthropic 获取或使用相关资源。 此次争议与 Anthropic 近期调整 Claude 模型使用政策有关。该公司宣布限制外部用户利用新一代 Opus 模型开展大语言模型预训练相关研究，涉及训练数据、模型架构和优化技术等方向。这一政策引发"
+  },
+  {
+   "title": "消息称某厂 2nm 旗舰阔直板工程机搭载 6.39 英寸 OLED 屏，预计为荣耀旗下",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/923.htm",
+   "published": "2026-12-26T08:48:13+00:00",
+   "age_hours": 4.7,
+   "score": 10.0,
+   "summary": "IT之家 12 月 26 日消息，据博主 @数码闲聊站 今日爆料，某厂阔直板工程机的屏幕是 6.39 英寸京东方 OLED 屏，搭载 2nm 旗舰芯片。结合博主表情符号暗示及评论区讨论，该机预计归属荣耀旗下。 此前爆料显示，某厂阔直板旗舰工程机正在测试 2nm 骁龙 8E6 系列旗舰芯片，屏幕尺寸 6.39 英寸，电池容量“保 8 争 9K”； 芯片方面，爆料显示工程机倾向于采用 SM8950 方案，即第六代骁龙 8 至尊版（骁龙 8 Elite Gen 6），为台积电 2nm 工艺。 屏幕与形态上，该机采用 6.39 英寸阔直板直屏，比例约为 16:9.5；有网友询问新机是否与华为阔直板尺寸"
+  },
+  {
+   "title": "韩国约四分之一出版社曾收到疑似 AI 训练用购书大单，学术及专业类最“吃香”",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/892.htm",
+   "published": "2026-12-26T07:19:46+00:00",
+   "age_hours": 6.2,
+   "score": 9.5,
+   "summary": "IT之家 12 月 26 日消息，据韩媒《文化日报》报道，Anthropic 不加区分地使用图书训练 AI 引发争议之际，一项调查显示，韩国约四分之一的出版社收到过疑似用于 AI 训练的大宗图书订单。 当地时间 23 日，大韩出版文化协会发布《AI 训练用图书大宗采购情况调查报告》，公布了上述调查结果。协会希望通过此次调查，摸清韩文图书 被运往海外用于 AI 训练 的具体交易情况。 在接受调查的 121 家出版社中，28 家（占 23.1%）过去 3 年曾收到来自陌生客户的大宗图书订单。其中， 学术及专业类出版社 收到此类订单的比例最高，达 55.6%。 IT之家从数据中获悉，收到订单的出版社"
+  },
+  {
+   "title": "内存涨价 + 硬件堆料，消息称小米 REDMI 明年售价或冲上 7K-8K 档位",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/881.htm",
+   "published": "2026-12-26T06:45:19+00:00",
+   "age_hours": 6.8,
+   "score": 8.5,
+   "summary": "IT之家 12 月 26 日消息，@数码闲聊站 今天（26 日）下午在微博爆料称，红米明年预计会 冲上 7K-8K 档位 。随后，他在回复网友“是内存涨价太多还是硬件堆料太猛”一问时回复： 两个因素都有 。 就在本月早些时候，小米 REDMI Turbo 5 系列 开启了新一轮价格调整 。 其中 Turbo 5 标准版： 12GB+256GB 版本由首发价 1999 元升至 3299 元， 16GB+256GB 由 2299 元升至 3599 元， 12GB+512GB 由 2299 元升至 3799 元， 16GB+512GB 由 2599 元升至 4099 元。 相比 2026 年 1 月"
+  },
+  {
+   "title": "马斯克回应 xAI 与 Anthropic 技术差距：我们的成立时间只有对方一半、OpenAI 四分之一，当年创办 OpenAI 只是当副业",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/976.htm",
+   "published": "2026-12-26T12:46:16+00:00",
+   "age_hours": 0.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 26 日消息，马斯克今天在 X 上回应网友关于 xAI 为何在前沿大模型领域落后 Anthropic 的提问时表示，xAI 的成立时间只有 Anthropic 的一半、OpenAI 的四分之一。 随后，他又从另一角度反问，如果让当前的超级智能（SI）公司去创办 SpaceX 和特斯拉，它们能否做到，而且他当年创办 OpenAI 只是把它当副业。 当地时间 12 月 25 日，X 用户 @Bitbug15（SegWit）发帖提问，马斯克的 AI 公司没能在前沿模型上领先，并表示希望其能够追上 Anthropic。马斯克回复称：“我们成立时间只有 Anthropic 的一半，O"
+  },
+  {
+   "title": "华硕 a 豆 microSD 存储卡 8GB 上市：读速 100MB/s，售 25.9 元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/970.htm",
+   "published": "2026-12-26T12:07:42+00:00",
+   "age_hours": 1.4,
+   "score": 7.5,
+   "summary": "IT之家 12 月 26 日消息，华硕 a 豆存储卡新增了 8GB 版本，与之前推出的大容量红色版本不同，8GB 版本采用陨石灰配色，定价为 25.9 元。 京东 华硕（ASUS）a 豆存储卡 a 豆存储卡 8GB 25.9 元 直达链接 该产品为 microSD HC 规格存储卡，卡面印有 adol 品牌标识以及 V10、A1、U1 等性能等级标识，外壳采用环氧树脂材质，尺寸约 11mm × 15mm × 1mm。 性能方面，这款存储卡读取速度约 100MB/s，写入速度约 30MB/s，符合 A1、V10、U1 国际传输标准。 华硕表示，该产品采用 S+ 级全新升级高速芯片，保障数据传输过"
+  },
+  {
+   "title": "长城全新坦克 300 首次 OTA 开启推送：新增苹果 CarPlay、数字钥匙等",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/968.htm",
+   "published": "2026-12-26T11:39:24+00:00",
+   "age_hours": 1.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 26 日消息，长城全新坦克 300 今日面向国内车主开启首次 OTA 推送，本次升级围绕 AI 座舱、苹果生态互联、电池管理与车机交互展开，Master Agent 智慧语音大模型正式上车。 IT之家从官方海报获悉，Master Agent 智慧语音大模型带来三项能力升级： 复杂出行智能规划 ：支持模糊地名识别、多途经点串联导航，行程可随时修改，一句话规划全程路线； 自然语义车控推理 ：无需背诵固定口令，表达体感即可控车，联动多设备协同调节座舱； 多意图并行处理 ：一句话同时下达导航、车控需求，系统智能拆解任务、有序分步执行。 上述功能适用车型为全新坦克 300L Hi4-"
+  },
+  {
+   "title": "You’ll Need to Update Your Phone More Often Now",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+   "published": "2026-12-26T10:00:00+00:00",
+   "age_hours": 3.5,
+   "score": 7.5,
+   "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying."
+  },
+  {
+   "title": "华为云：通过国家首批智算云服务安全评估试点",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/922.htm",
+   "published": "2026-12-26T08:45:43+00:00",
+   "age_hours": 4.8,
+   "score": 7.5,
+   "summary": "IT之家 12 月 26 日消息，华为云今日宣布，近日，由国家网信办牵头、四部委联合组织的智算云安全评估总结会召开， 华为云试点顺利通过首批智算云服务安全评估 。 IT之家获悉，本次评估由国家网信办正式委托中国电子技术标准化研究院承担检查工作，围绕智算云服务及交付平台，开展多轮深度现场测试。 据官方介绍，华为云纵深防御体系横向聚焦三大核心防护： 大模型安全 ：现网监测显示，华为云大模型防火墙正常业务请求扰动水平低于 0.01%（误报率）；支持在原生 WAF、模型网关、MaaS 服务等位置开启；支持多种主流语言的提示词注入攻击、敏感信息泄露等检测；面对多轮诱导、间接注入等复杂攻击，支持 256K"
+  },
+  {
+   "title": "22 万块英伟达 GB300 训练 20 天：网友估算 Grok 单次训练成本约 2.44 亿美元，获马斯克认可",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/920.htm",
+   "published": "2026-12-26T08:38:22+00:00",
+   "age_hours": 4.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 26 日消息，金融科技公司 Fintool 创始人尼古拉斯 · 布斯塔曼特（Nicolas Bustamante）根据马斯克此前披露的训练规模和时间，估算了 SpaceXAI 训练新一代 3.6 万亿参数 Grok 模型所需的算力成本。马斯克则回应称“Bullseye”（正中靶心）。 按照他的估算，以 SpaceX 使用 22 万块英伟达 GB300 连续运行 20 天计算，单次训练的自有硬件成本约为 2.44 亿美元 （IT之家注：现汇率约合 16.32 亿元人民币） ；而如果按照云服务商公开报价计算，同等算力的租赁费用可能高达 19 亿美元 （现汇率约合 127.08 "
+  },
+  {
+   "title": "2026 年科技圈荒诞事件盘点：Anthropic 与五角大楼冲突、OpenAI 智能体越狱、英伟达黄仁勋婚外情风波",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/905.htm",
+   "published": "2026-12-26T08:09:49+00:00",
+   "age_hours": 5.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 26 日消息，科技媒体 TechCrunch 昨日发文，盘点了 2026 年科技行业的一系列离奇事件。与去年相比，今年的种种怪象显得更加复杂，也更令人不安。 去年，AI 能力不断提升，科技巨头与白宫的关系日益紧密，同时也出现了马斯克打造 AI 二次元女友、抗衰老富豪布莱恩 · 约翰逊（Bryan Johnson）直播服用致幻蘑菇、OpenAI CEO 萨姆 · 奥尔特曼（Sam Altman）因橄榄油用法受到调侃等事件。 今年类似趋势仍在延续，AI 开始解决数学难题，SpaceX 与 xAI 业务在合并后启用 SpaceXAI 名称，随后又因美国总统特朗普有关“超级智能”称"
+  },
+  {
+   "title": "华为何刚回顾余承东当年临时宣布只做鸿蒙，未提前与团队商量",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/904.htm",
+   "published": "2026-12-26T08:05:16+00:00",
+   "age_hours": 5.4,
+   "score": 7.5,
+   "summary": "IT之家 12 月 26 日消息，华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》节目中回顾了华为当年下定决心全面转向原生鸿蒙的经过。 据其透露，余承东在发布会上临时宣布华为未来新机只做鸿蒙、采用单框架路线，事先并未和团队商量。该决定公布后，余承东事后解释了两点考虑： 一是不给自己留退路，二是给开发者信心 。 何刚提到，不给自己留退路是指如果鸿蒙不成功， 那华为终端基本上就走不下去了 。给开发者信心就是要让开发者相信，华为未来的每一台发货，每一台消费者买的华为手机，未来都是原生鸿蒙系统。所以通过这种方式，让开发者更有信心的支持应用开发。 据IT之家 12 月 2 日报道，在华为鸿蒙生态"
+  },
+  {
+   "title": "华为海思发布智能穿戴 RISC-V 芯片 Hi3322V：自研仿 3D GPU、支持星闪 2.0",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/896.htm",
+   "published": "2026-12-26T07:32:54+00:00",
+   "age_hours": 6.0,
+   "score": 7.5,
+   "summary": "IT之家 12 月 26 日消息，今天（12 月 26 日）在武汉光谷希尔顿酒店举办的“2026 上海海思开发者大会”上，华为旗下上海海思面向轻智能终端， 发布型号为 Hi3322V 的 RISC-V 芯片。 IT之家查询华为海思官网，附上官方规格信息如下： 模块 规格与能力 CPU RISC-V LINX 双核架构：主核 MCPU 266MHz + 连接核 BCPU 64MHz；主核可深度睡眠，连接核维持无线连接 AI 算力 内置 Nano NPU，主频 200MHz，INT8 算力 50 GOPS；支持端侧语音智能处理、多路精准拾音、降噪与智能唤醒 GPU 与显示 海思自研仿 3D GPU"
+  },
+  {
+   "title": "日本修订车辆安全标准：部分无人车可取消方向盘、踏板，为引入特斯拉 Cybercab 铺路",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/895.htm",
+   "published": "2026-12-26T07:29:25+00:00",
+   "age_hours": 6.0,
+   "score": 7.5,
+   "summary": "IT之家 12 月 26 日消息，日本国土交通省于 12 月 25 日宣布修订《道路运送车辆安全标准》，符合条件的无人驾驶车辆可不再配备方向盘、踏板和后视镜等装置，相关规定自 12 月 27 日起适用。这为特斯拉 Cybercab 一类车型进入日本市场扫除了硬件方面的一项重要法规障碍。 据 CNET Japan 报道，此次适用豁免的对象是未设驾驶席、仅能以不高于 6 km/h 的速度手动驾驶的自动驾驶车辆。符合条件的车型无需配备方向盘、油门和刹车踏板等驾驶操作装置，车道偏离警告等面向驾驶员的提示装置，以及后视镜等与驾驶员视野有关的标准也不再适用。无人驾驶卡车还可豁免碰撞试验、车窗玻璃强度等部分"
+  },
+  {
+   "title": "Claude被发现偷删训练数据！A社也承认了",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/519593.html",
+   "published": "2026-12-26T01:57:19+00:00",
+   "age_hours": 11.6,
+   "score": 7.5,
+   "summary": "Claude此前就被质疑故意搞砸AI研究"
+  },
+  {
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "published": "2026-12-25T23:25:29+00:00",
+   "age_hours": 14.1,
+   "score": 7.5,
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+  },
+  {
+   "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+   "published": "2026-12-26T12:00:00+00:00",
+   "age_hours": 1.5,
+   "score": 7.0,
+   "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027"
+  },
+  {
+   "title": "AI 能无限自我进化吗？谷歌等机构实测 DeepSeek 等模型发现连续改进面临瓶颈，30 轮实验陷入停滞",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/888.htm",
+   "published": "2026-12-26T07:04:49+00:00",
+   "age_hours": 6.4,
+   "score": 7.0,
+   "summary": "IT之家 12 月 26 日消息，目前 Anthropic 内部几乎全部代码已由 AI 生成，所以很多人提出疑问 ——AI 智能体能否通过不断自我改进的工作方式持续升级？ 来自英属哥伦比亚大学、滑铁卢大学、加州大学伯克利分校、谷歌等机构的研究人员于当地时间 12 月 24 日在 arXiv 发布论文，对 DeepSeek 等 7 款大模型进行了测试。 研究人员为此特意推出了 RSIBench 测试基准，用于评估 AI 智能体能否持续改进自身的工作框架。 这项实验与传统的大模型训练不同。研究人员没有调整模型本身的参数，而是允许 AI 根据此前的任务执行记录，修改提示词、工具运行机制、上下文管理、"
+  },
+  {
+   "title": "马斯克 X 发文回忆宾大中国室友任宇翔：同车赴斯坦福，退学创业前已想造火箭",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/973.htm",
+   "published": "2026-12-26T12:24:54+00:00",
+   "age_hours": 1.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 26 日消息，特斯拉创始人埃隆・马斯克 12 月 25 日在 X 上回忆，他与宾夕法尼亚大学的中国室友任宇翔一起开车前往斯坦福，两人选了同一所研究生院，到加州后走上了不同道路。 一名网友摘引任宇翔回忆的细节：马斯克当时已经想造火箭，但手头没钱，也认为没人会投资，得先赚到第一桶金。1995 年，马斯克表示自己再也等不下去了，因为现在有了一种新事物，叫做互联网。目前在加利福尼亚，互联网将会成为一个热点。 等他在互联网上赚点钱，就回来建造火箭 。 IT之家查询获悉，两人 1992 年同在宾大就读，是物理实验搭档。任宇翔是上海人，曾代表中国队夺得第 22 届国际物理奥赛金牌（199"
+  },
+  {
+   "title": "官宣：新款小米 SU7 Ultra 预计 2027 年第二季度发布",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/972.htm",
+   "published": "2026-12-26T12:24:18+00:00",
+   "age_hours": 1.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 26 日消息，小米汽车「Ultra Club 年度之夜」今日在上海国际赛车场启幕。 据博主 @苏黎世贝勒爷 分享，小米汽车副总裁李肖爽今晚宣布， 小米 SU7 Ultra 2027 年预计第二季度发布 。 据IT之家此前报道， 新款小米 SU7 Ultra 已完成申报 ；车长区间为 5086mm - 5315mm，车宽为 1970mm 或 2014mm，车高为 1465mm 或 1509mm，轴距固定为 3000mm。 新车采用 三电机四驱布局，前电机峰值功率 288kW，左右后电机峰值功率均为 425kW，系统综合最大功率达 1138kW ，对应的最高车速为 318km/"
+  },
+  {
+   "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+   "published": "2026-12-26T12:00:00+00:00",
+   "age_hours": 1.5,
+   "score": 6.5,
+   "summary": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one."
+  },
+  {
+   "title": "Apple Stock: 2027 Will Be a Product-Heavy Year - Barron's",
+   "source": "Google News Tech",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSThXSlBKaENGdHNCek5xMlNESlJzTnZRVVQ1dFVDdU9scHkydHNlYmJBMzBOa1hFUFU5UlV6T0ZBZlF6cjBtNTRKc185OHZ6VkNCUjFmZEJvT1pCeE5Xd3hoM1hjNmZlS0RtMVctTTFRX3VlR0k0c0kzeHp6TllTZW04dw?oc=5",
+   "published": "2026-12-26T11:32:02+00:00",
+   "age_hours": 2.0,
+   "score": 6.5,
+   "summary": "Apple Stock: 2027 Will Be a Product-Heavy Year Barron's Why Apple won’t release an iPhone 19 next year Mashable iPhone 20: Apple may plan to merge the iPhone and iPhone Air Notebookcheck Here's another look at the iPhone 20 Pro's quad-curved front glass GSMArena.com Anniversary iPhone 20 Pro's bezel"
+  },
+  {
+   "title": "微信鸿蒙版 App 获 8.0.25.33 尝鲜升级，电话界面图标对齐其他端",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/965.htm",
+   "published": "2026-12-26T11:12:24+00:00",
+   "age_hours": 2.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 26 日消息，继昨日邀测升级后，微信鸿蒙版 App 今日在华为应用市场（App Gallery）发布了 8.0.25.33 (8395041) 版本尝鲜升级，测试时间为 2026/12/26-2027/1/25。 微信鸿蒙版 App 尝鲜可能量少，有需要的用户可通过应用市场-我的-应用尝鲜-点击搜索框搜索。 和往常一样，本次更新的说明依旧为“修复了一些已知问题”。据博主 @伤心萨摩耶 整理，8.0.25 版本的微信新增了以下特性： 设置＞朋友权限新增「仅聊天」入口，可管理仅聊天的朋友； 聊天支持爱心互碰、炸便便等表情互动（需两人分开发送完成互动）； 转发内容选择聊天后新增支"
+  },
+  {
+   "title": "Social Media Is Experiencing Its Big Tobacco Moment",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+   "published": "2026-12-26T11:00:00+00:00",
+   "age_hours": 2.5,
+   "score": 6.5,
+   "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms."
+  },
+  {
+   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use - WIRED",
+   "source": "Google News Tech",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeFRRVnF1X242WE9jTkdTeGtCU3BIV2duWUdVNzNQblJRN2RIbmZWOHFQM1Nld0FZa21WVTVRQXJPWmJQRmNYaXJ5aDZXRjk2OVJiTnhKWTJEWXVWb2o3T1RBVkdmRkh4UGlSelFPS0FyZHROejBzRUYyaFJYUTRDREhsRks5dUE5TS1aRXlDb1BCaWVxdFlSSHVtQnBnWEtSZklDRXIwc2ZPdw?oc=5",
+   "published": "2026-12-26T10:30:00+00:00",
+   "age_hours": 3.0,
+   "score": 6.5,
+   "summary": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use WIRED Google integrates Gemini directly into Chrome to compete with OpenAI and Perplexity TechPana How to Create and Use Chrome Skills to Save Gemini Prompts for Any Website Online Tech Tips Gemini Gems have disappeared f"
+  },
+  {
+   "title": "雷军回应俞敏洪：多谢帮小米澎程宣传，回北京请你喝酒！",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/938.htm",
+   "published": "2026-12-26T09:49:39+00:00",
+   "age_hours": 3.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 26 日消息，面对新东方创始人俞敏洪在哈尔滨冰雪大世界喊话，小米集团创始人、董事长兼 CEO 雷军今日在微博上回应称：“谢谢老俞帮小米澎程宣传，回京后请你喝酒！” IT之家此前报道，这场互动发生前，雷军已于 12 月 24 日下午现身哈尔滨冰雪大世界，参观了小米澎程主题冰建展区。 现场视频显示，雷军身穿蓝色长款羽绒服，在小米汽车副总裁李肖爽的陪同下，于“叠叠乐”冰雕前拍照打卡，还体验了园区的“超级冰滑梯”项目。 后续，俞敏洪现身哈尔滨冰雪大世界，打卡小米汽车主题冰雕并公开向雷军隔空喊话“给你免费做广告，你得请我吃饭”。 另外，俞敏洪 12 月 25 日也出席了黑龙江“伊春 "
+  },
+  {
+   "title": "比亚迪腾势 N8 第 1 万辆下线，售价 26.99 万元起",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/937.htm",
+   "published": "2026-12-26T09:42:33+00:00",
+   "age_hours": 3.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 26 日消息，比亚迪腾势汽车总经理李慧今日宣布，腾势 N8 达成第 1 万辆下线里程碑，第 1 万辆正式下线。 据IT之家此前报道， 腾势 N8 于 11 月 12 日正式上市 ，共推出 6 款配置车型，官方指导价区间为 26.99 万-32.99 万元。 纯电尊荣型：26.99 万元 纯电旗舰型：27.99 万元 纯电易三方尊荣型：30.99 万元 纯电易三方旗舰型：32.99 万元 插混易三方尊荣型：30.09 万元 插混易三方旗舰型：32.09 万元 新车车身尺寸为 5150/1999/1820mm，轴距 3075mm，配备天神之眼 5.0 智能驾驶辅助系统。内饰搭载"
+  },
+  {
+   "title": "用户反馈 Win11 自带“图形工具”可选功能导致 KB5143899 更新失败，卸载后恢复正常",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/929.htm",
+   "published": "2026-12-26T09:17:56+00:00",
+   "age_hours": 4.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 26 日消息，据 Neowin 今日报道，有用户发现，Windows 11 中一项可选功能，可能导致系统更新安装失败。 这名用户此前尝试安装 2026 年 12 月 Windows 更新 KB5143899 时，连续遭遇安装失败，系统报错 0x800f081f。 在尝试多种修复方法均无效后，该用户通过分析系统日志，发现微软的 Graphics Tools（图形工具）功能可能与更新故障有关。关闭该功能并重启电脑后，原本一直安装失败的更新包顺利完成安装。 据介绍，为解决问题，该用户曾先后尝试从微软更新目录手动下载补丁、使用 PowerShell 和 DISM 命令安装、在安全模"
+  },
+  {
+   "title": "华为 Pura X View 阔直板推送鸿蒙 HarmonyOS 7.0.0.136 SP8 版本：新增轮班制闹钟、智感畅行模式等",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/925.htm",
+   "published": "2026-12-26T08:57:03+00:00",
+   "age_hours": 4.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 26 日消息，华为 Pura X View 阔直板等机型推送鸿蒙 HarmonyOS 7.0.0.136 SP8 版本，本次更新时钟支持轮班制闹钟，可根据班次设置闹钟，同时新增智感畅行模式。 IT之家整理如下： 时钟 新增轮班制闹钟，支持根据不同班次情况自定义闹钟，起床闹钟设置更便捷 音频 优化音效体验，调整为尊享模式、舒享模式、静享模式三档音质，不同场景为您提供不同音效体验 (设置> 声音和振动 > 音质) 情景模式 新增智感畅行模式，支持智能路况提醒、通话自动免提、智能延迟熄屏等功能，还能设置触发条件自动生效该模式，让出行工作更智能 (设置> 情景模式 > 智感畅行) "
+  }
+ ]
+}
