@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-27",
+ "episode": "第48期",
+ "scenes": [
+  {
+   "type": "open",
+   "start": 0,
+   "end": 1
+  },
+  {
+   "type": "story",
+   "start": 2,
+   "end": 11,
+   "title": "余承东拍板华为阔直板",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/162.htm"
+  },
+  {
+   "type": "story",
+   "start": 12,
+   "end": 16,
+   "title": "比亚迪亿美元投地平线",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/217.htm"
+  },
+  {
+   "type": "story",
+   "start": 17,
+   "end": 23,
+   "title": "首尔大教授停用Claude",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/160.htm"
+  },
+  {
+   "type": "story",
+   "start": 24,
+   "end": 26,
+   "title": "AI看病会滑跪",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+  },
+  {
+   "type": "story",
+   "start": 27,
+   "end": 30,
+   "title": "Claude Code之父暴论",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/519770.html"
+  },
+  {
+   "type": "outro",
+   "start": 31,
+   "end": 35
+  }
+ ]
+}

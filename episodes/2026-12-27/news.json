@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-27",
+ "weekday": "星期日",
+ "window_hours": 24,
+ "fetched_at": "2026-12-27T13:30:56.447547+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found"
+ ],
+ "candidates": [
+  {
+   "title": "消息称华为内部起初不看好 Pura X View，最终还是由余承东直接拍板推进",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/162.htm",
+   "published": "2026-12-27T07:17:50+00:00",
+   "age_hours": 6.2,
+   "score": 9.5,
+   "summary": "IT之家 12 月 27 日消息，此前的爆料显示，华为 Pura X View 阔直板手机最新销量已逼近 150 万台， 周增量保持着超十万台的态势 。 据博主 @馮偉文 透露，当初华为内部并不看好该项目，多次评审都被毙， 最终还是由余承东（华为常务董事、产品投资委员会主任、终端 BG 董事长）直接拍板推进 。博主提到，这款机型一开始备货没那么多，原本首批备货准备卖两三个月的，结果 2 天就清了。 参考IT之家此前报道，近日，华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》节目中，披露了华为当年下定决心全面转向原生鸿蒙的经过。他称，余承东在发布会上临时宣布华为未来新机只做鸿蒙、采用单框"
+  },
+  {
+   "title": "消息称微软 Win11 语音输入功能明年改版，界面更圆润简洁、支持人声隔离",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/202.htm",
+   "published": "2026-12-27T09:07:15+00:00",
+   "age_hours": 4.4,
+   "score": 9.0,
+   "summary": "IT之家 12 月 27 日消息，Windows 爆料人士 @phantomofearth 今日凌晨在 X 平台透露，微软计划于 2027 年对 Windows 11 内置的语音输入（Voice Typing）功能进行改版，涉及界面设计、提示音以及功能设置等多个方面。 根据其分享的截图，新版语音输入采用了更加圆润、简洁的设计风格，与新版 Windows 搜索界面类似。 在收起状态下，整个语音输入面板仅显示一个麦克风图标，展开后则会显示设置和关闭按钮。 微软还为开始和停止语音输入设计了新的提示音。 该爆料人士随后补充称，微软还计划将语音输入的相关设置迁移至系统“设置”应用，在“系统 > 声音”下"
+  },
+  {
+   "title": "比亚迪追加投资地平线：潜在投资总金额约 1 亿美元，双方签署战略合作框架协议",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/217.htm",
+   "published": "2026-12-27T10:39:52+00:00",
+   "age_hours": 2.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 27 日消息，地平线 Horizon Robotics 今日在港交所公告，于 2026 年 12 月 25 日，与比亚迪股份有限公司签署战略合作框架协议。 地平线与比亚迪拟在汽车智能化技术与产品领域既有合作基础上，升级成为全方位战略合作关系， 覆盖先进技术研发、新兴领域探索、供应链安全与合规、全球供应链协同及共建品牌影响力 等方面。 地平线及比亚迪同意进一步深化智能驾驶、智能座舱及前沿车规级半导体技术领域的合作，同意将各自的优势拓展至具身智能等新兴领域。 地平线及比亚迪遵循市场化原则，探索建立长期产能保障与供应链协同机制。战略合作框架协议的期限为五年，自 2026 年 12"
+  },
+  {
+   "title": "It’s Official. I’m a Widget Guy Now",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+   "published": "2026-12-27T10:30:00+00:00",
+   "age_hours": 3.0,
+   "score": 7.5,
+   "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space."
+  },
+  {
+   "title": "Windows 负责人称 AI 智能体成为新用户，微软正推进安全管控",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/214.htm",
+   "published": "2026-12-27T10:21:40+00:00",
+   "age_hours": 3.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 27 日消息，据 Windows Latest 于当地时间 12 月 27 日报道，微软 Windows 负责人帕万 · 达武卢里（Pavan Davuluri）接受采访时表示，操作系统中现有的许多安全措施，是基于传统的应用使用模式而设计的 —— 即用户打开一个应用程序，由该程序完成特定任务。 然而，现在的 AI 智能体能够持续运行数小时，甚至自行编写代码并执行更多复杂任务。因此， 微软正通过“容器”技术将它们隔离起来，并施加它们无法自行更改的规则限制 。 Pavan Davuluri 指出，AI 智能体正进入 Windows 环境，而原有的安全架构并非为它们而设计： 长期"
+  },
+  {
+   "title": "26 年国补 31 日结束：苹果 Apple Watch S12 手表 46mm 版 2578 元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/201.htm",
+   "published": "2026-12-27T09:07:07+00:00",
+   "age_hours": 4.4,
+   "score": 7.5,
+   "summary": "苹果 Apple Watch Series 12 开售于 2026 年 9 月，铝金属 GPS 款 46mm 定价 3399 元，今日国补后仅需 2578 元： 京东 Apple Watch Series 12 GPS 款 46 毫米 国补后 2578 元 领 350 元券 Apple Watch Series 12 搭载全新健康感测系统和 S11 芯片，采用更大面积的光学心率传感器，可实现全天每 5 秒一次的心率测量，其心率变异性（HRV）的测量频率较上一代提升最高 24 倍。 基于新的健康感测数据，Series 12 引入了“准备状态”评分功能，通过分析近期活动量、训练负荷、生命体征和睡眠"
+  },
+  {
+   "title": "AI 加速发现手机系统漏洞，苹果 iOS 年内披露漏洞数量已超去年两倍",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/200.htm",
+   "published": "2026-12-27T08:58:16+00:00",
+   "age_hours": 4.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 27 日消息，据科技媒体《连线》（WIRED）美国当地时间 12 月 26 日报道， 随着 AI 工具大幅加快软件漏洞的挖掘速度，苹果、谷歌和微软在 2026 年均迎来了史上规模最大的软件补丁周期，手机操作系统的更新策略也正被迫调整。 报道统计的 2025 年与 2026 年修复漏洞数量及更新节奏对比显示： 平台 2025 年修复漏洞数 2026 年修复漏洞数 2026 年更新节奏 苹果 iOS 356 个 798 个 27 次含安全修复更新（2025 年为 20 次） 谷歌 Android 555 个 755 个 保持月度安全补丁周期 谷歌 Chrome 未披露 未披露 "
+  },
+  {
+   "title": "新加坡警方确认近期多起数据泄露事件涉 AI 攻击工具，已锁定部分相关人员身份",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/187.htm",
+   "published": "2026-12-27T08:28:30+00:00",
+   "age_hours": 5.0,
+   "score": 7.5,
+   "summary": "IT之家 12 月 27 日消息，据新加坡亚洲新闻台（CNA）当地时间 12 月 27 日报道，新加坡警察部队（SPF）与新加坡网络安全局（CSA）今日发布联合公告称， 近期波及新加坡多家机构的数据泄露事件涉及人工智能（AI）辅助工具的使用，其中包括代理式攻击框架（Agentic Offensive Frameworks，简称 AOFs）。 新加坡警方与网安局表示，这些工具据信是由位于海外的威胁行为者部署的， 警方目前已锁定了可能与部分攻击有关的涉案人员身份 ，并已向相关海外执法机构寻求协助，但因调查仍在进行中，现阶段暂无法披露更多细节。 官方在公告中指出，所谓代理式攻击框架（AOFs），是将"
+  },
+  {
+   "title": "腾讯网盘内测名额开始发放，免费用户提供 5GB 存储空间",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/181.htm",
+   "published": "2026-12-27T08:13:58+00:00",
+   "age_hours": 5.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 27 日消息，据IT之家网友反馈，腾讯网盘内测名额今日开始发放，免费用户提供 5GB 空间，升级为 Buddy One 会员，存储容量将提升至 1024GB。 据官方介绍，腾讯希望打造一款面向 Agent 使用的网盘产品， 作为 WorkBuddy 套件统一的存储基座 ，腾讯网盘致力于将用户散落在不同设备、应用与生态间的上下文统一归集、整理并供 WorkBuddy 丝滑消费，沉淀高价值成果。 产品页面显示，腾讯网盘提供 WorkBuddy 资料库、腾讯文档等官方连接，还支持 WorkBuddy 桌面版、DeepSeek Harness、OpenClaw 等 Agent。通过"
+  },
+  {
+   "title": "iPhone 17 Pro 京东 7159 元国补直降，AirPods 5 限时国补继续",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/177.htm",
+   "published": "2026-12-27T08:03:33+00:00",
+   "age_hours": 5.5,
+   "score": 7.5,
+   "summary": "京东现已开启苹果狂促，iPhone、AirPods 等国补后皆为好价： 点此查看主会场 。 京东 iPhone 17 Pro 256GB 国补后 7159 元 领 200 元券 AirPods 5 支持主动降噪，国行定价 999 元起，京东目前大多数地区政府补贴， 实付 840 元 起即可入手。 京东 Apple AirPods 5 支持主动降噪 国补后 840 元 直达链接 京东 Apple AirPods 5 搭配无线充电盒 增强续航 国补后 968 元 直达链接"
+  },
+  {
+   "title": "让苹果芯片 Mac 运行 32 位 OS X 老游戏，开发者打造 32Silicon 项目",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/174.htm",
+   "published": "2026-12-27T07:52:43+00:00",
+   "age_hours": 5.6,
+   "score": 7.5,
+   "summary": "IT之家 12 月 27 日消息，开发者 Jackson Dam 近日在 GitHub 发布免费开源软件 32Silicon， 能够让苹果芯片 Mac 运行那些仅支持 32 位的 Mac OS X 平台老旧游戏 。 IT之家注： 苹果自 2019 年起 ， 在 macOS Catalina 等后续系统中移除 32 位应用程序支持 ，后来苹果为 Intel 架构应用打造的 Rosetta 2 转译器也无法运行 32 位应用。 而 32Silicon 无需依赖 Rosetta 、 Wine ， 就可以将游戏的 Intel 架构代码实时转译为 ARM 架构 ，并将 OpenGL 转译为 Metal。"
+  },
+  {
+   "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/519778.html",
+   "published": "2026-12-27T04:32:38+00:00",
+   "age_hours": 9.0,
+   "score": 7.5,
+   "summary": "神经网络只是通向AGI的「脚手架」吗？"
+  },
+  {
+   "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/519770.html",
+   "published": "2026-12-27T02:20:08+00:00",
+   "age_hours": 11.2,
+   "score": 7.5,
+   "summary": "终极目标是亲手下架Claude Code"
+  },
+  {
+   "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/519757.html",
+   "published": "2026-12-27T02:15:14+00:00",
+   "age_hours": 11.3,
+   "score": 7.5,
+   "summary": "张量的欧几里得几何"
+  },
+  {
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "published": "2026-12-26T18:25:12+00:00",
+   "age_hours": 19.1,
+   "score": 7.5,
+   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+  },
+  {
+   "title": "Full Birch and Swinnerton-Dyer Conjecture",
+   "source": "Hacker News (frontpage)",
+   "link": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+   "published": "2026-12-27T10:10:21+00:00",
+   "age_hours": 3.3,
+   "score": 7.0,
+   "summary": "Article URL: https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026 Comments URL: https://news.ycombinator.com/item?id=51072320 Points: 12 # Comments: 0"
+  },
+  {
+   "title": "马斯克称 SpaceX 和特斯拉所有高性能软件均采用 C/C++ 编写，仅少量场景使用 Rust",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/163.htm",
+   "published": "2026-12-27T07:20:10+00:00",
+   "age_hours": 6.2,
+   "score": 7.0,
+   "summary": "IT之家 12 月 27 日消息，埃隆 · 马斯克今日在 X 平台与网友互动时表示，SpaceX 和特斯拉的所有高性能软件都采用 C/C++ 编写， 仅在个别地方使用了 Rust 语言 。 IT之家注意到，此番讨论源于网友 Joe Doliner 对编程语言选择的看法。这名网友称，如今编写代码的成本已经很低，在 AI 智能体的辅助下，使用 C++ 编程比过去使用 Python 灵活得多，而且 Python 还存在巨大的性能开销。 同时，马斯克于 12 月 25 日发文介绍 SpaceX 在 AI 模型训练效率方面取得的进展，称公司基于第一性原理构建的 C/C++ 技术栈正在显现出效率优势。 马"
+  },
+  {
+   "title": "怀疑科研成果被 Anthropic 偷了，韩国首尔大学一教授宣布停用 Claude",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/160.htm",
+   "published": "2026-12-27T07:12:09+00:00",
+   "age_hours": 6.3,
+   "score": 7.0,
+   "summary": "IT之家 12 月 27 日消息，据韩联社报道，计算生物学家、首尔大学生命科学部副教授马丁 · 施泰因内格（Martin Steinegger）近日宣布停止使用 Anthropic AI 模型 Claude。 施泰因内格向该媒体表示， 自己此前曾在 Claude 模型中讨论尚未对外公开的科研构想，最近却收到了 Anthropic 员工发来的相关邮件，两者内容存在明显重合之处 。 不过，他也表示，目前无法证明这两件事之间存在因果关系。 IT之家注意到，更令科研人员担忧的是，AI 企业正在亲自下场开展科学研究。Anthropic 近期在美国旧金山设立了一家生物学研究实验室，由 AI 和机器人开展实"
+  },
+  {
+   "title": "马斯克再剧透 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/139.htm",
+   "published": "2026-12-27T06:47:24+00:00",
+   "age_hours": 6.7,
+   "score": 7.0,
+   "summary": "IT之家 12 月 27 日消息，埃隆 · 马斯克（Elon Musk）于当地时间 12 月 26 日晚（北京时间 12 月 27 日）在 X 平台连续回复互动时，进一步披露了下一代 AI 模型 Grok 4.8 的最新基准对比与研发进展。 Epic Games 首席执行官蒂姆 · 斯威尼（Tim Sweeney）在 X 平台转发了一则有关谷歌“Gemini 4 Neon 2 泄露基准测试”的帖子，并表示很高兴看到 Gemini Neon 排名上升，期待下一代 Grok 模型很快也能在榜单上跃升。马斯克随后回复称：“ Grok 4.8 在多项基准测试中已经超越了 Neon，但如果 Neon 2"
+  },
+  {
+   "title": "华为何刚称鸿蒙生态发展至今在自己心目中“比及格略高一点”，终端设备数破亿离成功还远得很",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/240.htm",
+   "published": "2026-12-27T12:42:10+00:00",
+   "age_hours": 0.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 27 日消息，华为董事、终端 BG CEO 何刚近日作为嘉宾出席了脱不花主持的最新一期《长谈》。他在节目中分享了华为鸿蒙 HarmonyOS 系统的最新进展，以及后续规划。 在谈到鸿蒙生态发展至今，在自己心目中可以打多少分这一问题时。何刚表示：“我认为呢， 现在应该是比及格略高一点吧 ，应该是七分到八分。” 他认为， 鸿蒙终端设备数突破一亿还离成功还远得很 。因为鸿蒙 HarmonyOS 只是说有了一亿的装机量， 但无论是 iOS 也好、安卓也好，因为发展时间久，它们都是数十亿的量 。 何刚坦言，而且它们（iOS / 安卓）是全球化的，而鸿蒙目前大部分都在中国，所以（鸿蒙）"
+  },
+  {
+   "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+   "published": "2026-12-27T11:30:00+00:00",
+   "age_hours": 2.0,
+   "score": 6.5,
+   "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature."
+  },
+  {
+   "title": "韩国 Naver Cloud 公共机构云服务遭黑客攻击，200 余家客户信息泄露",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/213.htm",
+   "published": "2026-12-27T10:09:23+00:00",
+   "age_hours": 3.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 27 日消息，据韩联社当地时间今日报道，韩国 Naver Cloud 面向公共机构提供的云服务遭遇黑客攻击，已有 200 多家客户受到影响。该公司计划对攻击者提起刑事控告。 Naver Cloud 今日表示，此次安全事件的影响范围仅限于使用其公共机构云平台托管式 Kubernetes 服务（NKS）的 200 多家客户的管理账户。 目前已确认，部分客户在配置 NKS 时填写的电子邮箱地址和电话号码遭到泄露，但相关机构的服务用户未受到损害。 Naver Cloud 表示，将积极配合执法部门调查，查明入侵途径及攻击者身份。尽管目前尚未锁定攻击者， 该公司仍计划对身份不明的外部攻"
+  },
+  {
+   "title": "国家统计局：1—11 月份全国规模以上工业企业实现利润总额 74548.5 亿元，同比增长 14.8%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/212.htm",
+   "published": "2026-12-27T09:59:05+00:00",
+   "age_hours": 3.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 27 日消息，国家统计局今日公布数据，1—11 月份，全国规模以上工业企业实现利润总额 74548.5 亿元， 同比增长 14.8% 。 IT之家从报告获悉，1—11 月份，规模以上工业企业中，国有控股企业实现利润总额 22676.9 亿元，同比增长 12.1%；股份制企业实现利润总额 57958.6 亿元，增长 19.6%；外商及港澳台投资企业实现利润总额 16289.6 亿元，增长 0.6%；私营企业实现利润总额 19825.7 亿元，增长 8.8%。 1—11 月份，采矿业实现利润总额 10981.2 亿元，同比增长 38.3%；制造业实现利润总额 56885.4 亿"
+  },
+  {
+   "title": "蔚来追尾碰撞预警及避让辅助功能将上车，后续还会拓展主动变道躲避追尾能力",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/185.htm",
+   "published": "2026-12-27T08:24:05+00:00",
+   "age_hours": 5.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 27 日消息，蔚来今日宣布，在 即将推送 的「Banyan 榕 4.0.0」「Cedar 雪松 2.0.0」「Cedar S 雪松 2.0.0」中， 「追尾碰撞预警及避让辅助」能力正式上车 。 当系统识别到后方存在追尾风险，且前方具备安全空间时，车辆会主动向前加速，尽可能避免追尾。 后续版本还将通过 OTA 拓展主动变道躲避追尾的能力 。 当车辆处于 0—100km/h 的速度范围内，只要系统识别到后方存在追尾风险、且前方具备安全空间，车辆就会在合适的时机主动向前加速，为后车争取制动距离。 官方表示，只有在确认前方行驶路径完全安全、不存在任何影响因素时，功能才会触发；任一条"
+  },
+  {
+   "title": "华为何刚透露鸿蒙 HarmonyOS 出海已在布局，“过关”大约需要 3000 万用户",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/176.htm",
+   "published": "2026-12-27T08:00:37+00:00",
+   "age_hours": 5.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 27 日消息，华为董事、终端 BG CEO 何刚近日作为嘉宾出席了脱不花主持的最新一期《长谈》。他在节目中分享了华为鸿蒙 HarmonyOS 系统的最新进展，以及后续规划。 何刚表示，鸿蒙下一个里程碑之一就是走向海外，希望 HarmonyOS 系统在海外也要有一定量的用户。他认为， 在海外能“过关”就是要达到大概 3000 万用户 。 面对华为鸿蒙 HarmonyOS 系统在海外“过关”大概需要多长时间这一提问。何刚预测， 可能需要五年左右 。 何刚表示，鸿蒙系统走向海外要面临很多挑战，华为也在探索到底采用什么路径去走。其中，动员海外开发者为鸿蒙做应用适配就是一个很大的挑战"
+  },
+  {
+   "title": "马斯克阐明 X 平台推荐算法调整方向：确保用户看到感兴趣的内容，而非仅看热度",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/173.htm",
+   "published": "2026-12-27T07:52:14+00:00",
+   "age_hours": 5.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 27 日消息，埃隆 · 马斯克（Elon Musk）于当地时间 12 月 26 日 17 时 16 分（北京时间 12 月 27 日 09 时 16 分）在 X 平台回复网友关于平台推荐算法变化的反馈时，进一步阐明了 X 内容分发逻辑的调整方向。 此前，X 平台用户 Mentis（@adam_x_mentis）发帖感叹称， 过去一周里自己的时间线上持续出现了越来越多来自粉丝极少的小账号、但具有极高上下文相关性与个人兴趣契合度的优质贴文 ，这些内容在以前几乎不可能被推送出来，他认为这很大程度上归功于 Grok 更深入地整合进了推荐引擎。 针对这一评价，马斯克随即回复称： “很"
+  },
+  {
+   "title": "蔚来 ES9 完成第 5 万台新车交付，连续 6 个月位居 50 万级纯电车型销量第一",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/169.htm",
+   "published": "2026-12-27T07:37:38+00:00",
+   "age_hours": 5.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 27 日消息，蔚来今日宣布， 蔚来 ES9 完成第 50,000 台新车交付 。 官方表示， 蔚来 ES9 已连续 6 个月位居 50 万级纯电车型销量第一 ，持续刷新中国乘用车市场 50 万级高端纯电车型的交付纪录。 蔚来创始人、董事长、CEO 李斌亲自向 ES9 第 50,000 台用户 —— 安徽灵通集团控股有限公司董事长谢同宝先生交付新车。 据IT之家此前报道， 蔚来 ES9 旗舰 SUV 于 5 月 27 日上市 ，整车购买价格为 49.8 万-62.8 万起，租电方案价格为 39 万-52 万元起： 行政豪华版：整车购买 49.8 万元起、电池租用方式购买 39"
+  },
+  {
+   "title": "总结一下 claude 被封后，这半个月的损失",
+   "source": "V2EX 热议",
+   "link": "https://www.v2ex.com/t/1267951",
+   "published": "2026-12-27T07:31:36+00:00",
+   "age_hours": 6.0,
+   "score": 6.5,
+   "summary": "V2EX 热议话题, 32 条回复"
+  },
+  {
+   "title": "《胜利女神》外服 PC 启动器再现安全隐患：一域名不在官方管理之下",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/168.htm",
+   "published": "2026-12-27T07:32:06+00:00",
+   "age_hours": 6.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 27 日消息，各地区《NIKKE》（胜利女神）运营团队今日发布公告，确认游戏 PC 启动器所使用的域名中，有一个不在官方管理之下。 运营团队表示，根据初步调查结果，目前尚未发现因该域名导致的篡改或安全威胁。团队正展开进一步调查，并着手切断 PC 启动器对该域名的访问，力争今天内完成相关处置工作。 官方称 PC 玩家仍可正常使用启动器， 但在调查结束前不要擅自修改启动器配置文件 。 IT之家注意到，此次事件并非《NIKKE》PC 启动器首次出现安全问题。本作发行商 Level Infinite 曾在今年早些时候发布公告，证实第三方篡改 PC 启动器使用的部分文件，导致部分玩家"
+  },
+  {
+   "title": "特斯拉 FSD v15.2 北美推送，支持点选停车位及通过 Grok 语音启动辅助驾驶",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/161.htm",
+   "published": "2026-12-27T07:12:36+00:00",
+   "age_hours": 6.3,
+   "score": 6.0,
+   "summary": "IT之家 12 月 27 日消息，据特斯拉软件追踪平台 Teslascope 以及科技媒体 Not a Tesla App 报道，特斯拉已于美国当地时间 12 月 25 日开始向早期体验用户推送版本号为 2026.44.25.15 的软件更新，其中包含最新的 FSD (Supervised) v15.2。此前，特斯拉官方 X 账号已于美国当地时间 12 月 24 日提前预览了新版本的点选泊车特性，员工车辆则在平安夜率先收到测试版本。 从目前公开的更新日志来看， FSD v15.2 带来了两项备受关注的新交互方式：Tap to Go（点选即行 / 点选停车位）和 Start Self-Drivi"
+  }
+ ]
+}
