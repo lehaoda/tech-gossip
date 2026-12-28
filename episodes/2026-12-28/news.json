@@ -1,0 +1,282 @@
+{
+ "date": "2026-12-28",
+ "weekday": "星期一",
+ "window_hours": 24,
+ "fetched_at": "2026-12-28T13:30:49.735690+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found",
+  "Hacker News (frontpage): network: URLError: <urlopen error timed out>"
+ ],
+ "candidates": [
+  {
+   "title": "消息称华为 nova 17 标准 / 超能版采用常规比例设计，View 阔直板手机后置 2 亿红枫三摄",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/718.htm",
+   "published": "2026-12-28T11:21:51+00:00",
+   "age_hours": 2.1,
+   "score": 10.0,
+   "summary": "IT之家 12 月 28 日消息，华为 nova 17 系列及全场景新品发布会已定档 2027 年 1 月 5 日 14:30 举行。 博主 @数码闲聊站 刚刚发文，透露了 nova 17 系列手机的更多配置信息： nova 17 系机子都摸过了， 反正超能版和标准版就是常规比例 ， 万级大电池还是有点意思 ，但大内存给了 8GB+512GB。阔直板顶配给到了 12GB+1TB，7000mAh+66W+50W， 2 亿红枫三摄 ，50Mp 3.7X 潜望长焦，6.68mm/199g， K9 芯刀法很精准 ，主要看价格了。 此前爆料显示，华为 nova 17 系列有“三杯”：标准版和超能版搭载麒"
+  },
+  {
+   "title": "字节跳动通报 2026 年三季度内部违规案例：86 名员工触犯红线被辞退，有人因传播谣言被通报",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/606.htm",
+   "published": "2026-12-28T09:09:26+00:00",
+   "age_hours": 4.4,
+   "score": 9.0,
+   "summary": "IT之家 12 月 28 日消息，字节跳动企业纪律与职业道德委员会发布中国大陆地区 2026 年第 4 号通报，披露第三季度内部违规案例及处理结果。 2026 年三季度， 字节跳动 有 86 名员工因触犯公司红线被辞退 ，其中 32 人被实名通报。在被实名通报的员工中，公司将涉嫌刑事犯罪的 11 人移交司法机关处理，并对严重损害公司利益的 9 人提起民事诉讼。 多名员工因违规查询、备份或外发保密信息被辞退。其中一起泄密案例涉及公司内部全员会议：一名员工在社交媒体上泄露会议内容，并发布不实信息贬损公司。公司已将其辞退。 此外， 也有前员工因在社交媒体上传播离职率相关的谣言，而被公司通报 。通报显"
+  },
+  {
+   "title": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
+   "source": "爱范儿",
+   "link": "https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-28T00:00:56+00:00",
+   "age_hours": 13.5,
+   "score": 9.0,
+   "summary": "· 我国 AI 日均 Token 调用量突破 1200 万亿 · Google 开始限制 Gemini 协助破解加密系统 · SK 海力士提前量产 HBM4E，先推 8 层 32GB 版 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "title": "The Pixel Tag is almost the best Android tracker around",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+   "published": "2026-12-28T12:00:00+00:00",
+   "age_hours": 1.5,
+   "score": 8.0,
+   "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was ["
+  },
+  {
+   "title": "腾讯《王者荣耀》官宣适配苹果 iPhone Duo 手机，S46 新赛季无法支持 iOS 14 及以下系统",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/768.htm",
+   "published": "2026-12-28T12:55:49+00:00",
+   "age_hours": 0.6,
+   "score": 7.5,
+   "summary": "IT之家 12 月 28 日消息，腾讯手游《王者荣耀》今日发布 12 月 29 日正式服 S46 赛季「八方大吉」版本更新公告。 iOS 系统相关功能方面，《王者荣耀》官方称 已适配苹果 iPhone Duo 折叠屏手机，如使用过程有异常表现，请升级设备至 iOS 最新系统。 此外，受 iOS 系统要求， S46 新赛季起游戏将无法支持 iOS14 及以下系统 ，届时该类系统将无法登录游戏，建议用户升级设备系统，或在新赛季开启后前往手机应用商店下载《云•王者荣耀》进行游玩。 苹果在 2026 年秋季发布会上发布了旗下首款折叠屏手机 iPhone Duo ，10 月 23 日正式发售， 国行定价"
+  },
+  {
+   "title": "调查：2027 年韩国大企业研发招聘将收缩，IT 行业受 AI 影响最为明显",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/722.htm",
+   "published": "2026-12-28T11:42:33+00:00",
+   "age_hours": 1.8,
+   "score": 7.5,
+   "summary": "IT之家 12 月 28 日消息，据韩联社韩国时间 12 月 28 日报道，韩国产业技术振兴协会（简称“产技协”）当天发布了《2027 年研发展望调查》（RSI）结果。数据显示， 明年韩国中小及中坚企业的研发（R&D）投资与研发人力均预计增长，而大企业的投资与招聘规模则预计低于今年。 在信息通信（IT）行业，虽然研发投资预计增加，但研发人员招聘规模却在所有产业领域中垫底，分析认为随着 AI 转型推进，企业的研发人力结构正在发生变化。 本次调查共覆盖 500 家样本企业。结果显示，2027 年韩国企业投资 RSI 为 102.4，人力 RSI 为 99.0。RSI 超过 100 意味着研发投资及"
+  },
+  {
+   "title": "华为 Mate 90 系列手机更新 HarmonyOS 7.0.0.136 版本，标准版 / Pro 补齐四卡三待特性",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/717.htm",
+   "published": "2026-12-28T11:14:13+00:00",
+   "age_hours": 2.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 28 日消息，据用户反馈，华为 Mate 90 系列手机今日开启了鸿蒙 HarmonyOS 7.0.0.136 版本的升级推送，包体大小约 5.21GB。值得一提的是，标准版和 Pro 更新后，补齐了四卡三待特性。 IT之家附华为 Mate 90 系列手机此次更新内容如下： 标准版 / Pro 亮点功能 新增四卡三待功能， 可支持 4 个号码（2 个 SIM 卡号码和 2 个 eSIM 号码） ，可启用其中 3 个号码同时待机，进行通话、短信、上网等功能。 安全 合入 2026 年 12 月安全补丁，增强系统安全。 系统扩展特性 对系统扩展特性进行同步更新，增强特性功能提升"
+  },
+  {
+   "title": "拓竹为涉大疆竞业纠纷员工兜底：支持维权，承担其相应经济负担",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/716.htm",
+   "published": "2026-12-28T11:07:56+00:00",
+   "age_hours": 2.4,
+   "score": 7.5,
+   "summary": "IT之家 12 月 28 日消息，据界面新闻，大疆与三名前员工的竞业限制纠纷涉及拓竹员工。拓竹表示，公司会全力支持相关同事通过法律途径维护自己的合法权益，并承担其相应的经济负担。 拓竹方面提到， 竞业限制应该有合理的边界 。拓竹专注于个人制造设备， 与大疆的产品和市场有明显差异 ，但大疆论证其与公司的竞争关系存在不合理之处，如仲裁书原文提到“拓竹现有技术已能通过智能 3D 打印实现机身、叶片等部位的低成本批量化生产，若其再掌握大疆在电机、芯片等核心部件的技术与供应链信息，则势必完成技术闭环，具备直接制造消费级无人机的能力。” 此前，深圳市劳动人事争议仲裁委员会就大疆与三名前员工的竞业限制纠纷作"
+  },
+  {
+   "title": "Math Drama Is Officially the Sexiest Drama",
+   "source": "WIRED",
+   "link": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+   "published": "2026-12-28T11:00:00+00:00",
+   "age_hours": 2.5,
+   "score": 7.5,
+   "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?"
+  },
+  {
+   "title": "绿联 iDX6011 NAS 私有云开售：酷睿 Ultra 5 125H、32/64GB 内存，12999 元起",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/715.htm",
+   "published": "2026-12-28T11:02:49+00:00",
+   "age_hours": 2.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 28 日消息，绿联 iDX6011 NAS 私有云今日上市， 32GB 版本到手价 12999 元， 64GB 版本到手价 14999 元。 绿联 iDX6011 尺寸为 294×258×189mm，搭载 英特尔酷睿 Ultra 5 125H 处理器 ，整机综合异构 AI 算力 33 TOPS；搭配 7467MT/s LPDDR5X 内存，提供 32GB、64GB 两种版本。 绿联 iDX6011 配备 6 个 SATA 硬盘盘位 ，兼容 3.5 英寸及 2.5 英寸硬盘，同时提供两个 PCIe 4.0 M.2 NVMe SSD 插槽，最大总存储容量可达 208TB。 绿联"
+  },
+  {
+   "title": "消息称英伟达重组 AI 芯片测试部门，以应对 GPU 设计复杂度不断提升",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/709.htm",
+   "published": "2026-12-28T10:31:06+00:00",
+   "age_hours": 3.0,
+   "score": 7.5,
+   "summary": "IT之家 12 月 28 日消息，据 Business Insider 今日援引知情人士消息报道，随着 AI 芯片设计日益复杂， 英伟达已于本月早些时候宣布重组其系统级测试部门 （IT之家注：System Level Test，简称 SLT），以优化部门管理。 该部门工程师负责在模拟真实使用环境的条件下测试芯片，以便在产品交付客户前识别潜在问题。尽管芯片设计最初会通过计算机仿真进行验证，但制造完成后仍需对实体产品开展测试，以确保其按预期运行。 随着英伟达为多家科技巨头 AI 系统提供算力的芯片愈发精密、产品阵容不断扩大，且公司已于 2024 年宣布每年推出新一代 GPU，芯片测试工作的重要性持"
+  },
+  {
+   "title": "华为 WATCH 6 系列智能手表开推鸿蒙 HarmonyOS 7.0.0.130 版本，新增支持双手机通话管理",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/635.htm",
+   "published": "2026-12-28T09:55:32+00:00",
+   "age_hours": 3.6,
+   "score": 7.5,
+   "summary": "IT之家 12 月 28 日消息，据用户反馈，华为 WATCH 6 系列智能手表已开启鸿蒙 HarmonyOS 7.0.0.130 SP15 版本升级推送，本次更新补齐了双手机通话管理特性。 IT之家附华为 WATCH 6 系列智能手表本次更新内容如下： 新增 1. 手表支持双手机通话管理 ，可根据“设置 > 蓝牙 > 副手机”界面指引连接副手机（华为运动健康应用及运动健康服务均需更新至 17.0.10.300 及以上版本；HarmonyOS 5 及以上系统的手机需更新至 7.0.0.130 及以上版本） 2.应用市场新增网易云音乐等应用 优化 优化午睡小结界面的内容显示 需要注意的是，华为目"
+  },
+  {
+   "title": "联想 moto razr X 阔折叠手机官宣预约破万台，1 月 7 日正式开售",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/621.htm",
+   "published": "2026-12-28T09:49:11+00:00",
+   "age_hours": 3.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 28 日消息，联想 moto 官方刚刚宣布， moto razr X 阔折叠手机官宣预约破万台 。 据介绍，这台阔折叠手机主打“一手把握”特性， 将于 1 月 7 日 10:00 正式开售 。 结合此前海外流出的真机与渲染图来看，联想 moto razr X 阔折叠手机外屏边缘或采用微弧玻璃过渡，实体按键也集中排布于机身右侧，配合适中的机身高度，单手拇指触控更加顺手。 另据IT之家今日早些时候报道，据博主 @肥威 分享，联想 moto razr X 手机“麻雀虽小五脏俱全”，新机折叠态同样支持微信平板登录。更有爆料显示，该机将搭载高通骁龙 8 Gen5 处理器，电池容量 5"
+  },
+  {
+   "title": "映众将在 CES 2027 展出冰龙二十周年纪念限量版 RTX 5060 Ti 16GB 显卡",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/619.htm",
+   "published": "2026-12-28T09:43:45+00:00",
+   "age_hours": 3.8,
+   "score": 7.5,
+   "summary": "IT之家 12 月 28 日消息，映众 (INNO3D) 在本月早些时候发布的预热新闻稿中宣布将在 CES 2027 展出 iCHILL（冰龙）二十周年版 GeForce RTX 5060 Ti 16GB iCHILL X3 显卡。 作为映众高端子品牌诞生 20 年的纪念之作，这一特别型号将搭载高风量低温度的三风扇散热系统， 拥有专属纪念造型 ，限量发售。 映众还将展出基于 NVIDIA（英伟达）RTX Spark 超级芯片的终端产品（IT之家注：从预热图片来看是迷你主机），以及与 Alphacool 合作打造的显卡散热创新解决方案。"
+  },
+  {
+   "title": "2999 → 2238 元：苹果 Apple Watch S12 手表京东自营年末直降",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/617.htm",
+   "published": "2026-12-28T09:38:44+00:00",
+   "age_hours": 3.9,
+   "score": 7.5,
+   "summary": "苹果 Apple Watch Series 12 开售于 2026 年 9 月，铝金属 GPS 款 42mm 定价 2999 元，46mm 定价 3399 元。 今日京东自营国补后低至： 京东 Apple Watch Series 12 GPS 款 42 毫米 国补后 2238 元 领 350 元券 京东 Apple Watch Series 12 GPS 款 46 毫米 国补后 2578 元 领 350 元券 Apple Watch Series 12 搭载全新健康感测系统和 S11 芯片，采用更大面积的光学心率传感器，可实现全天每 5 秒一次的心率测量，其心率变异性（HRV）的测量频率较上"
+  },
+  {
+   "title": "现代汽车公布自动驾驶策略：一边抱英伟达大腿，一边苦练内功",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/608.htm",
+   "published": "2026-12-28T09:16:16+00:00",
+   "age_hours": 4.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 28 日消息，据韩国媒体《先驱经济》（헤럴드경제）于韩国时间 12 月 28 日发布的报道，现代汽车 · 起亚先进车辆平台（AVP）本部长（社长）兼 42dot（现代汽车旗下专注于自动驾驶技术及移动出行平台开发的子公司）代表朴敏宇当天在向员工发送的年末视频寄语中明确， 现代汽车集团即将在真实城市道路的同一条路线上，让英伟达自动驾驶方案与自研“Atria AI”系统同场展开 L2++ 级自动驾驶对比测试。 朴敏宇表示：“我们很快将把 Atria AI 与英伟达方案放在真实市区的同一路径上，进行 L2++ 级自动驾驶测试，通过这种良性竞争来同步提升系统的完成度与稳定性。”目前，"
+  },
+  {
+   "title": "荣耀阔折叠手机确认明年亮相 MWC 现场，消息称电池已入网",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/519.htm",
+   "published": "2026-12-28T08:20:27+00:00",
+   "age_hours": 5.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 28 日消息，今日有爆料称， 荣耀阔直板手机电池入网 ，额定值 4790+2150=6940mAh， 新机发布档期为 2-3 月 。 荣耀品牌营销部总裁、全球首席营销官、CMO 关海涛今日转发了博主 @王自如AI 关于荣耀阔直板手机的讨论，并表示：“ 欢迎来 MWC 上手体验。 ” 关海涛此举被认为是“爆料”，由此来看，这款折叠屏新机将在明年的 MWC 现场进行展出。 据IT之家此前报道，今年 11 月，荣耀阔折叠手机已正式官宣， 并计划 2027 年 3 月正式亮相 。最新爆料显示，这款阔折叠手机将搭载 2nm 骁龙旗舰芯片， 电池容量超 7000mAh ，铰链升级比较大"
+  },
+  {
+   "title": "数学家陶哲轩警告：过度依赖 AI 可能导致“认知肥胖”",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/510.htm",
+   "published": "2026-12-28T08:16:04+00:00",
+   "age_hours": 5.2,
+   "score": 7.5,
+   "summary": "IT之家 12 月 28 日消息，据《商业内幕》今天报道，美国加州大学洛杉矶分校教授、数学家陶哲轩最近表示，人们过度依赖 AI 可能会导致“认知肥胖”（Cognitive Obesity）。 陶哲轩表示，我们的大脑可能没有得到足够锻炼。如今人们习惯将所有不懂的问题都抛给 AI，把以前需要动脑完成的思考工作全都外包出去。 IT之家从原报道获悉，陶哲轩认为这种趋势有点像 20 世纪人类进入食物充裕的时代。在他看来， AI 给出的答案虽然在某种程度上解决了人们的所有问题 ， 但却没有让人们变得更加聪明 。 如今绝大多数人已经不必为了填饱肚子而在非洲大草原上追逐瞪羚，因此人们会通过体育运动保持身体健康"
+  },
+  {
+   "title": "AI 大模型周榜：OpenAI GPT-6.3 Astra 登顶双榜，字节 Seedance 2.6 视频榜首秀第 2",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/501.htm",
+   "published": "2026-12-28T08:14:40+00:00",
+   "age_hours": 5.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 28 日消息，Arena（ arena.ai ）平台第 52 周（2026 年 12 月 21 日 ~12 月 27 日）大模型榜单已更新。本周最大看点集中在两个方向： 一是 OpenAI 最新旗舰 GPT-6.3 Astra (Max) 以 1552 分首秀即登顶综合榜 ，并在前端开发榜以 1938 分强势拿下第一，是本期入榜最重量级的新面孔； 二是国产模型在视频生成赛道集体突围 —— 字节跳动 Dreamina Seedance 2.6 (720p) 以 1583 分空降视频榜第 2 名，可灵 Kling 4.0 (20261103) 首秀第 6 名，月之暗面 Kimi"
+  },
+  {
+   "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/519889.html",
+   "published": "2026-12-28T02:58:09+00:00",
+   "age_hours": 10.5,
+   "score": 7.5,
+   "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。"
+  },
+  {
+   "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/519877.html",
+   "published": "2026-12-28T00:37:34+00:00",
+   "age_hours": 12.9,
+   "score": 7.5,
+   "summary": "6天时间，从弱BSD干到强BSD"
+  },
+  {
+   "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera - MacRumors",
+   "source": "Google News Tech",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ3hWcEFNTWZoQWJSZlhYLXZZMXJWeGQyYzYwLWUxSzNjUjNoVkx5MS12c2ZfSkw0dE9wZFFXSjZDZmNfQVhoNFhLMFdMY3RJTXUtMXNzanVOMGNJUGMwSkdkOGlsaURCY0hQdnpocmJVd1RuanZVbjZwNkJyT2Z4NDllOFE1ekROTE1Yc2Y1cw?oc=5",
+   "published": "2026-12-27T22:40:00+00:00",
+   "age_hours": 14.8,
+   "score": 7.5,
+   "summary": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera MacRumors Latest iPhone Duo 2 leak hints at a dramatic iPhone 18 Pro-inspired upgrade PhoneArena iPhone Duo 2 rumored to get iPhone 18 Pro-like camera island AppleInsider iPhone Duo 2 could get a triple-camera upgrade, but at what c"
+  },
+  {
+   "title": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
+   "source": "爱范儿",
+   "link": "https://www.ifanr.com/1704965?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-28T11:50:33+00:00",
+   "age_hours": 1.7,
+   "score": 7.0,
+   "summary": "我们让 Opus 5.6 拍一条全网最有 AI 味的视频，它挑了一把十二块钱的红色塑料凳。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "title": "比亚迪也要搞车顶帐篷？疑似方程豹钛 7 升降车顶帐篷版谍照曝光",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/767.htm",
+   "published": "2026-12-28T12:50:41+00:00",
+   "age_hours": 0.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 28 日消息，“迪粉之家”公众号今日发文，曝光了一张疑似比亚迪方程豹钛 7 的升降车顶帐篷版本的谍照， 声称比亚迪也要搞车顶帐篷了 。 该媒体称，目测来看一体升降帐篷版应该还是属于测试中，后续会不会推出该车型信息未知。 IT之家注意到，根据博主 @小迪快报 发布的销量明细， 方程豹钛 7 今年 11 月销量达 33,906 辆 ，年度累计 257,103 辆。 此外，比亚迪集团品牌及公关处总经理李云飞 12 月 20 日曾透露， 方程豹钛 7 全球销量接近 40 万台 。 延伸阅读 方程豹钛 7 于 2025 年 9 月 9 日正式上市，共推出四款车型，售价 17.98 万"
+  },
+  {
+   "title": "奇瑞全新艾瑞泽 7 上市：搭载 1.5T 发动机，诚意惊喜价 6.99 万元起",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/765.htm",
+   "published": "2026-12-28T12:39:20+00:00",
+   "age_hours": 0.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 28 日消息，奇瑞汽车旗下全新艾瑞泽 7 今晚上市，新车定位紧凑型轿车，全系搭载 1.5T 发动机，提供豪华型、尊贵型、旗舰型三款配置， 官方指导价为 7.39 万至 8.99 万元，诚意惊喜价为 6.99 万至 8.59 万元。 车型 官方指导价 限时优惠价 1.5T 豪华型 7.39 万元 6.99 万元 1.5T 尊贵型 8.09 万元 7.69 万元 1.5T 旗舰型 8.99 万元 8.59 万元 IT之家注意到，全新艾瑞泽 7 此前在广州车展上开启预售，当时仅提供尊贵型和旗舰型两款车型，预售价分别为 8.39 万元和 9.29 万元。 此次两款车型的正式指导价均"
+  },
+  {
+   "title": "打假网红“铁头”敲诈勒索案二审维持原判，获刑 8 年",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/760.htm",
+   "published": "2026-12-28T12:16:07+00:00",
+   "age_hours": 1.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 28 日消息，据看看新闻报道，今日下午，打假网红“铁头惩恶扬善”敲诈勒索案二审宣判，维持原判。 此前一审法院认定， “铁头”董光明犯敲诈勒索罪、寻衅滋事罪，数罪并罚，判处有期徒刑 8 年，并处罚金 13 万元。 法院同时认定该团伙为恶势力组织，违法所得共计 19.5 万元，其中董光明个人获利 6 万余元。 今年 9 月 11 日下午，该案在杭州市滨江区人民法院一审公开宣判，涉案 6 名被告人全部获刑。 据看看新闻此前报道，“铁头”团队以打假为名，通过网络直播、线下滋扰等方式，向多家企业实施敲诈勒索及寻衅滋事，扰乱经济和社会秩序，非法获利，相关行为已超出正常维权范畴。 IT之"
+  },
+  {
+   "title": "2027 款福特 F-150 猛禽上市发布会定档 1 月 8 日，现款 82.88 万元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/721.htm",
+   "published": "2026-12-28T11:37:52+00:00",
+   "age_hours": 1.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 28 日消息，福特汽车官方微博今日发布预告，2027 款福特 F-150 猛禽上市发布会定于 1 月 8 日举行。 官方预告显示，乔・博恩瑟将携手 Ford Racing 工程师参与本次发布会，揭秘“何为猛禽”。 截至发稿，官方尚未公布 2027 款福特 F-150 猛禽的长宽高与轴距、外观配色、座舱配置、续航、动力参数、辅助驾驶功能及国内售价，相关规格以发布会正式信息为准。 IT之家此前报道，2025 款福特 F-150 猛禽搭载 3.5T V6 发动机，最大功率 311 千瓦，最大扭矩 684 牛・米，传动系统匹配 10 速手自一体变速箱和分时四驱系统； 该车型官方指导"
+  },
+  {
+   "title": "法院：私下录音不等于非法录音，关键要合法、真实、完整，并与其他证据相互印证",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/681.htm",
+   "published": "2026-12-28T10:15:41+00:00",
+   "age_hours": 3.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 28 日消息，据中央广播电视总台中国之声今日报道，私下录音能否作为证据使用？山东省临沭县人民法院近日对相关案件作出了判决。 老严曾在老蒋承包的土木及钢结构施工工程的工地上提供过劳务。时隔多年，劳务费始终没有结清，老严就将老蒋起诉到了法院，他提供的证据只有他和老蒋的微信聊天记录和“要账”时的录音。 临沭县人民法院法官助理王迪：双方没有签订书面的劳务合同，在施工结束后也没有进行书面结算。老严多次催要，没有拿到劳务费，就起诉到法院。 老严主张老蒋口头确认了拖欠劳务费 3 万元 ，承诺从 2023 年 9 月份起，每月 15 日给支付 1000 元，但是老蒋仅支付了一部分费用，还剩"
+  },
+  {
+   "title": "时代电气：控股子公司中车电驱增资扩股，小米智造 3 亿元认购新增注册资本",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/616.htm",
+   "published": "2026-12-28T09:35:32+00:00",
+   "age_hours": 3.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 28 日消息，时代电气今日公告，公司控股子公司湖南中车时代电驱科技有限公司（简称“中车电驱”）实施增资扩股，注册资本由 10 亿元增加到 15.5 亿元。 官网信息显示，中车电驱打造了从关键器件、核心部件到系统集成的完整产业链，实现乘用车电驱和商用车电驱全覆盖，打造纯电、混动（含增程式）两大电驱动系统集成平台，功率等级 40kW-600kW，总成产品峰值扭矩可达 8000Nm，满足 A00 级到 D 级全系列车型动力需求。 IT之家从公告获悉，时代电气以货币方式向中车电驱增资 8 亿元，认购中车电驱新增注册资本 4 亿元。 中车电驱通过上海联合产权交易所公开挂牌方式征集到北"
+  },
+  {
+   "title": "消息称 vivo X500 Ultra 长焦全球首发三星 HPU 2 亿像素 CMOS",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/048/612.htm",
+   "published": "2026-12-28T09:26:24+00:00",
+   "age_hours": 4.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 28 日消息，博主 @数码闲聊站 今日爆料，vivo X500 Ultra 长焦全球震撼首发三星 HPU 2 亿像素 CMOS。 IT之家注意到，三星今日刚刚发布 ISOCELL HPU 2 亿像素 CMOS，目前该产品已处于量产状态。 这款传感器拥有 16,384 × 12,288（200MP）有效分辨率， 尺寸为 1/1.1 英寸 ，单像素尺寸 0.7μm，采用 Tetra²pixel RGB 拜耳滤色阵列（支持 16 合 1 像素合并）与 Super QPD（PDAF）自动对焦技术。 ISOCELL HPU 在常规拍照模式下支持 7.5fps@全像素、30fps@50"
+  }
+ ]
+}

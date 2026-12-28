@@ -5,7 +5,7 @@
     <description>每天一期 10-20 分钟的娱乐科技节目「科技八卦局」:首席吃瓜官瓜仔带你聊科技大佬的争议与故事、大厂竞争内幕、AI 创业圈秘闻。素材来自 TechCrunch、The Verge、WIRED、量子位、IT之家、Hacker News 等公开报道与社区讨论,事实与传闻分开表述,每集描述附原始来源链接。</description>
     <link>https://lehaoda.github.io/tech-gossip</link>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 07:37:11 -0600</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:38:59 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-gossip/cover.png</url>
       <title>科技八卦局</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
+  <item>
+    <title>科技八卦局 2026-12-28 · 第49期</title>
+    <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>字节跳动通报 2026 年三季度内部违规案例：86 名员工触犯红线被辞退，11 人移交司法机关 <a href="https://www.ithome.com/1/048/606.htm">字节跳动通报 2026 年三季度内部违规案例：86 名员工触犯红线被辞退，11 人移交司法机关</a></li><li>OpenAI 连发 8 篇论文，宣称完整证明 BSD 猜想，配 Lean 形式化证明 <a href="https://www.qbitai.com/2026-12-519877.html">OpenAI 连发 8 篇论文，宣称完整证明 BSD 猜想，配 Lean 形式化证明</a></li><li>数学家陶哲轩警告：过度依赖 AI 可能导致「认知肥胖」 <a href="https://www.ithome.com/1/048/510.htm">数学家陶哲轩警告：过度依赖 AI 可能导致「认知肥胖」</a></li><li>消息称英伟达重组 AI 芯片测试部门（SLT），应对 GPU 复杂度提升 <a href="https://www.ithome.com/1/048/709.htm">消息称英伟达重组 AI 芯片测试部门（SLT），应对 GPU 复杂度提升</a></li><li>腾讯《王者荣耀》官宣适配苹果 iPhone Duo 折叠屏，S46 赛季起不再支持 iOS 14 及以下 <a href="https://www.ithome.com/1/048/768.htm">腾讯《王者荣耀》官宣适配苹果 iPhone Duo 折叠屏，S46 赛季起不再支持 iOS 14 及以下</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-gossip/#2026-12-28</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-12-28</guid>
+    <pubDate>Mon, 28 Dec 2026 07:38:59 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-28.m4a" type="audio/mp4" length="6496302"/>
+    <itunes:duration>747</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
+  </item>
   <item>
     <title>科技八卦局 2026-12-27 · 第48期</title>
     <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>消息称华为内部起初不看好 Pura X View，最终还是由余承东直接拍板推进 <a href="https://www.ithome.com/1/048/162.htm">消息称华为内部起初不看好 Pura X View，最终还是由余承东直接拍板推进</a></li><li>比亚迪追加投资地平线：潜在投资总金额约 1 亿美元，双方签署战略合作框架协议 <a href="https://www.ithome.com/1/048/217.htm">比亚迪追加投资地平线：潜在投资总金额约 1 亿美元，双方签署战略合作框架协议</a></li><li>怀疑科研成果被 Anthropic 偷了，韩国首尔大学一教授宣布停用 Claude <a href="https://www.ithome.com/1/048/160.htm">怀疑科研成果被 Anthropic 偷了，韩国首尔大学一教授宣布停用 Claude</a></li><li>Study finds AI chatbots abandon safe medical advice when users push back <a href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/">Study finds AI chatbots abandon safe medical advice when use</a></li><li>暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness <a href="https://www.qbitai.com/2026/12/519770.html">暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Wed, 09 Dec 2026 08:13:09 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-09.m4a" type="audio/mp4" length="6612430"/>
     <itunes:duration>810</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
-  </item>
-  <item>
-    <title>科技八卦局 2026-12-08 · 第29期</title>
-    <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>纽约时报起诉 SpaceX(Grok 版权侵权,诉求含销毁模型) <a href="https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright">纽约时报起诉 SpaceX(Grok 版权侵权,诉求含销毁模型)</a></li><li>欧盟委员会将亚马逊 AWS 和微软 Azure 列为"守门人",须遵守《数字市场法》,六个月合规 <a href="https://www.ithome.com/1/038/775.htm">欧盟委员会将亚马逊 AWS 和微软 Azure 列为"守门人",须遵守《数字市场法》,六个月合规</a></li><li>字节跳动组织架构调整:CEO 梁汝波兼任大模型(Seed)部门负责人,信息平台产品线整合 <a href="https://www.ithome.com/1/038/841.htm">字节跳动组织架构调整:CEO 梁汝波兼任大模型(Seed)部门负责人,信息平台产品线整合</a></li><li>英伟达与北京监管层的非公开协议(Mellanox 收购附加条件)助中国 AI 实验室补算力短板 <a href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/">英伟达与北京监管层的非公开协议(Mellanox 收购附加条件)助中国 AI 实验室补算力短板</a></li><li>美团辟谣"上线酷跑":海报系 AI 伪造,始发者韩某被行政处罚 <a href="https://www.ithome.com/1/038/824.htm">美团辟谣"上线酷跑":海报系 AI 伪造,始发者韩某被行政处罚</a></li><li>OpenAI 承认矫枉过正,修复 ChatGPT 不主动称呼用户姓名的问题 <a href="https://www.ithome.com/1/038/863.htm">OpenAI 承认矫枉过正,修复 ChatGPT 不主动称呼用户姓名的问题</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-gossip/#2026-12-08</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-12-08</guid>
-    <pubDate>Tue, 08 Dec 2026 08:10:24 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-08.m4a" type="audio/mp4" length="6468504"/>
-    <itunes:duration>765</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
   </item>
   </channel>
