@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-29",
+ "episode": "第50期",
+ "scenes": [
+  {
+   "type": "open",
+   "start": 0,
+   "end": 1
+  },
+  {
+   "type": "story",
+   "start": 2,
+   "end": 7,
+   "title": "Anthropic间谍门",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+  },
+  {
+   "type": "story",
+   "start": 8,
+   "end": 12,
+   "title": "马斯克杨立昆互怼",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/275.htm"
+  },
+  {
+   "type": "story",
+   "start": 13,
+   "end": 15,
+   "title": "欧洲企业弃美投Mistral",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/389.htm"
+  },
+  {
+   "type": "story",
+   "start": 16,
+   "end": 19,
+   "title": "Mistral沙盒被盗",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/346.htm"
+  },
+  {
+   "type": "story",
+   "start": 20,
+   "end": 23,
+   "title": "Megaspeed被刑事指控",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+  },
+  {
+   "type": "outro",
+   "start": 24,
+   "end": 26
+  }
+ ]
+}

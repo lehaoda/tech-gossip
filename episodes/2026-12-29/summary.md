@@ -1,0 +1,5 @@
+Anthropic 下架 Claude Desktop 隐藏设备扫描模块「Umber Finch」 | The Verge / IT之家 | https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner (Anthropic 官方公告 + 工程师 Addy Osmani X 表态, TNW/Gizmodo/BleepingComputer 交叉核实)
+马斯克吐槽学术界「注水论文」太多, 遭杨立昆反怼 | IT之家 | https://www.ithome.com/1/049/275.htm (X 平台公开争论的报道)
+美国 AI 断供风险, 多家欧洲企业转向 Mistral 及中国开源模型 | IT之家(援引 Business Insider) | https://www.ithome.com/1/049/389.htm (商业内幕原始采访六家欧洲企业, 凤凰网跟进)
+Mistral 坦言无法确认遭黑客复制走的具体数据, 敦促用户换密码及 API 密钥 | IT之家(援引 BleepingComputer) | https://www.ithome.com/1/049/346.htm (Mistral 官方声明, BleepingComputer/SecurityWeek/The Hacker News 交叉核实)
+Megaspeed 因涉转移约一点六亿美元英伟达服务器在新加坡被提刑事指控 | TechCrunch | https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/ (CNA/AP/BBC/海峡时报交叉核实, 新加坡警方声明)

@@ -5,7 +5,7 @@
     <description>每天一期 10-20 分钟的娱乐科技节目「科技八卦局」:首席吃瓜官瓜仔带你聊科技大佬的争议与故事、大厂竞争内幕、AI 创业圈秘闻。素材来自 TechCrunch、The Verge、WIRED、量子位、IT之家、Hacker News 等公开报道与社区讨论,事实与传闻分开表述,每集描述附原始来源链接。</description>
     <link>https://lehaoda.github.io/tech-gossip</link>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:38:59 -0600</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:41:26 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-gossip/cover.png</url>
       <title>科技八卦局</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
+  <item>
+    <title>科技八卦局 2026-12-29 · 第50期</title>
+    <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>Anthropic 下架 Claude Desktop 隐藏设备扫描模块「Umber Finch」 <a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">Anthropic 下架 Claude Desktop 隐藏设备扫描模块「Umber Finch」</a></li><li>马斯克吐槽学术界「注水论文」太多, 遭杨立昆反怼 <a href="https://www.ithome.com/1/049/275.htm">马斯克吐槽学术界「注水论文」太多, 遭杨立昆反怼</a></li><li>美国 AI 断供风险, 多家欧洲企业转向 Mistral 及中国开源模型 <a href="https://www.ithome.com/1/049/389.htm">美国 AI 断供风险, 多家欧洲企业转向 Mistral 及中国开源模型</a></li><li>Mistral 坦言无法确认遭黑客复制走的具体数据, 敦促用户换密码及 API 密钥 <a href="https://www.ithome.com/1/049/346.htm">Mistral 坦言无法确认遭黑客复制走的具体数据, 敦促用户换密码及 API 密钥</a></li><li>Megaspeed 因涉转移约一点六亿美元英伟达服务器在新加坡被提刑事指控 <a href="https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/">Megaspeed 因涉转移约一点六亿美元英伟达服务器在新加坡被提刑事指控</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-gossip/#2026-12-29</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-12-29</guid>
+    <pubDate>Tue, 29 Dec 2026 07:41:26 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-29.m4a" type="audio/mp4" length="6259895"/>
+    <itunes:duration>722</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
+  </item>
   <item>
     <title>科技八卦局 2026-12-28 · 第49期</title>
     <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>字节跳动通报 2026 年三季度内部违规案例：86 名员工触犯红线被辞退，11 人移交司法机关 <a href="https://www.ithome.com/1/048/606.htm">字节跳动通报 2026 年三季度内部违规案例：86 名员工触犯红线被辞退，11 人移交司法机关</a></li><li>OpenAI 连发 8 篇论文，宣称完整证明 BSD 猜想，配 Lean 形式化证明 <a href="https://www.qbitai.com/2026-12-519877.html">OpenAI 连发 8 篇论文，宣称完整证明 BSD 猜想，配 Lean 形式化证明</a></li><li>数学家陶哲轩警告：过度依赖 AI 可能导致「认知肥胖」 <a href="https://www.ithome.com/1/048/510.htm">数学家陶哲轩警告：过度依赖 AI 可能导致「认知肥胖」</a></li><li>消息称英伟达重组 AI 芯片测试部门（SLT），应对 GPU 复杂度提升 <a href="https://www.ithome.com/1/048/709.htm">消息称英伟达重组 AI 芯片测试部门（SLT），应对 GPU 复杂度提升</a></li><li>腾讯《王者荣耀》官宣适配苹果 iPhone Duo 折叠屏，S46 赛季起不再支持 iOS 14 及以下 <a href="https://www.ithome.com/1/048/768.htm">腾讯《王者荣耀》官宣适配苹果 iPhone Duo 折叠屏，S46 赛季起不再支持 iOS 14 及以下</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Thu, 10 Dec 2026 08:15:50 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-10.m4a" type="audio/mp4" length="6531629"/>
     <itunes:duration>756</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
-  </item>
-  <item>
-    <title>科技八卦局 2026-12-09 · 第30期</title>
-    <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>英伟达推迟提交季报、自曝内控「重大缺陷」,董事会调查黄仁勋与 Megaspeed 高管关系 <a href="https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/">英伟达推迟提交季报、自曝内控「重大缺陷」,董事会调查黄仁勋与 Megaspeed 高管关系</a></li><li>三名中间人被控向 Megaspeed 转售约 25 亿美元英伟达 GPU、违反出口管制 <a href="https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/">三名中间人被控向 Megaspeed 转售约 25 亿美元英伟达 GPU、违反出口管制</a></li><li>Anthropic 禁止用 Claude 研究破解主流加密算法的漏洞 <a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/">Anthropic 禁止用 Claude 研究破解主流加密算法的漏洞</a></li><li>OpenAI 披露 AI 辅助漏洞响应: NemesIIS(.NET/Exchange/SharePoint)漏洞 <a href="https://openai.com/index/vulnerability-response-with-ai">OpenAI 披露 AI 辅助漏洞响应: NemesIIS(.NET/Exchange/SharePoint)漏洞</a></li><li>微软呼吁 AI 立法、警告智能体用 neuralese 交流;纳德拉《智能的两条前沿》长文被指阴阳达里奥 <a href="https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/">微软呼吁 AI 立法、警告智能体用 neuralese 交流;纳德拉《智能的两条前沿》长文被指阴阳达里奥</a></li><li>苹果据报研发机械臂版 HomeView(J595),争取 2027 年底前推出 <a href="https://www.theverge.com/tech/1052352/apple-robot-homeview">苹果据报研发机械臂版 HomeView(J595),争取 2027 年底前推出</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-gossip/#2026-12-09</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-12-09</guid>
-    <pubDate>Wed, 09 Dec 2026 08:13:09 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-09.m4a" type="audio/mp4" length="6612430"/>
-    <itunes:duration>810</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
   </item>
   </channel>
