@@ -1,0 +1,5 @@
+Meta AI 掌门人 Alexandr Wang 私下录音曝光:称人类「愚蠢」,预言后 AI 社会 | The Verge / TechCrunch(援引纽约时报) | https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording (纽约时报取得录音并独立核实;Wang 在 X 道歉但称摘录断章取义;主办方 Greenoaks 创始人证实是故意激他的思想实验;Engadget/SF Chronicle/TNW 交叉核实)
+马斯克承诺的 AI 版《奥德赛》面临到期,期限就在明天 | IT之家(援引 Business Insider) | https://www.ithome.com/1/050/019.htm (七月承诺另有 CNN/Variety/Deadline 佐证;十月七分钟首集见 Variety 报道;诺兰真人版今日上线流媒体见爱范儿早报)
+英伟达扶持一大波 AI 算力公司,现在可能把它们晾在半空 | The Verge | https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing (PitchBook 投资数据;黄仁勋对众议院情报委员会证词;TechCrunch 另有英伟达投资盘点报道佐证)
+微软苏莱曼预测:超级智能有望 2027 年底前出现,明年超十万台人形机器人出货 | IT之家 | https://www.ithome.com/1/050/027.htm (苏莱曼本人公开发文,属个人预测非事实,稿件中已明确标注)
+字节跳动否认 Seedance 年化收入接近 45 亿美元:「完全错误」 | IT之家(援引第一财经/晚点 LatePost) | https://www.ithome.com/1/050/001.htm (官方否认,传闻与辟谣在稿件中分开标注)

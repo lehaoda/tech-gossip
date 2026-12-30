@@ -5,7 +5,7 @@
     <description>每天一期 10-20 分钟的娱乐科技节目「科技八卦局」:首席吃瓜官瓜仔带你聊科技大佬的争议与故事、大厂竞争内幕、AI 创业圈秘闻。素材来自 TechCrunch、The Verge、WIRED、量子位、IT之家、Hacker News 等公开报道与社区讨论,事实与传闻分开表述,每集描述附原始来源链接。</description>
     <link>https://lehaoda.github.io/tech-gossip</link>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 07:41:26 -0600</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:42:33 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-gossip/cover.png</url>
       <title>科技八卦局</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
+  <item>
+    <title>科技八卦局 2026-12-30 · 第51期</title>
+    <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>Meta AI 掌门人 Alexandr Wang 私下录音曝光:称人类「愚蠢」,预言后 AI 社会 <a href="https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording">Meta AI 掌门人 Alexandr Wang 私下录音曝光:称人类「愚蠢」,预言后 AI 社会</a></li><li>马斯克承诺的 AI 版《奥德赛》面临到期,期限就在明天 <a href="https://www.ithome.com/1/050/019.htm">马斯克承诺的 AI 版《奥德赛》面临到期,期限就在明天</a></li><li>英伟达扶持一大波 AI 算力公司,现在可能把它们晾在半空 <a href="https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing">英伟达扶持一大波 AI 算力公司,现在可能把它们晾在半空</a></li><li>微软苏莱曼预测:超级智能有望 2027 年底前出现,明年超十万台人形机器人出货 <a href="https://www.ithome.com/1/050/027.htm">微软苏莱曼预测:超级智能有望 2027 年底前出现,明年超十万台人形机器人出货</a></li><li>字节跳动否认 Seedance 年化收入接近 45 亿美元:「完全错误」 <a href="https://www.ithome.com/1/050/001.htm">字节跳动否认 Seedance 年化收入接近 45 亿美元:「完全错误」</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-gossip/#2026-12-30</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 07:42:33 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-30.m4a" type="audio/mp4" length="6127264"/>
+    <itunes:duration>710</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
+  </item>
   <item>
     <title>科技八卦局 2026-12-29 · 第50期</title>
     <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>Anthropic 下架 Claude Desktop 隐藏设备扫描模块「Umber Finch」 <a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">Anthropic 下架 Claude Desktop 隐藏设备扫描模块「Umber Finch」</a></li><li>马斯克吐槽学术界「注水论文」太多, 遭杨立昆反怼 <a href="https://www.ithome.com/1/049/275.htm">马斯克吐槽学术界「注水论文」太多, 遭杨立昆反怼</a></li><li>美国 AI 断供风险, 多家欧洲企业转向 Mistral 及中国开源模型 <a href="https://www.ithome.com/1/049/389.htm">美国 AI 断供风险, 多家欧洲企业转向 Mistral 及中国开源模型</a></li><li>Mistral 坦言无法确认遭黑客复制走的具体数据, 敦促用户换密码及 API 密钥 <a href="https://www.ithome.com/1/049/346.htm">Mistral 坦言无法确认遭黑客复制走的具体数据, 敦促用户换密码及 API 密钥</a></li><li>Megaspeed 因涉转移约一点六亿美元英伟达服务器在新加坡被提刑事指控 <a href="https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/">Megaspeed 因涉转移约一点六亿美元英伟达服务器在新加坡被提刑事指控</a></li></ul>]]></description>
@@ -209,16 +219,6 @@
     <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-12-11</guid>
     <pubDate>Fri, 11 Dec 2026 08:10:12 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-11.m4a" type="audio/mp4" length="6536391"/>
-    <itunes:duration>756</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
-  </item>
-  <item>
-    <title>科技八卦局 2026-12-10 · 第31期</title>
-    <description><![CDATA[<p>本期吃瓜原料与原始来源:</p><ul><li>英伟达迟交季报正式提交:自曝遭 SEC、司法部、商务部及多个州当局调查,黄仁勋年薪降至一美元、高管获巨额股权 <a href="https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/">英伟达迟交季报正式提交:自曝遭 SEC、司法部、商务部及多个州当局调查,黄仁勋年薪降至一美元、高管获巨额股权</a></li><li>OpenAI 联合安全机构 Moonshot 推出 ChatGPT 暴力对话干预机制(警告/终止对话/临时封号),前一天加拿大枪击案家属诉讼新进展被报道 <a href="https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations">OpenAI 联合安全机构 Moonshot 推出 ChatGPT 暴力对话干预机制(警告/终止对话/临时封号),前一天</a></li><li>ChatGPT 连续第二年登顶美区免费 iPhone 应用下载榜,Gemini 从第十跳到第二 <a href="https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/">ChatGPT 连续第二年登顶美区免费 iPhone 应用下载榜,Gemini 从第十跳到第二</a></li><li>Meta 智能体 Muse 进驻 Messenger 和 Facebook 聊天,谷歌推出智能体 minis,Muse 用户超千万 <a href="https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/">Meta 智能体 Muse 进驻 Messenger 和 Facebook 聊天,谷歌推出智能体 minis,Muse </a></li><li>Meta Muse Charm 硬件评测:299 美元,AI 挂件,满分十分给三分,「昂贵的电子宠物该进垃圾桶」 <a href="https://www.wired.com/review/meta-muse-charm/">Meta Muse Charm 硬件评测:299 美元,AI 挂件,满分十分给三分,「昂贵的电子宠物该进垃圾桶」</a></li><li>Palantir 前高管创办的 Conduct 融资一亿美元,估值十三点五亿美元,六个月翻四点五倍 <a href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/">Palantir 前高管创办的 Conduct 融资一亿美元,估值十三点五亿美元,六个月翻四点五倍</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-gossip/#2026-12-10</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-gossip/#2026-12-10</guid>
-    <pubDate>Thu, 10 Dec 2026 08:15:50 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/tech_gossip/episodes/2026-12-10.m4a" type="audio/mp4" length="6531629"/>
     <itunes:duration>756</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-gossip/cover.png"/>
   </item>

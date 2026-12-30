@@ -1,0 +1,283 @@
+{
+ "date": "2026-12-30",
+ "weekday": "星期三",
+ "window_hours": 24,
+ "fetched_at": "2026-12-30T13:31:03.726195+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found",
+  "Google News Tech: network: HTTPError: HTTP Error 429: Too Many Requests",
+  "量子位: network: URLError: <urlopen error _ssl.c:1112: The handshake operation timed out>"
+ ],
+ "candidates": [
+  {
+   "title": "马斯克又“画饼”？承诺年内推出的 AI 版《奥德赛》悬了",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/019.htm",
+   "published": "2026-12-30T12:53:14+00:00",
+   "age_hours": 0.6,
+   "score": 10.0,
+   "summary": "IT之家 12 月 30 日消息，据《商业内幕》（Business Insider）今日报道，埃隆・马斯克（Elon Musk）今年 7 月曾放话称，Grok Imagine 将打造一部完整的《奥德赛》AI 改编作品，但如今距离他自定的年底期限仅剩约一天，外界纷纷质疑这部作品究竟身在何处。 随着年底期限日益临近，不少 X 平台用户开始频频催更马斯克。有用户留言称“时间不多了”，也有人直接发问：“有进展了吗？”甚至还有部分网友配上了 2020 年 CNBC 的一篇报道截图 —— 当时马斯克称自己“高度自信”，SpaceX 将在“约六年后”把人类送上火星。 Grok Imagine 已于 10 月"
+  },
+  {
+   "title": "CINNO Research：2026 年中国折叠屏手机销量预计达 1,044 万台，2027 年有望同比增长 15%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/000.htm",
+   "published": "2026-12-30T11:24:38+00:00",
+   "age_hours": 2.1,
+   "score": 10.0,
+   "summary": "IT之家 12 月 30 日消息，据 CINNO Research 最新报告，2026 年前三季度，中国折叠屏手机市场销量约 704 万台，同比下降 18%； 预计全年销量约 1,044 万台，同比下滑 2% 。随着苹果、华为年末新品集中上市，市场有望在四季度明显回暖。 从节奏看，2026 年国内折叠屏手机市场呈现明显的“前低后高”特征。市场在 3 月达到阶段性高点后，连续五个月同比负增长， 直至 9 月才重回增长通道 。9 月销量同比增长 9%；10 月增长动能进一步放大，当月销量达到 98 万台，同比增长 32%。 IT之家从该报告获悉，2026 年全年折叠屏手机市场预计同比下滑 2%，主"
+  },
+  {
+   "title": "OpenAI 董事长布雷特：AI 将取代一线电销岗位，单通电话成本可降两个数量级",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/999.htm",
+   "published": "2026-12-30T11:16:50+00:00",
+   "age_hours": 2.2,
+   "score": 10.0,
+   "summary": "IT之家 12 月 30 日消息，据《商业内幕》（Business Insider）北京时间 12 月 30 日报道，OpenAI 董事长兼初创公司 Sierra 联合创始人布雷特・泰勒（Bret Taylor）表示，企业未来可以保留核心销售团队，同时将与潜在客户的首次对话交由 AI 处理，这可能会消除对一线销售开发（SDR）人员的需求。 在当地时间周日（12 月 27 日）发布的《大卫・森拉》（David Senra）播客节目中，泰勒描绘了由 AI 接管大量外呼拨号工作的未来。泰勒创立的 Sierra 专注于为客服及其他商业场景开发对话式 AI 智能体。 他说道：“如果让 AI 来做这件事，"
+  },
+  {
+   "title": "曝某厂影像阔直板“大大杯”工程机屏幕有望支持双层 OLED 技术，预计归属华为 Pura 100 系列",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/984.htm",
+   "published": "2026-12-30T10:39:52+00:00",
+   "age_hours": 2.9,
+   "score": 10.0,
+   "summary": "IT之家 12 月 30 日消息，博主 @数码闲聊站 今日发文，爆料了某厂影像阔直板手机的配置信息。从爆料内容来看，系列机型将至少提供“两杯”， 包括“大杯”和“大大杯” （分别对应 Pro 和 Pro Max）。 某厂的影像阔直板，大杯工程机是 6.39\" TM OLED， 电路设计升级为 1-120Hz LTPO ；大大杯工程机是 6.39\" 120Hz LTPO BOE OLED， 疑似有双层 OLED 技术 ， 都是真阔比例 。 从评论区讨论及过往爆料内容来看，博主此次曝光的是华为 Pura 100 系列手机，对应的机型预计是 Pura 100 Pro 和 Pura 100 Pro M"
+  },
+  {
+   "title": "早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体",
+   "source": "爱范儿",
+   "link": "https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-30T00:14:00+00:00",
+   "age_hours": 13.3,
+   "score": 9.0,
+   "summary": "· 深圳明年起补贴手机等电子产品，售价超过 6000 元每件补 500 元 · Anthropic 回应 Claude 内置设备检测，确认手机端也曾开展类似测试 · 比亚迪拿到时速 120 公里 L3 测试牌照，现有车型无法 OTA #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "published": "2026-12-30T13:00:00+00:00",
+   "age_hours": 0.5,
+   "score": 8.0,
+   "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nsc"
+  },
+  {
+   "title": "微软 AI 掌舵者苏莱曼预测超级智能有望在 2027 年底前出现、明年有超 10 万台人形机器人出货，大多数在中国制造",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/027.htm",
+   "published": "2026-12-30T13:14:12+00:00",
+   "age_hours": 0.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 30 日消息，微软 AI 负责人穆斯塔法 · 苏莱曼（Mustafa Suleyman）今日发文，阐述了他对于 2027 年人工智能发展的 15 项预测。 他认为未来一年 AI 领域可能迎来重大变化。苏莱曼预计，递归自我改进（RSI）有望推动 AI 智能水平快速跃升，超级智能很有可能在 2027 年底前达到远超人类的水平。 苏莱曼表示，AI 研究人员正面临越来越大的压力，需要将人类从 AI 自我改进的研发循环中移除。 他认为，率先实现这一目标的企业将迅速拉开与竞争对手的差距 ，但这一趋势也存在很大风险，需要对自主递归自我改进进行监管，并推动业界实现协调一致的研发减速。 在模"
+  },
+  {
+   "title": "消息称三星向苹果提出移动 DRAM 涨价约 30%，对方已接受",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/025.htm",
+   "published": "2026-12-30T13:10:28+00:00",
+   "age_hours": 0.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 30 日消息，据《首尔经济日报》（서울경제）韩国时间 12 月 30 日报道，智能手机所搭载的存储芯片价格走势正出现明显分化。 预测显示，明年（2027 年）第一季度移动 DRAM 固定交易价将环比大涨最高 21%，而同期用于智能手机的 NAND 闪存产品 UFS 固定交易价却将下跌 8%。 分析指出，存储厂商将产能集中投向人工智能（AI）服务器用的高附加值 DRAM，导致移动 DRAM 供应趋紧；相比之下，NAND 闪存则面临终端需求低迷与库存压力的双重夹击，价格下行压力持续加大。 根据 IT 市场调研机构群智咨询（Sigmaintell）30 日发布的数据，预计明年第一"
+  },
+  {
+   "title": "华为 HarmonyOS 7 鸿蒙平板键鼠共享升级：打通与手机协同，支持跨端拖拽内容、键盘跨设备输入",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/021.htm",
+   "published": "2026-12-30T12:57:55+00:00",
+   "age_hours": 0.6,
+   "score": 7.5,
+   "summary": "IT之家 12 月 30 日消息，华为官方今日宣布，在 HarmonyOS 7 系统上，鸿蒙平板的键鼠共享功能迎来大版本升级，打通了平板与手机之间的协同链路，光标可以在两台设备之间自由穿越， 支持跨端拖拽内容、键盘跨设备输入等 。 ▲ 图源：华为官网 | 鸿蒙平板键鼠共享 前置条件 1、体验新功能前，请确认您的平板设备已升级至 HarmonyOS 7.0.0.130SP12 版本，且共享的手机设备已升级至 HarmonyOS 5 及以上版本。升级路径：设置 > 搜索“软件更新”> 检查更新； 2、在平板在发起共享前，请确保已同时连接键盘与鼠标。 IT之家注意到，开启键鼠共享后，一套键鼠可同时链"
+  },
+  {
+   "title": "雷神预告 ZERO Air 15 轻薄游戏本赛车版，CES 2027 展出",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/020.htm",
+   "published": "2026-12-30T12:55:33+00:00",
+   "age_hours": 0.6,
+   "score": 7.5,
+   "summary": "IT之家 12 月 30 日消息，雷神 (THUNDEROBOT) 今日宣布将在 CES 2027 展出 全新 ZERO Air 15 轻薄游戏本的赛车版 。其 A 面以白色为基调，红黑两色点缀塑造出醒目的车道图案。 2026 款 ZERO Air 15 搭载英特尔酷睿 Ultra 3x6H \"Panther Lake 4844\" 处理器、NVIDIA（英伟达）GeForce RTX 5060 / 5070 笔记本电脑 GPU。其采用镁合金材质、均热板散热， 在 1.54kg 的机身内支持 160W 性能释放 。 IT之家注意到， 雷神此前展出过赛道版的 ZERO Air 16 ，那款产品 A"
+  },
+  {
+   "title": "OpenAI 押注的 1X NEO 机器人终于交付，但首批用户仅限团队亲友",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/017.htm",
+   "published": "2026-12-30T12:47:40+00:00",
+   "age_hours": 0.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 30 日消息，获得 OpenAI 投资的人形机器人初创公司 1X 已开始交付其家用机器人 NEO，不过首批用户并非普通消费者，而是公司团队成员的亲友。 1X CEO 贝恩特 · 伯尔尼希（Bernt Børnich）当地时间 12 月 29 日发布年终公开信，宣布公司已于本月启动首批交付，产品仍处于早期阶段，暂时只向有限用户开放。 1X NEO 此前以 2 万美元 （IT之家注：现汇率约合 13.4 万元人民币） 的价格开放预订，消费者也可以选择每月支付 499 美元 （现汇率约合 3,334 元人民币） 订阅使用。 根据 1X 公布的信息，产品开放预订后的前 5 天内，预"
+  },
+  {
+   "title": "地平线首次超越英伟达，登顶中国高阶智驾域控芯片月度装机榜",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/007.htm",
+   "published": "2026-12-30T11:59:05+00:00",
+   "age_hours": 1.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 30 日消息，地平线今日在官方微博发文称，根据 NE 时代发布的 2026 年 11 月新能源域控芯片榜单，地平线高阶智驾域控芯片单月装机量达到 282002 颗，市场份额达 29.6%，跃居当月中国高阶智驾域控芯片市场首位。 地平线表示，在连续 10 个月保持增长后， 该公司首次在这一榜单中拿下高阶智驾域控芯片单月装机量第一，超过此前位居榜首的英伟达 。 根据榜单，2026 年 11 月国内 ADAS（高级驾驶辅助系统）域控芯片装机量前十名如下： IT之家注意到，地平线与英伟达的市场排名在短短一个月内发生了逆转。今年 10 月，英伟达和地平线的装机量分别为 248715 "
+  },
+  {
+   "title": "特斯拉 Robotaxi 车队累计自动驾驶里程突破 2000 万英里，27 天实现翻倍",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/002.htm",
+   "published": "2026-12-30T11:37:53+00:00",
+   "age_hours": 1.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 30 日消息，特斯拉旗下自动驾驶出租车 Robotaxi 官方账号今日在 X 平台宣布，其车队累计自动驾驶里程已突破 2000 万英里。 据IT之家此前报道，特斯拉于美国当地时间 12 月 2 日（北京时间 12 月 3 日）宣布，Robotaxi 车队累计自动驾驶里程突破 1000 万英里。 两次宣布里程突破千万级关口仅相隔约 27 天，累计里程在不到一个月内实现翻倍。 作为对比，特斯拉今年 10 月公布的 Robotaxi 安全报告显示，截至 10 月 18 日，其车队累计自动驾驶里程为 311.25 万英里。短短两个多月，这一数字已增至当时的 6 倍以上。 目前，特斯"
+  },
+  {
+   "title": "字节跳动否认 Seedance 年化收入接近 45 亿美元：完全错误，与实际差距较大",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/001.htm",
+   "published": "2026-12-30T11:28:01+00:00",
+   "age_hours": 2.1,
+   "score": 7.5,
+   "summary": "IT之家 12 月 30 日消息，据第一财经今日报道，针对旗下视频生成模型 Seedance 年化收入（ARR）接近 45 亿美元 （IT之家注：现汇率约合 300.7 亿元人民币） 的消息，字节跳动方面回应称， 相关信息完全错误，与实际差距较大 。 字节跳动同时表示，近期获得的国产算力没有用于 Seedance 的推理，Seedance 推理主要由老旧型号芯片完成。 晚点 LatePost 今日报道称，Seedance 的 ARR 在今年下半年一度接近 45 亿美元 （现汇率约合 300.7 亿元人民币） ，达到今年 6 月的两倍多，但目前已有所回落。火山引擎相关负责人当时已表示，上述 AR"
+  },
+  {
+   "title": "雷军宣布小米计划近期全面开源 Xiaomi-Robotics-2，号称国内首个“真实场景开箱即用”具身模型",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/986.htm",
+   "published": "2026-12-30T10:52:56+00:00",
+   "age_hours": 2.6,
+   "score": 7.5,
+   "summary": "IT之家 12 月 30 日消息， 小米今天正式发布新一代通用机器人基座模型 Xiaomi-Robotics-2 ，号称国内首个“真实场景开箱即用”具身模型。 IT之家注意到，小米创办人、董事长兼 CEO 雷军刚刚发文宣布， 小米计划于近期全面开源 Xiaomi-Robotics-2 模型 。他表示，这将进一步推动通用机器人从“能演示”走向“真干活”。 小米今天正式发布新一代通用机器人基座模型 Xiaomi-Robotics-2。 这是国内首个实现开放场景“开箱即用”的具身模型 ：一个模型、一套权重，在训练中未见过的环境里，实测完成 200+ 开放任务 0 样本泛化，覆盖柔性物体操作、铰链机构"
+  },
+  {
+   "title": "最强国产显卡：摩尔线程 MTT S180 初测 3DMark Speedway，跑分接近 RTX 5060",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/982.htm",
+   "published": "2026-12-30T10:37:09+00:00",
+   "age_hours": 2.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 30 日消息，国产显卡厂商摩尔线程昨日宣布推出了新一代旗舰游戏显卡 MTT S180。IT之家注意到，up 主 @偑貓lonely 今日放出了他在摩尔线程发布会后的体验区对展示机进行跑分的视频。 视频显示，该显卡在 3DMark Speedway 基准测试中取得 3461 分，平均帧率为 34.62 FPS，成绩大致介于英伟达 GeForce RTX 4060 Ti 8GB 和 RTX 5060 8GB 之间。 规格方面，MTT S180 采用双芯粒 GPU 设计，基于摩尔线程“花港”架构，配备 96GB 显存，显存位宽为 768-bit（带宽 920GB/s），拥有 57"
+  },
+  {
+   "title": "AI 出手又圆一梦：华为 Mate 40 Pro 手机成功用上鸿蒙 HarmonyOS 7 系统",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/979.htm",
+   "published": "2026-12-30T10:13:19+00:00",
+   "age_hours": 3.3,
+   "score": 7.5,
+   "summary": "IT之家 12 月 30 日消息，据博主 @小白测评 分享，在 AI 的辅助下， 他成功让华为 Mate 40 Pro 手机用上了鸿蒙 HarmonyOS 7 系统 。 从博主分享的照片来看，他手中的华为 Mate 40 Pro 用上的是鸿蒙 HarmonyOS 7.0.0.107 SP8 版本，设备型号能正常显示为 HUAWEI Mate 40 Pro。同时画面还显示，沉浸光感等特性也可以正常触发。 据IT之家了解，华为 Mate 40 Pro 手机于 2020 年 10 月 22 日在海外发布，出厂预置 EMUI 11 操作系统，搭载 5 纳米 5G SoC 麒麟 9000 旗舰芯片（也提"
+  },
+  {
+   "title": "小米澎湃 OS 4 Beta 第二期明年 1 月 4 日结束内测招募，涵盖小米 18 系列、REDMI K100 等机型",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/970.htm",
+   "published": "2026-12-30T10:02:33+00:00",
+   "age_hours": 3.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 30 日消息，小米社区发布公告，宣布 小米澎湃 OS 4 Beta 第二期内测招募将于 2027 年 1 月 4 日 14 点正式截止 。尚未报名但有意参与体验的用户，可前往小米社区内测中心提交申请。 该轮测试自 2026 年 12 月 16 日 启动，面向小米 18 系列、 REDMI K100 系列以及小米平板 9 系列共 10 款设备开放。 小米澎湃 OS 4 Beta 第二期招募机型如下： 手机： Xiaomi 18 Fold 、 Xiaomi 18 Pro Max 、 Xiaomi 18 Pro 、 Xiaomi 18 REDMI K100 Pro Max 、 R"
+  },
+  {
+   "title": "京东上线 2026 年国补倒计时“这次真没了”，部分地区已无手机补贴领取入口",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/951.htm",
+   "published": "2026-12-30T09:45:31+00:00",
+   "age_hours": 3.8,
+   "score": 7.5,
+   "summary": "IT之家 12 月 30 日消息，国家发展改革委、财政部昨日发布《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》，明确 2027 年消费品以旧换新将重点支持新能源汽车、家庭安全节能适老化改造、家庭清洁机器人购置等领域， 手机、平板等数码产品不再列入全国统一补贴范围 。 政策发布后，电商平台陆续调整补贴商品。IT之家注意到，在京东“国家补贴”功能页面， 部分地区上线了国补倒计时“这次真没了” ；部分地区只能看到大家电和智能家居补贴领取入口，没有看到手机入口；还有部分地区仍有国补手机产品推荐。 另外，小米通讯技术有限公司产品行销总监马志宇也在今天发文表示， 27 年国补尘埃落定，"
+  },
+  {
+   "title": "消息称小米与徕卡持续深度合作，其它头部手机厂商在研究类似“传奇一瞬”方案",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/920.htm",
+   "published": "2026-12-30T09:32:12+00:00",
+   "age_hours": 4.0,
+   "score": 7.5,
+   "summary": "IT之家 12 月 30 日消息，博主 @数码闲聊站 今日发文称，小米与徕卡持续深度合作，除了直出光学味儿，AI 影像大模型也是发力方向。 传奇一瞬的用户口碑很好， 听说其它头部手机厂商也在研究类似的方案了 。 IT之家注：“徕卡一瞬”是小米与徕卡合作开发的一项专属摄影模式，随小米 17 Ultra 徕卡版推出。 今年 9 月， “传奇一瞬”功能由小米 18 Pro 系列手机首发 ，基于数百万张相机作品训练的端到端影像大模型，号称成像质感媲美专业相机， 随后在 12 月首次下放到小米 18 标准版中 。 据小米介绍，“传奇一瞬”支持相机级景深虚化，通过大模型算法，还原真实光学层次感，以最接近光"
+  },
+  {
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "published": "2026-12-30T00:02:26+00:00",
+   "age_hours": 13.5,
+   "score": 7.5,
+   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+  },
+  {
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "published": "2026-12-29T22:44:41+00:00",
+   "age_hours": 14.8,
+   "score": 7.5,
+   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such"
+  },
+  {
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "published": "2026-12-29T16:05:00+00:00",
+   "age_hours": 21.4,
+   "score": 7.5,
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
+  },
+  {
+   "title": "SpaceX 拟建 605 颗卫星“月链”通信网络，马斯克称月球文明离不开互联网与 GPS",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/006.htm",
+   "published": "2026-12-30T11:52:50+00:00",
+   "age_hours": 1.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 30 日消息，美国太空探索技术公司 SpaceX 于 28 日向美国联邦通信委员会提出申请，拟发射 605 颗卫星， 搭建名为“月链”（Lunarlink）的月球通信网络 。 据介绍，这些卫星中的 288 颗将环绕月球运行，用于在月球上提供互联网服务，其中一些将配备摄像头用于拍摄月球表面；另外 317 颗卫星将部署在地球与月球之间的太空中，为包括太空探索技术公司开发的“星舰”飞船等往返地月的航天器提供通信服务。 SpaceX 公司 CEO 埃隆 · 马斯克今日就“月链”发文， 表示对月球文明来说，拥有互联网和 GPS 非常重要！ 据IT之家此前报道，今年 2 月， 马斯克曾"
+  },
+  {
+   "title": "众泰汽车股票收盘价首次低于 1 元、官方警告存在被终止上市风险，近 5 亿元逾期债务获重组",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/003.htm",
+   "published": "2026-12-30T11:48:07+00:00",
+   "age_hours": 1.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 30 日消息，众泰汽车今日发布公告称，公司股票于 2026 年 12 月 30 日收盘价为 0.94 元 / 股， 首次出现收盘价低于 1 元 。 根据深交所股票上市规则，若公司股票连续二十个交易日收盘价均低于 1 元，深交所将终止其股票上市交易。 众泰汽车表示，公司目前正全力推进整车板块复工复产， 全新 A0 级车型已进入批量试制阶段，主要面向海外市场，尚未形成销售，且仍面临一定资金压力 。此外，公司因涉嫌信息披露违法违规被证监会立案调查，尚未收到最终调查结论。公司提醒投资者理性投资，注意风险。 IT之家注意到，众泰汽车今日还发布了关于债务重组的公告，于 2026 年 1"
+  },
+  {
+   "title": "特斯拉上海超级工厂达成首个“年产百万辆”里程碑：累计产量超 500 万，零部件本土化率 98%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/985.htm",
+   "published": "2026-12-30T10:51:07+00:00",
+   "age_hours": 2.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 30 日消息，特斯拉官方今日发文，宣布上海超级工厂 2026 年第 100 万辆整车正式下线，距离 2026 全年结束仅差 1 天。这是该工厂首个“年产百万辆”里程碑。 相比之下，特斯拉上海超级工厂此前从第 1 辆到第 100 万辆整车下线，用时 32 个月，此次完成同样规模的年度生产目标仅用了 364 天。 据特斯拉介绍，上海超级工厂是其首座海外超级工厂，投产不到 7 年，累计整车下线数量已达 500 万辆。目前，该工厂每隔 30 多秒便有一辆整车下线。 供应链方面，上海超级工厂生产车辆的零部件本土化率达到 98%。此外，该工厂也是特斯拉全球出口中心之一，生产的车辆销往全"
+  },
+  {
+   "title": "经典游戏《传奇》开发商 Wemade 即将易主中国财团，创始人 9200 亿韩元清仓离场",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/980.htm",
+   "published": "2026-12-30T10:15:18+00:00",
+   "age_hours": 3.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 30 日消息，据韩联社韩国时间 12 月 30 日报道，打造了经典游戏《传奇》（Mir）系列、拥有 26 年历史的韩国游戏公司 Wemade（娱美德）董事会将于明年 1 月全面重组为中资投资者财团。 Wemade 于 30 日在京畿道城南市 Hancom Tower 召开临时股东大会，审议通过了新任 4 名内部董事及 2 名兼任审计委员的外部董事、并取消公司章程中董事人数上限的议案。新加入的董事会成员主要由收购方中资投资机构及游戏行业人士组成。 当天的股东大会由事业开发本部长金基成担任主席主持。即将交出经营权的前会长朴瓘浩以及大多数新当选董事均未现身会场。 新任董事莫普明（"
+  },
+  {
+   "title": "曝奕境汽车办公地将从武汉迁到成都，“完全独立”进行中",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/976.htm",
+   "published": "2026-12-30T10:07:54+00:00",
+   "age_hours": 3.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 30 日消息，据汽车维基今日报道， 奕境实际办公地将从湖北武汉迁至四川成都 。 奕境汽车运营主体 —— 东风乘用车科技（成都）有限公司早在 2025 年 4 月就已注册成立，注册地一直在成都经开区，东风汽车集团股份有限公司 100% 全资持股。2026 年 12 月 14 日， 该公司注册资本从 1 亿元增至约 55.17 亿元 ，增幅超 5400%，股权结构没有变化。 报道称， 奕境正在搭建独立账套 ，在系统架构和核算逻辑上，仍然以奕派武汉总部的账套为模板。独立销售公司要设，产销要分离，但财务体系的“母版”还没有完全脱离东风既有板块。 报道还提到，奕境目前还没有走到股权那"
+  },
+  {
+   "title": "特斯拉中国再延购车优惠至明年 1 月底，部分车型尾款立减最高 1 万元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/912.htm",
+   "published": "2026-12-30T09:16:07+00:00",
+   "age_hours": 4.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 30 日消息，12 月 29 日，特斯拉中国官网更新购车优惠政策。 即日起至 2027 年 1 月 31 日（含），下单指定版本车型并按活动要求提车，可享受限时尾款立减、车漆选装优惠及金融权益等，IT之家整理汇总如下： Model 3 限时尾款立减：10,000 元 适用车型：Model 3 后轮驱动版、长续航后轮驱动版、长续航全轮驱动版 Model Y 限时尾款立减：4,000 元 适用车型：Model Y 后轮驱动版、长续航后轮驱动版、长续航全轮驱动版，Model Y L Model 3，Model Y 限时车漆选装福利 车漆配置 适用车型 官网标价（原价） 福利价（减"
+  },
+  {
+   "title": "欧洲汽车巨头 Stellantis 再卖项目“回血”，三星 SDI 万亿韩元完全收购合资电池制造商 StarPlus Energy",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/906.htm",
+   "published": "2026-12-30T09:13:45+00:00",
+   "age_hours": 4.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 30 日消息，据路透社今日报道，一份监管文件显示，在合资协议终止后，三星 SDI 计划以约 1.08 万亿韩元 （IT之家注：现汇率约合 53.99 亿元人民币） 现金， 收购欧洲汽车巨头 Stellantis 在双方美国电池合资企业 StarPlus Energy 中所持有的 49% 股份 。 此次收购完成后，三星 SDI 在 StarPlus Energy 的持股比例将 从 51% 增至 100% ，后者将成为其全资子公司。该交易预计将于 2027 年完成，尚需监管批准。 StarPlus Energy 位于美国印第安纳州科科莫的工厂，最初用于供应 Stellantis"
+  }
+ ]
+}

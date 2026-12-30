@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-30",
+ "episode": "第51期",
+ "scenes": [
+  {
+   "type": "open",
+   "start": 0,
+   "end": 1
+  },
+  {
+   "type": "story",
+   "start": 2,
+   "end": 10,
+   "title": "Meta AI掌门言论泄露",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+  },
+  {
+   "type": "story",
+   "start": 11,
+   "end": 16,
+   "title": "马斯克AI奥德赛到期",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/019.htm"
+  },
+  {
+   "type": "story",
+   "start": 17,
+   "end": 22,
+   "title": "英伟达对自己人下手",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+  },
+  {
+   "type": "story",
+   "start": 23,
+   "end": 24,
+   "title": "微软预测2027超级智能",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/027.htm"
+  },
+  {
+   "type": "story",
+   "start": 25,
+   "end": 25,
+   "title": "字节否认45亿收入",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/001.htm"
+  },
+  {
+   "type": "outro",
+   "start": 26,
+   "end": 30
+  }
+ ]
+}
