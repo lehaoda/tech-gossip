@@ -1,0 +1,4 @@
+OpenAI Tibo 回应「偷传用户数据」质疑：传了但没用，已修复 Bug，内容马上删 | IT之家 | https://www.ithome.com/1/050/788.htm （交叉核实: the-decoder.com、虎嗅、机器之心/36氪、Techmeme; Mooth 与 jimmykane 两组独立测试; Tibo 本人 X 说明; 另见 https://www.ithome.com/1/050/743.htm 回旋镖背景）
+两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息 | IT之家 | https://www.ithome.com/1/050/742.htm （交叉核实: Anthropic 官方帮助中心 support.claude.com、Unite.AI、深潮TechFlow; 集体诉讼部分为长桥/华尔街见闻转述报道, 司法未决, 稿中已标注「据报道」）
+中国移动拟采购 1.1 万张阿里平头哥加速卡，自筹资金加码 AI 服务器 | IT之家 | https://www.ithome.com/1/050/796.htm （交叉核实: 财新网 https://www.caixin.com/2026-12-31/102521139.html 、虎嗅; 基于中国移动 2026-12-30 资格预审公告; H200 性能对比为财闻「据报道」说法, 稿中已标注）
+亚马逊热销儿童玩具手机被 Claude 扒出暗藏联网程序：开机满 20 天首次联系服务器，还能按指令发短信 | IT之家 | https://www.ithome.com/1/050/820.htm （交叉核实: 发现者本人博客 aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home、德国 drweb.de; 玩具本身无 SIM 槽/天线无法联网, 2021 年俄罗斯功能机研究为博主本人引用的类比）

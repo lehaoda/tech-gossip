@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-31",
+ "weekday": "星期四",
+ "window_hours": 24,
+ "fetched_at": "2026-12-31T13:30:51.998915+00:00",
+ "failed_feeds": [
+  "Reddit r/technology: network: HTTPError: HTTP Error 404: Not Found"
+ ],
+ "candidates": [
+  {
+   "title": "投票：微信被曝灰测聊天记录云备份，如果付费你愿意吗？",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/403.htm",
+   "published": "2026-12-31T08:27:40+00:00",
+   "age_hours": 5.1,
+   "score": 9.0,
+   "summary": "IT之家 12 月 31 日消息，日前有多名网友 / 博主爆料称，等了 N 年的微信聊天记录云端备份终于来了， 微信 iOS 版现已开始灰度测试全新的聊天记录云端备份功能 。 腾讯 2026 年第三季度财报显示，微信及 WeChat 合并月活跃账户数已达 14.49 亿。随着微信用户量越来越庞大，如果云备份功能付费，你愿意花钱使用吗？ document.write(\" \"); document.getElementById(\"vote2415\").innerHTML = voteStr; 值得一提的是，腾讯客服今日表示， 微信暂无聊天记录付费云存储功能 ，iOS 版正小范围测试同步到本人 iC"
+  },
+  {
+   "title": "2026: a year in art on The Verge",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1063368/art-2026-best",
+   "published": "2026-12-31T13:00:00+00:00",
+   "age_hours": 0.5,
+   "score": 8.0,
+   "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjo"
+  },
+  {
+   "title": "2026’s biggest power play",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "published": "2026-12-31T12:00:00+00:00",
+   "age_hours": 1.5,
+   "score": 8.0,
+   "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans "
+  },
+  {
+   "title": "The Best Gadgets of December 2026 - Gizmodo",
+   "source": "Google News Tech",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3bHJRNUhZU2RCeTVvUkwzRjJydHVXRTY3Uy1YYjhKV3AyUFpWQ2dNZUp4VkNfTEl1c3Z5QWpKMnVQQzBiSmhXMmMyNzVxaHE4TUk4SzdlUVdlM2VqN3poVkRHMlB5S0RG?oc=5",
+   "published": "2026-12-31T11:00:55+00:00",
+   "age_hours": 2.5,
+   "score": 8.0,
+   "summary": "The Best Gadgets of December 2026 Gizmodo The Most Innovative Tech Released in 2026 Esquire I tested more than 100 gadgets in 2026 – these are my top 10 of the year The Independent iPhone Duo To Ray-Ban Meta: 5 Key Tech Trends Of 2026 — And What’s Next Forbes MacBook Neo and Oura Ring 5: standout ga"
+  },
+  {
+   "title": "只改一个词结果就反转，AI 文本检测工具 Pangram 翻车",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/651.htm",
+   "published": "2026-12-31T12:59:32+00:00",
+   "age_hours": 0.5,
+   "score": 7.5,
+   "summary": "IT之家 12 月 31 日消息，据 The Decoder 报道，一向被视为颇具可靠性的 AI 文本检测工具 Pangram 近日出现戏剧性误判：对同一篇贴文仅改动出现两次的一个词，就给出了截然相反的作者归属结论。 在 X 平台账号“alice”发起的一项实测中，这个关键变量词是“Claude”。Pangram 最初将原帖判定为 100% AI 生成； 但只要把文中两处“Claude”都替换成“Chrome”，Pangram 就立刻将其改判为 100% 人类撰写 ；若再替换成“ChatGPT”，结果又会重新跳回 AI 生成。 除了品牌名称，其他多处细微改动同样能直接翻转 Pangram 的判"
+  },
+  {
+   "title": "QQ 鸿蒙版 App 获 9.3.3 邀测升级，空间新增设置手机机型展示",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/647.htm",
+   "published": "2026-12-31T12:28:59+00:00",
+   "age_hours": 1.0,
+   "score": 7.5,
+   "summary": "IT之家 12 月 31 日消息，QQ 鸿蒙版 App 今日在华为应用市场（App Gallery）发布了 9.3.3 (3836) 版本邀测升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/12/31-2027/1/21。 IT之家附 QQ 鸿蒙版 App 本次升级内容如下： 闪传新增支持协作模式 群聊支持表情及消息 +1 空间新增设置手机机型展示 在线状态新增支持分享能力 亲密空间新增支持发表说说与上传相册 目前 QQ 鸿蒙版已获 5.4 万个评分（评分 2.5），已支持单聊、群聊、多人语音或视频通话、抢红包，刷空间好友动态、短视频、频道、扫一扫、手机 / 平板双端登录等功能"
+  },
+  {
+   "title": "公司该不该区分“研究员”与“工程师”？马斯克与杨立昆再掀论战",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/619.htm",
+   "published": "2026-12-31T11:45:58+00:00",
+   "age_hours": 1.7,
+   "score": 7.5,
+   "summary": "IT之家 12 月 31 日消息，埃隆・马斯克（Elon Musk）表示 SpaceX 和特斯拉“开展了大量研究工作”，但明确反对将员工划分为“研究员”与“工程师”两类。这番表态随即在 X 平台引发了他与 AI 领域泰斗、图灵奖得主杨立昆（Yann LeCun）之间的一场长篇论战。 当地时间 12 月 30 日（周三）清晨，马斯克在 X 平台发文称：“ 我所反对的，是任何会建立‘领主与农民’阶层结构的制度，例如把公司划分为研究员和工程师。 ”他认为，员工应当去解决真正制约进展的瓶颈问题 —— 有时这需要探索新想法，但大多数时候属于“让它真正落地运转”的问题。 这场争论最早始于本周一（12 月 "
+  },
+  {
+   "title": "单联瑜谈小米为何 25 亿元自建武汉家电工厂：为了品质，关键工序 100% 在线全检",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/600.htm",
+   "published": "2026-12-31T11:26:00+00:00",
+   "age_hours": 2.1,
+   "score": 7.5,
+   "summary": "IT之家 12 月 31 日消息，小米集团大家电部总经理单联瑜今日发布 2026 年年度总结，其中回应了一个被反复问及的问题：小米为什么要投入 25 亿元自建家电工厂，他表示一个很重要的原因就是“品质”。 单联瑜举例称，为了确认空调室内机外壳有没有毛边、缺口或变形，小米让 12 颗高清摄像头从各个角度拍摄，再由 AI 逐一筛查。即使坏点只有 1 个像素大小，也能被检测出来。 据介绍，这套做法并不是孤立的抽检，而是武汉智能工厂整体质检体系的一部分：工厂已部署 12 万个数据采集点和 130 多套 AI 视觉检测设备，关键工序实现 100% 在线全检。 据武汉市经信局此前披露，该工厂平均每 2.7"
+  },
+  {
+   "title": "特斯拉申请扩建德国柏林超级工厂，拟投 30 亿欧元建百万辆级 Cybercab 车间",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/595.htm",
+   "published": "2026-12-31T10:54:26+00:00",
+   "age_hours": 2.6,
+   "score": 7.5,
+   "summary": "IT之家 12 月 31 日消息，特斯拉已于当地时间 2026 年 12 月 30 日下午向德国勃兰登堡州环境局提交了格伦海德（Grünheide）柏林超级工厂扩建项目的第二份分项许可申请，并同步申请了提前开工许可。 此次扩建的核心是一座投资约 30 亿欧元 （IT之家注：现汇率约合 212.37 亿元人民币） 的新生产车间，专门用于生产特斯拉无方向盘、无踏板的两座自动驾驶出租车 Cybercab，远期规划年产能最高可达 100 万辆。 根据目前披露的信息，这份新申请主要涵盖施工准备工程。柏林工厂厂长安德烈・蒂里格（André Thierig）向德新社举例称，其中包括建设一座混凝土搅拌站。为加"
+  },
+  {
+   "title": "微星推出 18\" 大屏游戏本 Katana 18 HX A14W，14 代酷睿 HX + 至高 5070",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/593.htm",
+   "published": "2026-12-31T10:44:45+00:00",
+   "age_hours": 2.8,
+   "score": 7.5,
+   "summary": "IT之家 12 月 31 日消息，微星 (MSI) 近期推出了 18\" 大屏游戏笔记本电脑 Katana 18 HX (A14W)。 其基于英特尔酷睿处理器 HX 系列（第 14 代），搭配英伟达 GeForce RTX 5050 / 5060 / 5070 笔记本电脑 GPU，独显显存规格均为 8GB GDDR7。 IT之家了解到，Katana 18 HX (A14W) 支持 180W 性能释放 ，内置 80Whr 电池， 质量 2.55kg ；可选 1920×1200 144Hz 或 2560×1600 240Hz 100%DCI-P3 规格的 IPS 屏幕。 这一机型部分配置支持 DDR"
+  },
+  {
+   "title": "厦门宣判 3 起手机销售强迫交易案：11 人用低价引流套路逼迫消费者买高价机获刑",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/591.htm",
+   "published": "2026-12-31T10:24:46+00:00",
+   "age_hours": 3.1,
+   "score": 7.5,
+   "summary": "IT之家 12 月 31 日消息，厦门市思明区人民法院昨日通报，近日对 3 起手机销售领域强迫交易恶势力犯罪案件进行集中公开宣判， 11 名被告人均因犯强迫交易罪，一审被判处有期徒刑并处罚金。 法院审理查明，3 起案件的作案手法高度相似，均由手机店店主组织、指挥，店员分工配合，形成成员相对固定的恶势力犯罪团伙。 据IT之家了解， 这些团伙先在网络平台发布低价出售知名品牌手机的虚假广告 ，吸引消费者到店。随后以锁定货源、预留机型为由，要求消费者支付预付款、签署购机相关单据，同时登记消费者本人及其亲友的身份信息。 等到消费者交钱后， 店员便声称原本看中的手机流量资费过高、存在网络使用限制，或属于需"
+  },
+  {
+   "title": "2026 年最后一次？OpenAI Tibo 暗讽 Anthropic Claude 事件，还要再为大家重置一次",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/524.htm",
+   "published": "2026-12-31T09:41:30+00:00",
+   "age_hours": 3.8,
+   "score": 7.5,
+   "summary": "IT之家 12 月 31 日消息，在 Claude 负责人因“间谍软件”风波发文致歉后，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）直接逐句照抄，就 Codex 用量限额反复重置一事道歉，但字里行间都在炫耀。 他表示，OpenAI 本月产品发布节奏过密，以及缺乏透明度。据介绍，OpenAI 在 12 月几周内接连上线 GPT-6.3 Astra、原生音视频理解、Codex 持久模式、Skydive、GPT-Live-1.2 和 GPT-Ada，“确实有些操之过急”，OpenAI“本应更加透明”，似乎是在暗讽 Anthropic。 据称，他在宣布“年内最后一次重置"
+  },
+  {
+   "title": "《金融时报》：2027 年将成 AI 硬件之年，苹果、OpenAI 等竞逐智能手机替代赛道",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/405.htm",
+   "published": "2026-12-31T08:38:14+00:00",
+   "age_hours": 4.9,
+   "score": 7.5,
+   "summary": "IT之家 12 月 31 日消息，英国《金融时报》今日发文称，2027 年全球市场将迎来一大批搭载 AI 技术的新设备，各大厂商希望借此让虚拟助手走出智能手机，融入人们日常生活的更多场景。 AI 硬件有望成为明年 1 月在美国拉斯维加斯举行的 CES 国际消费电子展的一大看点。备受期待的苹果智能眼镜和 OpenAI 首款消费电子设备预计也将在明年陆续亮相。 过去 20 年里，智能手机不断整合相机、音乐播放器、GPS 导航仪、游戏机乃至电视等独立设备的功能。如今，随着 iPhone 即将迈入第三个十年，智能手机市场趋于饱和，这一趋势正在发生逆转。 AI 技术为有意挑战苹果和谷歌移动市场主导地位的"
+  },
+  {
+   "title": "Anthropic CEO 阿莫迪：2027 年将把安全放在首位，哪怕牺牲 AI 模型研发速度",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/401.htm",
+   "published": "2026-12-31T08:23:21+00:00",
+   "age_hours": 5.1,
+   "score": 7.5,
+   "summary": "IT之家 12 月 31 日消息，Anthropic 联合创始人兼 CEO 达里奥・阿莫迪（Dario Amodei）于美国东部时间 12 月 30 日 18:32（北京时间 12 月 31 日 7:32）在 X 平台发文，宣布将安全列为公司新一年的首要任务，即使这意味着放缓 AI 模型的研发进度。 阿莫迪透露，过去几个月里，Anthropic 已将部分最优秀的模型能力研发人员调往安全部门，并已取得显著进展。公司计划于明年 1 月进一步加大对安全工作的投入。 他还证实， Anthropic 成功抵御了本周发生的网络攻击，但他坦言，其中也存在相当大的运气成分。 此次表态源于阿莫迪对美国作家凯尔西"
+  },
+  {
+   "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/520277.html",
+   "published": "2026-12-31T03:41:23+00:00",
+   "age_hours": 9.8,
+   "score": 7.5,
+   "summary": ""
+  },
+  {
+   "title": "Is Kalshi stacked against the little guy?",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+   "published": "2026-12-30T18:49:46+00:00",
+   "age_hours": 18.7,
+   "score": 7.5,
+   "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge."
+  },
+  {
+   "title": "iPhone attack code found on 2,000 websites, from banks to schools - The Next Web",
+   "source": "Google News Tech",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOXREZEJNZ2pabzlQd21xVlptcjJyN0c0UEpDVlcxSktuYnM4MkZjSjRRYTkzLWlsd3gzZHYzay1sT0tfUnRSVFhKWE4wb0dxYU5LVE1GMlp3RVdENjQyV3VGM3p0MFlhZ0VqWEgyNXJZdjBnR3A1ZFVwWDJ4eE9Lb1RvelV3RTA?oc=5",
+   "published": "2026-12-30T17:11:46+00:00",
+   "age_hours": 20.3,
+   "score": 7.5,
+   "summary": "iPhone attack code found on 2,000 websites, from banks to schools The Next Web Thousands of iPhones infected with devious new malware able to hide server addresses in logo images TechRadar iPhone Stealer Hides Its Server List in Nike and Facebook Logos iVerify Meta urges iPhone owners to update over"
+  },
+  {
+   "title": "Claude Sift Beacon Evidence",
+   "source": "Hacker News (frontpage)",
+   "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "published": "2026-12-31T08:50:46+00:00",
+   "age_hours": 4.7,
+   "score": 7.0,
+   "summary": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence Comments URL: https://news.ycombinator.com/item?id=51130170 Points: 620 # Comments: 224"
+  },
+  {
+   "title": "闪极首款 2027 新国标充电宝：199 元 mini3 口红移动电源开启预售，4400mAh 容量 + 22.5W 快充",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/650.htm",
+   "published": "2026-12-31T12:50:57+00:00",
+   "age_hours": 0.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 31 日消息，闪极 2027 款随行 mini3 移动电源（型号 T2）今日上架并开启预售，首发价 199 元。 天猫 【2026 新国标 3C 认证】闪极 Mini3 口红充电宝 迷你胶囊移动电源 22.5W 快充小巧便携可上飞机适用苹果 18 小米华为 199 元 直达链接 这款产品率先通过了 2027 年即将实施的移动电源强制性新国标 GB 47372-2026 认证，成为闪极旗下首款“交卷”的新国标充电宝。 这款产品采用新国标 21700 电芯方案，典型容量为 4400mAh，并通过了针刺、挤压等安全测试。 据充电头网报道，T2 搭载的是比克 21700 全极耳圆柱"
+  },
+  {
+   "title": "圆通回应寄件人名被改成“骨灰盒”：已当面道歉并改正，修改原因仍在调查",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/649.htm",
+   "published": "2026-12-31T12:36:47+00:00",
+   "age_hours": 0.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 31 日消息，近日，有网友发帖称，其通过圆通速递寄送包裹，寄件人名称竟被改成了“骨灰盒”这一带有侮辱性的词语。 12 月 31 日傍晚，据海峡都市报，圆通速递方面回应称，31 日下午， 相关负责人已当面向客户表达歉意，相关订单上错误的寄件人名称也已改正 。 圆通方面同时表示， 寄件人的信息一定是实名制录入系统的 ，但面单和后台显示的寄件人名称是快递员可以修改的。关于为何会被修改成“骨灰盒”， 公司还在调查当中 ；针对报道中提到的其他同类情况，公司也还在核查当中。 据IT之家此前报道，该网友向上海市浦东邮政管理局投诉后，圆通速递有限公司曾于 12 月 29 日回复：“针对客户"
+  },
+  {
+   "title": "小米澎程 2027 年 1-2 月限时权益公布：珍珠白车漆、砂陶米 / 摩卡棕双色内饰等免费送",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/636.htm",
+   "published": "2026-12-31T12:20:59+00:00",
+   "age_hours": 1.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 31 日消息，小米澎程官方今晚公布了 2027 年 1 月 1 日-2 月 28 日下定可享的限时权益。 新增价值 28000 元权益，免费送： 珍珠白车漆、砂陶米 / 摩卡棕双色内饰，全系定制新车与现车均可享 前排零重力座椅免费送（N70 全系、N90 Max 的新车与现车均可享） N70、N90 少量现车，可享保险补贴，立省 6000 元，还有 3 年 0 息等金融政策可选 据IT之家此前报道，小米澎程今日公布新年新内饰“砂陶米 / 摩卡棕双色”，将于 2027 年 1 月 1 日 0 点正式上线。 砂陶米与摩卡棕此前已是澎程的在售内饰配色。据小米澎程 2026 年 1"
+  },
+  {
+   "title": "原“死了么”App 团队完成近 1000 万融资，估值 2 亿元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/620.htm",
+   "published": "2026-12-31T11:49:53+00:00",
+   "age_hours": 1.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 31 日消息，据第一财经今日报道，原“死了么”App 团队 已完成新一轮近 1000 万融资 ，目前公司估值 2 亿元。 创始人吕功琛称下一轮将以 8,000 万美元 （IT之家注：现汇率约合 5.34 亿元人民币） 估值融资，计划将于明年年中正式启动。 今年年初，一款名为“死了么”的 App 因直白的生存签到功能引发全网热议，也精准戳中了独居群体“怕出事、怕没人知”的普遍焦虑。据了解，这款应用早期开发成本不足 1500 元，但产品名字也持续面临争议。 据IT之家此前报道，今年 5 月， “死了么”App 被“收编”改名“在么在么” ，用于独居、空巢老人监测，并率先在浙江杭"
+  },
+  {
+   "title": "比亚迪李慧称腾势 Z 研发难度堪比 C919 大飞机：没有多年造车积累根本不敢想",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/599.htm",
+   "published": "2026-12-31T11:14:52+00:00",
+   "age_hours": 2.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 31 日消息，比亚迪腾势 Z 已于 12 月 29 日正式上市，官方指导价分别为 53.99 万元起。 发布会后，腾势汽车总经理李慧在接受九派新闻等媒体采访时，将这款车的研发难度与 C919 客机相提并论，直言“没有多年的深厚研发史来记录，是不敢去想象”。 据介绍，腾势 Z 整车研发耗时约七八年，如果把背后的技术平台和相关技术积累计算在内，时间跨度超过十年。 该车围绕赛道性能开发，比亚迪腾势团队自研了七项赛道级技术，涵盖易三方 Racing 整车智能控制、云辇-M Racing 车身控制、赛道级热管理系统以及第二代刀片电池与闪充等环节。 其中最受关注的是 RACING 赛道"
+  },
+  {
+   "title": "小鹏汇天被曝人员大调整：计划明年 6 月前分三批裁员约 60%、涉及研发岗",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/596.htm",
+   "published": "2026-12-31T11:02:40+00:00",
+   "age_hours": 2.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 31 日消息，据界面新闻今日报道，多位接近小鹏汇天的人士表示，公司正在进行一轮人员大调整， 计划到明年 6 月前分三批次裁员 60% 左右，涉及研发岗 。 小鹏汇天曾宣布陆地航母分体式“飞行汽车”X3 要在 2026 年实现规模化量产和交付。2026 年底，X3 项目飞行体形态 X3-F 没能取得民航局型号合格证（TC），量产工厂仅保持低速运行。 其中一位人士称，“X3 项目取证已经非常临近最后一环，只是时间已经不能再拖下去了。 现在工厂只保留了少部分人员，目的是为了收缩盘子 。” 据IT之家此前报道，3 月 5 日， 小鹏汇天飞行汽车批量试产下线 ，5 台陆地航母飞行器同"
+  },
+  {
+   "title": "国产 NAND 龙头长江存储科创板 IPO 因财报更新中止审核，需补充提交财务资料",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/587.htm",
+   "published": "2026-12-31T10:07:37+00:00",
+   "age_hours": 3.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 31 日消息，上交所官网信息显示，长江存储控股股份有限公司科创板 IPO 审核状态由“已问询”变更为“中止”，原因为财务报告更新。 该公司 IPO 申请于 2026 年 8 月 21 日获受理，保荐机构为中信证券与中信建投证券，拟募资 330 亿元。 IT之家注：此次中止属于程序性安排，而非终止或撤回。长存控股招股书引用的经审计财务报表截止日为 2026 年 3 月 31 日。 根据《首次公开发行股票注册管理办法》第四十六条，招股说明书引用的财务报表在最近一期截止日后六个月内有效，特殊情况下可延长，但至多不超过三个月。 按此计算，3 月 31 日的报表最晚须在 12 月 3"
+  },
+  {
+   "title": "苹果玩起“魔术”：iPhone 20 Pro 视觉零边框探秘，透镜效应藏起黑边",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/532.htm",
+   "published": "2026-12-31T09:45:25+00:00",
+   "age_hours": 3.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 31 日消息，数码博主 @i冰宇宙 今天（12 月 31 日）发布微博，声称在苹果 iPhone 20 Pro 的玻璃盖板视频中，发现了一个非常有意思的细节。 视频显示， 盖板边缘出现明显的透镜效应，盖板背后的直线经过玻璃边缘时发生了弯曲。 博主推测，这很可能就是苹果隐藏黑边的方法。IT之家附上相关视频如下： 苹果或许利用光线折射，让屏幕画面在视觉上向外延伸，从而遮盖屏幕黑边。黑边在物理上依然存在，但人眼几乎难以察觉。 延伸阅读 此次曝光的专利于 2026 年 12 月 9 日获美国专利商标局授予，核心为「熔接玻璃」结构：在平面玻璃边缘熔合额外玻璃材料，再经切削、打磨、抛光"
+  },
+  {
+   "title": "特斯拉北美推送 FSD v15.2.1 更新，重点优化车速与泊车体验",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/521.htm",
+   "published": "2026-12-31T09:36:21+00:00",
+   "age_hours": 3.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 31 日消息，据 Tesla North 当地时间 2026 年 12 月 30 日报道， 特斯拉北美已开始推送 FSD（Supervised，监督版）v15.2.1 更新 ，此次升级对应软件版本号 2026.44.25.16，主要解决此前车主反映的车辆行驶过慢和泊车不顺畅的问题。 博主索耶・梅里特（Sawyer Merritt）于北美当地时间 12 月 30 日（周三）下午在 X 平台发文称：“特斯拉 FSD V15.2.1 现已开始推送，我的 Model Y 正在下载中。该版本带来了车速与泊车方面的改进。”其配图截图显示，该更新的软件版本号为 2026.44.25.16"
+  },
+  {
+   "title": "2027 年 2 月 1 日起，原优酷移动相关虚拟运营商业务将由阿里通信承接运营",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/510.htm",
+   "published": "2026-12-31T09:20:52+00:00",
+   "age_hours": 4.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 31 日消息，阿里通信今日发布公告， 自 2027 年 2 月 1 日起，原优酷移动相关虚拟运营商业务，将由阿里通信承接运营 。 IT之家附公告原文如下： 关于承接优酷移动转售业务的公告 尊敬的用户： 为进一步优化业务资源配置、提升用户服务体验，自 2027 年 2 月 1 日起，原优酷移动相关虚拟运营商业务，将由阿里通信承接运营。 业务承接期间，阿里通信与优酷将全力做好服务衔接工作，用户号码、套餐及各项业务服务的使用不受影响，广大用户的各项权益将得到切实保障。 如有疑问，可通过优酷通信及阿里通信官方旗舰店咨询，或拨打客服热线 10029。 感谢您一直以来的信任与支持。 延"
+  },
+  {
+   "title": "发售近 30 年，玩家把 1997 年初代《GTA》改成了 3D 第三人称",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/482.htm",
+   "published": "2026-12-31T09:11:38+00:00",
+   "age_hours": 4.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 31 日消息， 在发售近 30 年后，1997 年问世的初代《侠盗猎车手》（Grand Theft Auto，即《GTA 1》）迎来了一款由玩家自制的 3D 重制版本 ，让这款经典的俯视角作品得以用第三人称视角运行。 该项目由 Mod 开发者英达・索拉格拉西亚・阿里・蒂兰达（Indah Solagracia Arie Tiranda）展示。不同于自《GTA 3》起确立的第三人称镜头，1997 年发售的初代《GTA》采用的是经典的俯视视角。为实现此次 3D 化改造， 开发者对原版游戏进行了逆向工程，以重新构建其源代码 。 功能方面，该项目不仅新增了黄昏光照模式和《GTA 2》"
+  },
+  {
+   "title": "国产 x86 CPU 厂商兆芯科创板 IPO 审核状态恢复为“已问询”，拟募资 41.69 亿元研发新一代处理器",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/467.htm",
+   "published": "2026-12-31T09:06:52+00:00",
+   "age_hours": 4.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 31 日消息，上海证券交易所信息显示，上海兆芯集成电路股份有限公司科创板 IPO 审核状态于 12 月 28 日恢复为“已问询”，并同步更新了招股说明书。 此前，该公司因发行上市申请文件中财务资料过有效期，审核状态曾处于“中止（财报更新）”。 根据 12-28 招股书，兆芯本次拟募资约 41.69 亿元，募集资金将投向四个研发项目，IT之家总结如下： 新一代服务器处理器项目 10.12 亿元， 新一代桌面处理器项目 10.86 亿元， 先进工艺处理器研发项目 11.43 亿元， 研发中心项目 9.27 亿元。 公开资料显示，兆芯成立于 2013 年，已实现多代兼容 x86 "
+  }
+ ]
+}

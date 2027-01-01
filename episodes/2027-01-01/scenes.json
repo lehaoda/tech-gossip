@@ -1,0 +1,12 @@
+{
+  "date": "2027-01-01",
+  "episode": "第52期",
+  "scenes": [
+    {"type": "open", "start": 0, "end": 2},
+    {"type": "story", "start": 3, "end": 21, "title": "OpenAI偷传用户代码", "source": "IT之家", "link": "https://www.ithome.com/1/050/743.htm"},
+    {"type": "story", "start": 22, "end": 29, "title": "Anthropic承认共享数据", "source": "IT之家", "link": "https://www.ithome.com/1/050/742.htm"},
+    {"type": "story", "start": 30, "end": 40, "title": "中国移动采购平头哥芯片", "source": "IT之家", "link": "https://www.ithome.com/1/050/796.htm"},
+    {"type": "story", "start": 41, "end": 50, "title": "玩具手机藏着联网程序", "source": "IT之家", "link": "https://www.ithome.com/1/050/820.htm"},
+    {"type": "outro", "start": 51, "end": 54}
+  ]
+}
